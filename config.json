@@ -11,5 +11,5 @@
   "queue_days_ahead": 4,
   "writer_model": "claude-opus-5-5",
   "ai_label": "🤖 Made 100% by AI (Claude) — script, voice & visuals. #AIgenerated",
-  "tts": {"backend": "kokoro", "voice": "am_michael", "speed": 1.08, "fallback_say_voice": "Eddy (English (US))"}
+  "tts": {"backend": "kokoro", "voice": "af_heart", "speed": 1.1, "fallback_say_voice": "Eddy (English (US))"}
 }
