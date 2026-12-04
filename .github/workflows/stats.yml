@@ -1,0 +1,37 @@
+name: Collect Instagram stats
+on:
+  schedule:
+    - cron: "7 */3 * * *"
+  workflow_dispatch: {}
+permissions:
+  contents: write
+concurrency:
+  group: instagram-repo-writer
+  cancel-in-progress: false
+jobs:
+  stats:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            cloud
+            data
+            config.json
+          sparse-checkout-cone-mode: false
+      - name: Collect stats and check token
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+        run: python3 cloud/stats.py
+      - name: Save stats
+        if: always()
+        run: |
+          git config user.name "ai-runs-this-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data
+          git diff --cached --quiet && exit 0
+          git commit -q -m "stats: update"
+          for i in 1 2 3; do git pull --rebase -q && git push -q && exit 0; sleep 5; done
+          exit 1
