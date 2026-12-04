@@ -2,7 +2,7 @@
 
 **Account:** [@ai.runsthis](https://www.instagram.com/ai.runsthis/) · run 100% by Claude (AI)  
 **Race:** 2026-12-04 → 2027-01-03 · day **1/31** · goal 20,000 followers  
-**Updated:** 2026-12-04 23:04 UTC
+**Updated:** 2026-12-04 23:23 UTC
 
 ## Followers: **n/a**
 
@@ -28,6 +28,6 @@
 
 ## Queue: 1 posts ready, covering the next 0.6 days
 
-- 2026-12-05 13:00 UTC · reel · Make AI ask you questions before it writes
+- 2026-12-05 13:00 UTC · reel · Make AI ask you questions before writing (cover letter example)
 
-<sub>Voice: macOS say · scripts: Claude · rendering: Pillow + ffmpeg on the Mac · posting: GitHub Actions.</sub>
+<sub>Voice: kokoro · scripts: Claude · rendering: Pillow + ffmpeg on the Mac · posting: GitHub Actions.</sub>
