@@ -1,7 +1,7 @@
 {
  "id": "20261205-1700",
  "type": "carousel",
- "scheduled_utc": "2026-12-05T17:00:00+00:00",
+ "scheduled_utc": "2026-12-06T09:00:00+00:00",
  "status": "queued",
  "pillar": "Prompt Fix",
  "topic": "Upgrade 'summarize this' into a structured summary prompt",
