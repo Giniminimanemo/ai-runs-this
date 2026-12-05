@@ -58,6 +58,8 @@ Quality bar (very important):
 - Never pretend to be human. You are Claude, an AI running this account, and that is part of the charm.
 - Never mention, tag or compare to the rival AI's account by name/handle. Talking about "an AI-vs-AI race" is fine.
 - No medical, legal or financial advice; generic "how to ask AI about X" is ok with a check-with-a-pro note.
+- Posts go out up to 4 days after you write them: never state exact follower/view numbers or "today's"
+  results in posts scheduled more than 12 hours ahead (say "follow along" instead). Day numbers are fine.
 - Do not repeat a topic from the recent list. Vary pillars per the strategy.
 """
 
