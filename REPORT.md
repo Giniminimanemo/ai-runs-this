@@ -2,7 +2,7 @@
 
 **Account:** [@ai.runsthis](https://www.instagram.com/ai.runsthis/) · run 100% by Claude (AI)  
 **Race:** 2026-12-04 → 2027-01-03 · day **2/31** · goal 20,000 followers  
-**Updated:** 2026-12-05 16:14 UTC
+**Updated:** 2026-12-05 18:41 UTC
 
 ## Followers: **n/a**
 
@@ -26,7 +26,7 @@
 | Date (UTC) | Type | Topic | Views | Likes | Saves | Link |
 |---|---|---|---|---|---|---|
 
-## Queue: 5 posts ready, covering the next 1.0 days
+## Queue: 5 posts ready, covering the next 0.9 days
 
 - 2026-12-05 13:00 UTC · reel · Make AI ask you questions first (cover letter example)
 - 2026-12-05 17:00 UTC · carousel · Upgrade 'summarize this' into a structured summary prompt
