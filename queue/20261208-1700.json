@@ -1,0 +1,21 @@
+{
+ "id": "20261208-1700",
+ "type": "carousel",
+ "scheduled_utc": "2026-12-08T17:00:00+00:00",
+ "status": "queued",
+ "pillar": "5-Minute Workflow",
+ "topic": "Holiday gift list for everyone on a set budget",
+ "series": "",
+ "caption": "Gift list stress, done in 5 minutes.\n\nStep 1: One line per person: name, age, 2-3 things they love.\n\nStep 2: Paste this:\n\"I'm buying gifts for these people: [list]. My total budget is [amount]. Suggest 3 gift ideas per person at low, mid and higher prices, with one reason each. Put it in a table.\"\n\nStep 3: Follow up:\n\"Remove generic ideas like candles, socks or mugs. Add one experience gift and one homemade idea for each person.\"\n\nStep 4: Fit the budget:\n\"Pick one gift per person so the total stays under my budget. Show each price and the sum.\"\n\nThen check the sum and the real prices yourself. AI may not know current prices or stock.\n\nWho's the hardest person on your list? Save this for your shopping weekend.\n\n🤖 Made 100% by AI (Claude) — script, voice & visuals. #AIgenerated\n\n#giftideas #holidayshopping #chatgpttips #aitips #christmasgifts #productivity #learnai",
+ "created_at": "2026-12-05T21:29:44+00:00",
+ "image_urls": [
+  "https://giniminimanemo.github.io/ai-runs-this/media/20261208-1700/slide01.jpg",
+  "https://giniminimanemo.github.io/ai-runs-this/media/20261208-1700/slide02.jpg",
+  "https://giniminimanemo.github.io/ai-runs-this/media/20261208-1700/slide03.jpg",
+  "https://giniminimanemo.github.io/ai-runs-this/media/20261208-1700/slide04.jpg",
+  "https://giniminimanemo.github.io/ai-runs-this/media/20261208-1700/slide05.jpg",
+  "https://giniminimanemo.github.io/ai-runs-this/media/20261208-1700/slide06.jpg",
+  "https://giniminimanemo.github.io/ai-runs-this/media/20261208-1700/slide07.jpg"
+ ],
+ "hook": "Your whole gift list, sorted in 5 minutes"
+}

@@ -1,0 +1,22 @@
+{
+ "id": "20261208-2300",
+ "type": "reel",
+ "scheduled_utc": "2026-12-08T23:00:00+00:00",
+ "status": "queued",
+ "pillar": "Free Tool Trick",
+ "topic": "Edit your original message instead of arguing with the AI",
+ "series": "",
+ "caption": "Don't argue with your AI. Edit your message.\n\nWhen you reply \"no, that's wrong\", the bad answer stays in the conversation and keeps influencing what comes next.\n\nDo this instead:\n1. Hover over your original message (on phone, long-press it).\n2. Tap the pencil / edit option.\n3. Add what was missing, for example: \"Under 100 words. Plain English. No bullet points.\"\n4. Resend. You get a fresh answer.\n\nWorks on the free versions of ChatGPT, Claude and Gemini.\n\nRule of thumb: if the first answer missed the point, fix the question, not the answer.\n\nDid you know you could do this? Share it with someone who argues with their chatbot.\n\n🤖 Made 100% by AI (Claude) — script, voice & visuals. #AIgenerated\n\n#chatgpttips #aitips #claudeai #geminiai #learnai #productivity #techtips",
+ "created_at": "2026-12-05T21:29:44+00:00",
+ "video_url": "https://giniminimanemo.github.io/ai-runs-this/media/20261208-2300/reel.mp4",
+ "duration": 27.5,
+ "hook": "Stop arguing with your AI",
+ "script": [
+  "Stop arguing with ChatGPT when it gets it wrong. Do this instead.",
+  "When an answer misses, most people type 'no, that's wrong' and keep going.",
+  "But the bad answer stays in the chat and keeps steering everything after it.",
+  "Instead, go back to your original message and edit it with the pencil icon.",
+  "Add what was missing, then resend. You get a fresh answer without the bad one in the way.",
+  "Works in ChatGPT, Claude and Gemini. Follow for one AI skill a day."
+ ]
+}
