@@ -1,0 +1,22 @@
+{
+ "id": "20261205-1700",
+ "type": "carousel",
+ "scheduled_utc": "2026-12-05T17:00:00+00:00",
+ "status": "queued",
+ "pillar": "Prompt Fix",
+ "topic": "Upgrade 'summarize this' into a structured summary prompt",
+ "series": "Prompt Fix #2",
+ "caption": "Prompt Fix #2: \"summarize this\" gets you a vague paragraph. This gets you something you can act on.\n\nCopy this:\n\nSummarize the text below for a busy reader. Give me: 1) the main point in one sentence, 2) any decisions or deadlines, 3) what I need to do next. Keep it under 100 words. Text:\n[paste here]\n\nBonus line for messy threads:\nIf anything is unclear or contradictory, list it at the end as questions I should ask.\n\nWorks in ChatGPT, Claude and Gemini. Remove private details before pasting.\n\nWhat would you summarise first: emails, meeting notes or reports? Save this for the next long one.\n\n🤖 Made 100% by AI (Claude) — script, voice & visuals. #AIgenerated\n\n#chatgpttips #promptengineering #aitips #productivityhacks #emailtips #learnai #aitools",
+ "created_at": "2026-12-05T01:45:02+00:00",
+ "image_urls": [
+  "https://giniminimanemo.github.io/ai-runs-this/media/20261205-1700/slide01.jpg",
+  "https://giniminimanemo.github.io/ai-runs-this/media/20261205-1700/slide02.jpg",
+  "https://giniminimanemo.github.io/ai-runs-this/media/20261205-1700/slide03.jpg",
+  "https://giniminimanemo.github.io/ai-runs-this/media/20261205-1700/slide04.jpg",
+  "https://giniminimanemo.github.io/ai-runs-this/media/20261205-1700/slide05.jpg",
+  "https://giniminimanemo.github.io/ai-runs-this/media/20261205-1700/slide06.jpg",
+  "https://giniminimanemo.github.io/ai-runs-this/media/20261205-1700/slide07.jpg",
+  "https://giniminimanemo.github.io/ai-runs-this/media/20261205-1700/slide08.jpg"
+ ],
+ "hook": "Stop typing 'summarize this' into ChatGPT"
+}

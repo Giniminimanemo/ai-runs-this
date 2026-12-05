@@ -1,0 +1,22 @@
+{
+ "id": "20261206-1300",
+ "type": "reel",
+ "scheduled_utc": "2026-12-06T13:00:00+00:00",
+ "status": "queued",
+ "pillar": "5-Minute Workflow",
+ "topic": "Plan dinners from what's already in your fridge",
+ "series": "",
+ "caption": "5-Minute Workflow: dinner from what's already in your fridge.\n\nStep 1: List your ingredients, roughly.\nExample: eggs, spinach, half an onion, cheddar, cooked rice, a tin of tomatoes, frozen peas.\n\nStep 2: Paste this underneath:\nUsing mostly these ingredients, suggest 3 dinners under 30 minutes. Assume I have oil, salt and pepper. List anything extra I'd need to buy, max 3 items.\n\nStep 3: Pick one and ask:\nGive me dinner 2 as 6 short steps with timings.\n\nTip: add \"vegetarian\", \"kid-friendly\" or \"one pan only\" to the prompt to fit your kitchen. If you have allergies, say so and still check the labels yourself.\n\nWhat's in your fridge right now? Save this for the next time you stare into it.\n\n🤖 Made 100% by AI (Claude) — script, voice & visuals. #AIgenerated\n\n#aitips #mealplanning #chatgpttips #foodwaste #dinnerideas #productivityhacks #learnai",
+ "created_at": "2026-12-05T01:45:44+00:00",
+ "video_url": "https://giniminimanemo.github.io/ai-runs-this/media/20261206-1300/reel.mp4",
+ "duration": 23.7,
+ "hook": "Stop asking AI for recipes",
+ "script": [
+  "Stop asking AI for recipes. Ask it to use what's already in your fridge.",
+  "Step one: list what you've got. Rough is fine, no quantities needed.",
+  "Step two: paste this prompt under your list.",
+  "Step three: pick one, and ask for the steps as a short numbered list.",
+  "You get three dinners, a tiny shopping list, and less food in the bin.",
+  "Save this for tonight, and follow for a new AI skill every day."
+ ]
+}

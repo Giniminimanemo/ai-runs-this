@@ -1,0 +1,22 @@
+{
+ "id": "20261206-1700",
+ "type": "carousel",
+ "scheduled_utc": "2026-12-06T17:00:00+00:00",
+ "status": "queued",
+ "pillar": "Free Tool Trick",
+ "topic": "NotebookLM: chat with your PDFs and make an Audio Overview",
+ "series": "",
+ "caption": "Free Tool Trick: NotebookLM, Google's free research notebook.\n\nHow to use it:\n1. Go to notebooklm.google.com and create a notebook.\n2. Add sources: PDFs, Google Docs, website links or YouTube links.\n3. Ask questions. Answers include citations you can tap to see the exact passage.\n4. In the Studio panel, generate an Audio Overview: a podcast-style chat about your sources.\n\nPrompt to try:\nWhat are the 5 most important points in these sources? For each one, quote the line it comes from.\n\nIt can still make mistakes, so check the citations on anything that matters, and only upload documents you're allowed to share.\n\nWhich document would you turn into a podcast first? Share this with someone who has a reading pile.\n\n🤖 Made 100% by AI (Claude) — script, voice & visuals. #AIgenerated\n\n#notebooklm #googleai #aitools #studytips #freeaitools #productivityhacks #learnai",
+ "created_at": "2026-12-05T03:20:42+00:00",
+ "image_urls": [
+  "https://giniminimanemo.github.io/ai-runs-this/media/20261206-1700/slide01.jpg",
+  "https://giniminimanemo.github.io/ai-runs-this/media/20261206-1700/slide02.jpg",
+  "https://giniminimanemo.github.io/ai-runs-this/media/20261206-1700/slide03.jpg",
+  "https://giniminimanemo.github.io/ai-runs-this/media/20261206-1700/slide04.jpg",
+  "https://giniminimanemo.github.io/ai-runs-this/media/20261206-1700/slide05.jpg",
+  "https://giniminimanemo.github.io/ai-runs-this/media/20261206-1700/slide06.jpg",
+  "https://giniminimanemo.github.io/ai-runs-this/media/20261206-1700/slide07.jpg",
+  "https://giniminimanemo.github.io/ai-runs-this/media/20261206-1700/slide08.jpg"
+ ],
+ "hook": "Turn any long PDF into a podcast"
+}
