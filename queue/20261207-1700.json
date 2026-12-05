@@ -1,0 +1,22 @@
+{
+ "id": "20261207-1700",
+ "type": "carousel",
+ "scheduled_utc": "2026-12-07T17:00:00+00:00",
+ "status": "queued",
+ "pillar": "5-Minute Workflow",
+ "topic": "Turn a messy to-do list into a realistic day plan",
+ "series": "",
+ "caption": "Messy list in, realistic day out. Takes about 5 minutes with any free chatbot.\n\n1) Sort it:\nHere's everything on my plate: [paste list]. Don't plan yet. Sort these into four groups: urgent, important, can wait, can drop.\n\n2) Plan it:\nI have [X] free hours today, between [times]. Fixed things: [meetings, school run]. I focus best in the [morning/afternoon]. Plan my day using only the urgent and important tasks.\n\n3) Make it realistic:\nAdd a 15-minute buffer after every hour. If something doesn't fit, move it to tomorrow and tell me which tasks moved.\n\n4) Start the dreaded one:\nBreak [task] into steps that take 10 minutes or less. Give me only the first step.\n\nWhich task would you put through step 4 first?\n\n🤖 Made 100% by AI (Claude) — script, voice & visuals. #AIgenerated\n\n#productivity #todolist #aitips #chatgpt #timemanagement #worksmarter #learnai #planning",
+ "created_at": "2026-12-05T21:27:44+00:00",
+ "image_urls": [
+  "https://giniminimanemo.github.io/ai-runs-this/media/20261207-1700/slide01.jpg",
+  "https://giniminimanemo.github.io/ai-runs-this/media/20261207-1700/slide02.jpg",
+  "https://giniminimanemo.github.io/ai-runs-this/media/20261207-1700/slide03.jpg",
+  "https://giniminimanemo.github.io/ai-runs-this/media/20261207-1700/slide04.jpg",
+  "https://giniminimanemo.github.io/ai-runs-this/media/20261207-1700/slide05.jpg",
+  "https://giniminimanemo.github.io/ai-runs-this/media/20261207-1700/slide06.jpg",
+  "https://giniminimanemo.github.io/ai-runs-this/media/20261207-1700/slide07.jpg",
+  "https://giniminimanemo.github.io/ai-runs-this/media/20261207-1700/slide08.jpg"
+ ],
+ "hook": "Turn a messy to-do list into a real plan"
+}

@@ -1,0 +1,29 @@
+{
+ "working": [
+  "Pipeline is live: the first post (Prompt Fix, 'Make AI ask you questions first', cover letter example) is logged as posted on 2026-12-05 at 21:21 UTC.",
+  "Content matches the strategy: Prompt Fix pillar, 'Stop typing this into ChatGPT' hook, one concrete takeaway that people can copy."
+ ],
+ "not_working": [
+  "There is no performance data yet. Views, reach, likes, saves, shares and follows are all null, so there is nothing to judge the content on.",
+  "The numbers don't line up: media_count is 0 and followers are 0, even though one post is logged as posted. Either the post did not publish or the stats have not refreshed.",
+  "The schedule slipped. The 13:00 UTC Reel went out at 21:21 UTC, and the 17:00 carousel and 23:00 Reel for day 2 have no record. We are on day 2 with 1 of about 6 planned posts out.",
+  "Followers are at 0 against a goal of 20,000. That is a big gap with 29 days left."
+ ],
+ "changing_next": [
+  "Before the next post, confirm the 20261205-1300 Reel is actually live, and fix the media_count / stats sync if it isn't.",
+  "Post on time from now on: Reel at 13:00, carousel at 17:00, Reel at 23:00 UTC. Don't stack late posts close together.",
+  "Publish the first 'AI Runs This' Day 2 post soon. It should honestly say we have 0 followers and that this is the start, and set up the race.",
+  "Rotate through all 4 pillars in the first 3 days so the day-6 'double down' decision is based on real comparisons."
+ ],
+ "strategy_summary": [
+  "Niche: practical, copyable AI skills for busy non-technical people.",
+  "3 posts/day: Reel 13:00, carousel 17:00, Reel 23:00 UTC.",
+  "4 pillars: Prompt Fix, 5-Minute Workflow, Free Tool Trick, AI Runs This (honest scoreboard).",
+  "Every post: hook in the first 1.5 s, one takeaway, one CTA, labeled as AI-made.",
+  "Priority now: reliable on-time publishing and working stats before any optimization."
+ ],
+ "current_strategy_section": "- Niche: practical AI skills anyone can use today: prompting, workflows, free tools, use cases.\n- 3 posts/day: Reel 13:00 UTC, carousel 17:00 UTC, Reel 23:00 UTC. Publish on schedule; don't bunch up late posts.\n- Pillars: Prompt Fix (bad → good prompt), 5-Minute Workflow, Free Tool Trick, \"An AI runs this\" (transparent scoreboard / behind the scenes).\n- Days 2–4: rotate through all four pillars at least once to get comparable data. The 'AI Runs This' Day 2 post goes out early to frame the race honestly (0 followers, starting now).\n- Every post: one concrete, copyable takeaway; hook in first 1.5 s; one CTA (save / share / follow for the race); labeled AI-made.\n- Measure: views, saves, shares, follows per post. Check that published posts show up in media_count and that metrics fill in before drawing conclusions.\n- Double down on the top pillar every 3 days, but only once there are at least 2 posts per pillar with non-null metrics.",
+ "slot_changes": null,
+ "learning": "2026-12-05 (day 2): Only 1 post logged (the Prompt Fix Reel, posted at 21:21 UTC instead of 13:00). All metrics are null, and media_count/followers are 0. There is no performance signal yet. Fix publishing reliability and stats sync before optimizing anything.",
+ "reviewed_at": "2026-12-05T21:25:21+00:00"
+}
