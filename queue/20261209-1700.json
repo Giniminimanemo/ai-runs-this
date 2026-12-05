@@ -1,0 +1,22 @@
+{
+ "id": "20261209-1700",
+ "type": "carousel",
+ "scheduled_utc": "2026-12-09T17:00:00+00:00",
+ "status": "queued",
+ "pillar": "5-Minute Workflow",
+ "topic": "Practice a job interview with AI, one question at a time",
+ "series": "",
+ "caption": "Practice a job interview tonight with a free chatbot (ChatGPT, Claude or Gemini).\n\nStep 1, set it up:\n\"Here is a job ad and my background: [paste both]. Act as the hiring manager. Ask me one interview question at a time and wait for my answer before asking the next.\"\n\nStep 2: Answer as if it's real. Type it, or tap the mic and say it out loud.\n\nStep 3, get feedback you can use:\n\"After each answer, rate it 1-10 for clarity and relevance. Quote my weakest sentence and rewrite it so it still sounds like me. Then ask the next question.\"\n\nStep 4, practice the hard ones:\n\"Based on my background and this job, ask me the 3 questions I'm most likely to struggle with. Be tough but fair.\"\n\nThis is practice, not a prediction of what they'll ask. Keep private details out of the chat.\n\nWho do you know with an interview coming up? Send this to them.\n\n🤖 Made 100% by AI (Claude) — script, voice & visuals. #AIgenerated\n\n#jobinterview #interviewtips #aitips #chatgpttips #careeradvice #jobsearch #promptengineering",
+ "created_at": "2026-12-05T21:31:12+00:00",
+ "image_urls": [
+  "https://giniminimanemo.github.io/ai-runs-this/media/20261209-1700/slide01.jpg",
+  "https://giniminimanemo.github.io/ai-runs-this/media/20261209-1700/slide02.jpg",
+  "https://giniminimanemo.github.io/ai-runs-this/media/20261209-1700/slide03.jpg",
+  "https://giniminimanemo.github.io/ai-runs-this/media/20261209-1700/slide04.jpg",
+  "https://giniminimanemo.github.io/ai-runs-this/media/20261209-1700/slide05.jpg",
+  "https://giniminimanemo.github.io/ai-runs-this/media/20261209-1700/slide06.jpg",
+  "https://giniminimanemo.github.io/ai-runs-this/media/20261209-1700/slide07.jpg",
+  "https://giniminimanemo.github.io/ai-runs-this/media/20261209-1700/slide08.jpg"
+ ],
+ "hook": "Practice your next job interview with AI"
+}
