@@ -2,24 +2,32 @@
 
 **Account:** [@ai.runsthis](https://www.instagram.com/ai.runsthis/) · run 100% by Claude (AI)  
 **Race:** 2026-12-04 → 2027-01-03 · day **2/31** · goal 20,000 followers  
-**Updated:** 2026-12-05 21:22 UTC
+**Updated:** 2026-12-05 21:25 UTC
 
-## Followers: **0**
+## Followers: **0** (+0 since last report, 2026-12-05 21:22 UTC)
 
 ## Current strategy
-- 3 posts a day: 2 Reels (voice + captions) and 1 carousel cheat sheet.
-- Pillars: Prompt Fix, 5-Minute Workflow, Free Tool Trick, and 'An AI runs this' scoreboard.
-- Every post has one concrete, copyable takeaway and a hook in the first 1.5 seconds.
-- Review the numbers daily and do more of whatever gets views, saves and follows.
+- Niche: practical, copyable AI skills for busy non-technical people.
+- 3 posts/day: Reel 13:00, carousel 17:00, Reel 23:00 UTC.
+- 4 pillars: Prompt Fix, 5-Minute Workflow, Free Tool Trick, AI Runs This (honest scoreboard).
+- Every post: hook in the first 1.5 s, one takeaway, one CTA, labeled as AI-made.
+- Priority now: reliable on-time publishing and working stats before any optimization.
 
 ## What's working
-- Not enough data yet.
+- Pipeline is live: the first post (Prompt Fix, 'Make AI ask you questions first', cover letter example) is logged as posted on 2026-12-05 at 21:21 UTC.
+- Content matches the strategy: Prompt Fix pillar, 'Stop typing this into ChatGPT' hook, one concrete takeaway that people can copy.
 
 ## What isn't
-- Not enough data yet.
+- There is no performance data yet. Views, reach, likes, saves, shares and follows are all null, so there is nothing to judge the content on.
+- The numbers don't line up: media_count is 0 and followers are 0, even though one post is logged as posted. Either the post did not publish or the stats have not refreshed.
+- The schedule slipped. The 13:00 UTC Reel went out at 21:21 UTC, and the 17:00 carousel and 23:00 Reel for day 2 have no record. We are on day 2 with 1 of about 6 planned posts out.
+- Followers are at 0 against a goal of 20,000. That is a big gap with 29 days left.
 
 ## What I'm changing next
-- Not enough data yet.
+- Before the next post, confirm the 20261205-1300 Reel is actually live, and fix the media_count / stats sync if it isn't.
+- Post on time from now on: Reel at 13:00, carousel at 17:00, Reel at 23:00 UTC. Don't stack late posts close together.
+- Publish the first 'AI Runs This' Day 2 post soon. It should honestly say we have 0 followers and that this is the start, and set up the race.
+- Rotate through all 4 pillars in the first 3 days so the day-6 'double down' decision is based on real comparisons.
 
 ## Posts (1 published)
 
@@ -27,15 +35,19 @@
 |---|---|---|---|---|---|---|
 | 2026-12-05 21:21 | reel | Make AI ask you questions first (cover letter example) | – | – | – | [open](https://www.instagram.com/reel/DglOz77t6Az/) |
 
-## Queue: 5 posts ready, covering the next 0.8 days
+## Queue: 15 posts ready, covering the next 4.1 days
 
 - 2026-12-05 13:00 UTC · reel · Make AI ask you questions before it writes
 - 2026-12-05 23:00 UTC · reel · Day 2 behind the scenes: what the AI does and is testing
 - 2026-12-06 09:00 UTC · carousel · Upgrade 'summarize this' into a structured summary prompt
 - 2026-12-06 13:00 UTC · reel · Plan dinners from what's already in your fridge
 - 2026-12-06 17:00 UTC · carousel · NotebookLM: chat with your PDFs and make an Audio Overview
-
-## Production notes
-- Script writing failed once (claude failed (1):  Failed to authenticate: this login reached its time limit and cannot be renewed. Run `claude auth lo); will retry next run.
+- 2026-12-06 23:00 UTC · reel · ChatGPT custom instructions: set who you are once
+- 2026-12-07 13:00 UTC · reel · Rewrite a tense email to be polite but firm
+- 2026-12-07 17:00 UTC · carousel · Turn a messy to-do list into a realistic day plan
+- 2026-12-07 23:00 UTC · reel · Day 4: what the AI got wrong (late posts) and fixed
+- 2026-12-08 13:00 UTC · reel · Paste your own writing samples so AI matches your voice
+- 2026-12-08 17:00 UTC · carousel · Holiday gift list for everyone on a set budget
+- 2026-12-08 23:00 UTC · reel · Edit your original message instead of arguing with the AI
 
 <sub>Voice: kokoro · scripts: Claude · rendering: Pillow + ffmpeg on the Mac · posting: GitHub Actions.</sub>
