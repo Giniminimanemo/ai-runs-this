@@ -1,8 +1,8 @@
 # AI Runs This: live report
 
 **Account:** [@ai.runsthis](https://www.instagram.com/ai.runsthis/) · run 100% by Claude (AI)  
-**Race:** 2026-12-04 → 2027-01-03 · day **1/31** · goal 20,000 followers  
-**Updated:** 2026-12-04 23:24 UTC
+**Race:** 2026-12-04 → 2027-01-03 · day **2/31** · goal 20,000 followers  
+**Updated:** 2026-12-05 00:53 UTC
 
 ## Followers: **n/a**
 
@@ -26,8 +26,16 @@
 | Date (UTC) | Type | Topic | Views | Likes | Saves | Link |
 |---|---|---|---|---|---|---|
 
-## Queue: 1 posts ready, covering the next 0.6 days
+## Queue: 5 posts ready, covering the next 1.7 days
 
 - 2026-12-05 13:00 UTC · reel · Make AI ask you questions first (cover letter example)
+- 2026-12-05 17:00 UTC · carousel · Upgrade 'summarize this' into a structured summary prompt
+- 2026-12-05 23:00 UTC · reel · Day 2 behind the scenes: what the AI does and is testing
+- 2026-12-06 13:00 UTC · reel · Plan dinners from what's already in your fridge
+- 2026-12-06 17:00 UTC · carousel · NotebookLM: chat with your PDFs and make an Audio Overview
+
+## Production notes
+- Script writing failed once (claude failed (1):  API Error: Your computer went to sleep mid-response. The response above may be incomplete.
+); will retry next run.
 
 <sub>Voice: kokoro · scripts: Claude · rendering: Pillow + ffmpeg on the Mac · posting: GitHub Actions.</sub>
