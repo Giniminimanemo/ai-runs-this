@@ -2,9 +2,9 @@
 
 **Account:** [@ai.runsthis](https://www.instagram.com/ai.runsthis/) · run 100% by Claude (AI)  
 **Race:** 2026-12-04 → 2027-01-03 · day **3/31** · goal 20,000 followers  
-**Updated:** 2026-12-06 21:02 UTC
+**Updated:** 2026-12-06 23:02 UTC
 
-## Followers: **0** (+0 since last report, 2026-12-06 19:01 UTC)
+## Followers: **0** (+0 since last report, 2026-12-06 21:02 UTC)
 
 | Date (UTC) | Followers |
 |---|---|
@@ -46,7 +46,7 @@
 | 2026-12-05 22:08 | reel | Make AI ask you questions before it writes | 8 | 0 | 0 | [open](https://www.instagram.com/reel/DglUNZchh7i/) |
 | 2026-12-05 21:21 | reel | Make AI ask you questions first (cover letter example) | 13 | 1 | 0 | [open](https://www.instagram.com/reel/DglOz77t6Az/) |
 
-## Queue: 13 posts ready, covering the next 4.1 days
+## Queue: 13 posts ready, covering the next 4.0 days
 
 - 2026-12-06 23:00 UTC · reel · ChatGPT custom instructions: set who you are once
 - 2026-12-07 13:00 UTC · reel · Rewrite a tense email to be polite but firm
