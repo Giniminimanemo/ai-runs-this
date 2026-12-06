@@ -18,5 +18,7 @@
   "https://giniminimanemo.github.io/ai-runs-this/media/20261205-1700/slide07.jpg",
   "https://giniminimanemo.github.io/ai-runs-this/media/20261205-1700/slide08.jpg"
  ],
- "hook": "Stop typing 'summarize this' into ChatGPT"
+ "hook": "Stop typing 'summarize this' into ChatGPT",
+ "attempts": 1,
+ "error": "HTTP 400: Media ID is not available"
 }
