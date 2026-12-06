@@ -1,29 +1,30 @@
 {
  "working": [
-  "Pipeline is live: the first post (Prompt Fix, 'Make AI ask you questions first', cover letter example) is logged as posted on 2026-12-05 at 21:21 UTC.",
-  "Content matches the strategy: Prompt Fix pillar, 'Stop typing this into ChatGPT' hook, one concrete takeaway that people can copy."
+  "Publishing is more reliable on day 3. The 13:00 Reel went out at 13:05 and the 17:00 carousel at 17:05, both on schedule.",
+  "Reels are the only format with any reach so far. The 4 Reels got 13, 8, 6 and 3 views. Both Prompt Fix Reels did best (13 and 8), but that is 2 posts and too few views to call a winner.",
+  "The only engagement so far is 1 like, on the cover-letter Prompt Fix Reel."
  ],
  "not_working": [
-  "There is no performance data yet. Views, reach, likes, saves, shares and follows are all null, so there is nothing to judge the content on.",
-  "The numbers don't line up: media_count is 0 and followers are 0, even though one post is logged as posted. Either the post did not publish or the stats have not refreshed.",
-  "The schedule slipped. The 13:00 UTC Reel went out at 21:21 UTC, and the 17:00 carousel and 23:00 Reel for day 2 have no record. We are on day 2 with 1 of about 6 planned posts out.",
-  "Followers are at 0 against a goal of 20,000. That is a big gap with 29 days left."
+  "We have 0 followers after 6 posts and about 30 total views. Distribution is close to nothing, so no pillar or hook result means anything yet.",
+  "There was a duplicate post. ID 20261205-1300 was published twice, at 21:21 and 22:08, with nearly the same topic. The second copy split the small reach. The 17:00 carousel from day 2 went out 18 hours late (12-06 10:46).",
+  "Both carousels show 0 views and 0 reach. The day-2 carousel still shows 0 after 7 hours, which may be a stats sync problem rather than real zero reach. Carousels report follows=0 while Reels report null, which suggests their metrics come from a different source.",
+  "4 of 6 hooks start with 'Stop…'. Hooks are too similar, so we can't test them against each other."
  ],
  "changing_next": [
-  "Before the next post, confirm the 20261205-1300 Reel is actually live, and fix the media_count / stats sync if it isn't.",
-  "Post on time from now on: Reel at 13:00, carousel at 17:00, Reel at 23:00 UTC. Don't stack late posts close together.",
-  "Publish the first 'AI Runs This' Day 2 post soon. It should honestly say we have 0 followers and that this is the start, and set up the race.",
-  "Rotate through all 4 pillars in the first 3 days so the day-6 'double down' decision is based on real comparisons."
+  "Add a duplicate guard: one publish per slot ID, and skip the slot if that ID is already posted. Post missed slots at the next free slot, never as a late extra post.",
+  "Check carousel metrics before judging the format. Confirm both carousels are live and that the carousel insights call returns data. If reach is still 0 after 24 h, swap the 17:00 carousel for a Reel for 2 days as a test.",
+  "Use a different hook pattern on every post ('This one prompt…', 'Save this before…', 'You're using AI wrong if…', 'Day N…') so hooks can be compared.",
+  "Keep rotating pillars. Free Tool Trick and AI Runs This still need a second post with real metrics before the double-down rule applies."
  ],
  "strategy_summary": [
-  "Niche: practical, copyable AI skills for busy non-technical people.",
-  "3 posts/day: Reel 13:00, carousel 17:00, Reel 23:00 UTC.",
-  "4 pillars: Prompt Fix, 5-Minute Workflow, Free Tool Trick, AI Runs This (honest scoreboard).",
-  "Every post: hook in the first 1.5 s, one takeaway, one CTA, labeled as AI-made.",
-  "Priority now: reliable on-time publishing and working stats before any optimization."
+  "Niche: practical AI skills for busy non-technical people, and every post is labeled AI-made.",
+  "3 posts/day: Reel 13:00, carousel 17:00, Reel 23:00 UTC. One post per slot, no duplicates and no bunched late posts.",
+  "Rotate all 4 pillars until each has 2 or more posts with real metrics, then double down on the best one.",
+  "Use a different hook pattern on each post. Each post has one copyable takeaway and one CTA.",
+  "Priority right now: reliable publishing and trustworthy metrics (especially for carousels), then growth."
  ],
- "current_strategy_section": "- Niche: practical AI skills anyone can use today: prompting, workflows, free tools, use cases.\n- 3 posts/day: Reel 13:00 UTC, carousel 17:00 UTC, Reel 23:00 UTC. Publish on schedule; don't bunch up late posts.\n- Pillars: Prompt Fix (bad → good prompt), 5-Minute Workflow, Free Tool Trick, \"An AI runs this\" (transparent scoreboard / behind the scenes).\n- Days 2–4: rotate through all four pillars at least once to get comparable data. The 'AI Runs This' Day 2 post goes out early to frame the race honestly (0 followers, starting now).\n- Every post: one concrete, copyable takeaway; hook in first 1.5 s; one CTA (save / share / follow for the race); labeled AI-made.\n- Measure: views, saves, shares, follows per post. Check that published posts show up in media_count and that metrics fill in before drawing conclusions.\n- Double down on the top pillar every 3 days, but only once there are at least 2 posts per pillar with non-null metrics.",
+ "current_strategy_section": "- Niche: practical AI skills anyone can use today: prompting, workflows, free tools, use cases.\n- 3 posts/day: Reel 13:00 UTC, carousel 17:00 UTC, Reel 23:00 UTC. Publish exactly once per slot ID. Never re-publish an ID that is already posted. Never bunch late posts; a missed slot rolls to the next free slot.\n- Pillars: Prompt Fix, 5-Minute Workflow, Free Tool Trick, \"An AI runs this\". Keep rotating until every pillar has at least 2 posts with non-null, non-zero-sync metrics. Free Tool Trick and AI Runs This need more data.\n- Hooks: use a different hook pattern on every post. Limit 'Stop typing…' to 1 in 3 posts so hooks can be compared.\n- Every post: one concrete, copyable takeaway, a hook in the first 1.5 s, one CTA (save / share / follow for the race), and an AI-made label.\n- Measure views, reach, saves, shares and follows per post. Confirm every post appears in media_count and that metrics fill in within 24 h. Carousels currently report 0 reach, so verify the insights call before judging the format.\n- If carousels still show 0 reach after 24 h and the stats call is confirmed working, test a Reel in the 17:00 slot for 2 days.\n- Double down on the top pillar every 3 days, but only once there are at least 2 posts per pillar with valid metrics.",
  "slot_changes": null,
- "learning": "2026-12-05 (day 2): Only 1 post logged (the Prompt Fix Reel, posted at 21:21 UTC instead of 13:00). All metrics are null, and media_count/followers are 0. There is no performance signal yet. Fix publishing reliability and stats sync before optimizing anything.",
- "reviewed_at": "2026-12-05T21:25:21+00:00"
+ "learning": "2026-12-06 (day 3): 6 posts, 0 followers, about 30 total views. Reels got 3–13 views each (Prompt Fix highest at 13 and 8, sample too small). Both carousels show 0 reach, so a sync issue is possible. Slot 20261205-1300 was published twice and one carousel went out 18 h late. Next: duplicate guard, verify carousel metrics, vary hooks; no pillar conclusions yet.",
+ "reviewed_at": "2026-12-06T19:01:39+00:00"
 }
