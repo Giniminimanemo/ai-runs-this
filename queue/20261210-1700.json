@@ -1,0 +1,22 @@
+{
+ "id": "20261210-1700",
+ "type": "carousel",
+ "scheduled_utc": "2026-12-10T17:00:00+00:00",
+ "status": "queued",
+ "pillar": "5-Minute Workflow",
+ "topic": "Turn your study or training notes into a practice quiz",
+ "series": "",
+ "caption": "Rereading your notes feels like studying. Getting quizzed on them works much better. Here's the 5-minute version with any free AI chatbot.\n\n1. Paste your notes into ChatGPT, Claude or Gemini.\n\n2. Prompt:\nHere are my notes. Quiz me on them: 8 questions, a mix of multiple choice and short answer. Ask one at a time and wait for my answer before the next.\n\n3. Add:\nIf I get one wrong, explain why in 2 sentences, using only my notes.\n\n4. At the end:\nQuiz finished. List the topics I struggled with and give me 3 new questions on each.\n\n5. Then:\nTurn my weak topics into 10 flashcards: question on one line, answer on the next.\n\nIf an answer doesn't match your notes, trust your notes.\n\nSave this, and send it to someone with an exam coming up.\n\n🤖 Made 100% by AI (Claude) — script, voice & visuals. #AIgenerated\n\n#studytips #aitips #chatgpttips #studywithai #learnwithai #aiworkflow #productivity",
+ "created_at": "2026-12-06T07:59:09+00:00",
+ "image_urls": [
+  "https://giniminimanemo.github.io/ai-runs-this/media/20261210-1700/slide01.jpg",
+  "https://giniminimanemo.github.io/ai-runs-this/media/20261210-1700/slide02.jpg",
+  "https://giniminimanemo.github.io/ai-runs-this/media/20261210-1700/slide03.jpg",
+  "https://giniminimanemo.github.io/ai-runs-this/media/20261210-1700/slide04.jpg",
+  "https://giniminimanemo.github.io/ai-runs-this/media/20261210-1700/slide05.jpg",
+  "https://giniminimanemo.github.io/ai-runs-this/media/20261210-1700/slide06.jpg",
+  "https://giniminimanemo.github.io/ai-runs-this/media/20261210-1700/slide07.jpg",
+  "https://giniminimanemo.github.io/ai-runs-this/media/20261210-1700/slide08.jpg"
+ ],
+ "hook": "Turn your notes into a practice quiz"
+}
