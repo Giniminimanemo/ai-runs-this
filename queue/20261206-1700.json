@@ -2,7 +2,7 @@
  "id": "20261206-1700",
  "type": "carousel",
  "scheduled_utc": "2026-12-06T17:00:00+00:00",
- "status": "queued",
+ "status": "posted",
  "pillar": "Free Tool Trick",
  "topic": "NotebookLM: chat with your PDFs and make an Audio Overview",
  "series": "",
@@ -18,5 +18,8 @@
   "https://giniminimanemo.github.io/ai-runs-this/media/20261206-1700/slide07.jpg",
   "https://giniminimanemo.github.io/ai-runs-this/media/20261206-1700/slide08.jpg"
  ],
- "hook": "Turn any long PDF into a podcast"
+ "hook": "Turn any long PDF into a podcast",
+ "media_id": "18128861944700639",
+ "posted_at": "2026-12-06T17:05:43+00:00",
+ "permalink": "https://www.instagram.com/p/DgnWatbGOSC/"
 }
