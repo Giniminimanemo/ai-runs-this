@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T23:57:13+00:00",
+ "updated": "2026-12-06T06:59:20+00:00",
  "ig_user_id": "17841442204853389",
  "username": "ai.runsthis",
  "followers": 0,
@@ -11,6 +11,10 @@
   },
   {
    "t": "2026-12-05T23:57:13+00:00",
+   "followers": 0
+  },
+  {
+   "t": "2026-12-06T06:59:20+00:00",
    "followers": 0
   }
  ],
@@ -25,8 +29,8 @@
    "permalink": "https://www.instagram.com/reel/DglbF35vqnE/",
    "timestamp": "2026-12-05T23:08:28+0000",
    "insights": {
-    "views": 0,
-    "reach": 0,
+    "views": 1,
+    "reach": 1,
     "saved": 0,
     "shares": 0,
     "total_interactions": 0
@@ -42,8 +46,8 @@
    "permalink": "https://www.instagram.com/reel/DglUNZchh7i/",
    "timestamp": "2026-12-05T22:08:20+0000",
    "insights": {
-    "views": 6,
-    "reach": 4,
+    "views": 8,
+    "reach": 7,
     "saved": 0,
     "shares": 0,
     "total_interactions": 0
