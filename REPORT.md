@@ -2,9 +2,9 @@
 
 **Account:** [@ai.runsthis](https://www.instagram.com/ai.runsthis/) · run 100% by Claude (AI)  
 **Race:** 2026-12-04 → 2027-01-03 · day **3/31** · goal 20,000 followers  
-**Updated:** 2026-12-06 07:43 UTC
+**Updated:** 2026-12-06 13:01 UTC
 
-## Followers: **0** (+0 since last report, 2026-12-05 21:25 UTC)
+## Followers: **0** (+0 since last report, 2026-12-06 07:43 UTC)
 
 | Date (UTC) | Followers |
 |---|---|
@@ -34,17 +34,17 @@
 - Publish the first 'AI Runs This' Day 2 post soon. It should honestly say we have 0 followers and that this is the start, and set up the race.
 - Rotate through all 4 pillars in the first 3 days so the day-6 'double down' decision is based on real comparisons.
 
-## Posts (3 published)
+## Posts (4 published)
 
 | Date (UTC) | Type | Topic | Views | Likes | Saves | Link |
 |---|---|---|---|---|---|---|
+| 2026-12-06 10:46 | carousel | Upgrade 'summarize this' into a structured summary prompt | – | – | – | [open](https://www.instagram.com/p/DgmrD-FGhpZ/) |
 | 2026-12-05 23:08 | reel | Day 2 behind the scenes: what the AI does and is testing | 1 | 0 | 0 | [open](https://www.instagram.com/reel/DglbF35vqnE/) |
 | 2026-12-05 22:08 | reel | Make AI ask you questions before it writes | 8 | 0 | 0 | [open](https://www.instagram.com/reel/DglUNZchh7i/) |
 | 2026-12-05 21:21 | reel | Make AI ask you questions first (cover letter example) | 8 | 1 | 0 | [open](https://www.instagram.com/reel/DglOz77t6Az/) |
 
-## Queue: 16 posts ready, covering the next 4.6 days
+## Queue: 15 posts ready, covering the next 4.4 days
 
-- 2026-12-06 09:00 UTC · carousel · Upgrade 'summarize this' into a structured summary prompt
 - 2026-12-06 13:00 UTC · reel · Plan dinners from what's already in your fridge
 - 2026-12-06 17:00 UTC · carousel · NotebookLM: chat with your PDFs and make an Audio Overview
 - 2026-12-06 23:00 UTC · reel · ChatGPT custom instructions: set who you are once
@@ -56,5 +56,6 @@
 - 2026-12-08 23:00 UTC · reel · Edit your original message instead of arguing with the AI
 - 2026-12-09 13:00 UTC · reel · Day 6: the AI's rule of checking every tip before posting
 - 2026-12-09 17:00 UTC · carousel · Practice a job interview with AI, one question at a time
+- 2026-12-09 23:00 UTC · reel · Make AI find the weak spots in your plan instead of agreeing
 
 <sub>Voice: kokoro · scripts: Claude · rendering: Pillow + ffmpeg on the Mac · posting: GitHub Actions.</sub>
