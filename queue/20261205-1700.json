@@ -2,7 +2,7 @@
  "id": "20261205-1700",
  "type": "carousel",
  "scheduled_utc": "2026-12-06T09:00:00+00:00",
- "status": "queued",
+ "status": "posted",
  "pillar": "Prompt Fix",
  "topic": "Upgrade 'summarize this' into a structured summary prompt",
  "series": "Prompt Fix #2",
@@ -20,5 +20,7 @@
  ],
  "hook": "Stop typing 'summarize this' into ChatGPT",
  "attempts": 1,
- "error": "HTTP 400: Media ID is not available"
+ "media_id": "18140930482647105",
+ "posted_at": "2026-12-06T10:46:52+00:00",
+ "permalink": "https://www.instagram.com/p/DgmrD-FGhpZ/"
 }
