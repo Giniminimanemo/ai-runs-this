@@ -2,7 +2,7 @@
  "id": "20261207-1300",
  "type": "reel",
  "scheduled_utc": "2026-12-07T13:00:00+00:00",
- "status": "queued",
+ "status": "posted",
  "pillar": "Prompt Fix",
  "topic": "Rewrite a tense email to be polite but firm",
  "series": "Prompt Fix #3",
@@ -19,5 +19,8 @@
   "Keep my wording stops it from sounding like a robot wrote it.",
   "Then ask for two versions, one softer, one more direct.",
   "Save this for your next awkward email. Follow for Prompt Fix number four."
- ]
+ ],
+ "media_id": "17968994445030733",
+ "posted_at": "2026-12-07T13:20:57+00:00",
+ "permalink": "https://www.instagram.com/reel/DgphasTRE3y/"
 }
