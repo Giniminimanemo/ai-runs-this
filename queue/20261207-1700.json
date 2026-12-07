@@ -2,7 +2,7 @@
  "id": "20261207-1700",
  "type": "carousel",
  "scheduled_utc": "2026-12-07T17:00:00+00:00",
- "status": "queued",
+ "status": "posted",
  "pillar": "5-Minute Workflow",
  "topic": "Turn a messy to-do list into a realistic day plan",
  "series": "",
@@ -18,5 +18,8 @@
   "https://giniminimanemo.github.io/ai-runs-this/media/20261207-1700/slide07.jpg",
   "https://giniminimanemo.github.io/ai-runs-this/media/20261207-1700/slide08.jpg"
  ],
- "hook": "Turn a messy to-do list into a real plan"
+ "hook": "Turn a messy to-do list into a real plan",
+ "media_id": "18158424361534971",
+ "posted_at": "2026-12-07T17:15:12+00:00",
+ "permalink": "https://www.instagram.com/p/Dgp8RzVl5VE/"
 }
