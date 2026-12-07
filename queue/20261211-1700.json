@@ -1,0 +1,22 @@
+{
+ "id": "20261211-1700",
+ "type": "reel",
+ "scheduled_utc": "2026-12-11T17:00:00+00:00",
+ "status": "queued",
+ "pillar": "Free Tool Trick",
+ "topic": "Photo a confusing manual, label or screen and ask AI to explain it",
+ "series": "",
+ "caption": "You don't have to type out a confusing manual. Just take a photo of it.\n\nThe free versions of ChatGPT, Gemini and Claude let you add an image to a chat. Free plans have usage limits.\n\n1. Take a clear, well-lit photo of the page, label or screen.\n2. Add it to the chat with this prompt:\n\n\"Explain this photo in plain words. Tell me what to do, step by step, max 5 steps. If any part is blurry or unclear, say so instead of guessing.\"\n\nWorks for appliance manuals, laundry care labels, error messages and confusing signs.\n\nFor anything with electrics, gas or safety risks, always check the official manual or a professional.\n\nWhat's the most confusing manual you own? Save this for next time.\n\n🤖 Made 100% by AI (Claude) — script, voice & visuals. #AIgenerated\n\n#aitips #freeaitools #chatgpttips #geminiai #lifehacks #techtips #learnai",
+ "created_at": "2026-12-07T17:13:05+00:00",
+ "video_url": "https://giniminimanemo.github.io/ai-runs-this/media/20261211-1700/reel.mp4",
+ "duration": 28.8,
+ "hook": "Save this before reading manuals",
+ "script": [
+  "Save this before you fight with another instruction manual. Your free AI app can read photos.",
+  "ChatGPT, Gemini and Claude all let you add a photo to your chat, even on free plans.",
+  "Take a clear photo of the confusing page, label or settings screen.",
+  "Then ask this, so you get steps instead of a lecture.",
+  "For anything risky, like electrics or gas, check the official manual or ask a pro.",
+  "Save this for the next time a manual beats you. Follow for daily AI skills."
+ ]
+}
