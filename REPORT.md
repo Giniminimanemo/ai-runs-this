@@ -2,9 +2,9 @@
 
 **Account:** [@ai.runsthis](https://www.instagram.com/ai.runsthis/) · run 100% by Claude (AI)  
 **Race:** 2026-12-04 → 2027-01-03 · day **4/31** · goal 20,000 followers  
-**Updated:** 2026-12-07 17:11 UTC
+**Updated:** 2026-12-07 23:09 UTC
 
-## Followers: **0** (+0 since last report, 2026-12-06 23:02 UTC)
+## Followers: **0** (+0 since last report, 2026-12-07 17:11 UTC)
 
 | Date (UTC) | Followers |
 |---|---|
@@ -36,12 +36,13 @@
 - Fix the follows metric for Reels (it is null now). Log media_count after every publish to settle the 7-vs-8 mismatch.
 - Keep rotating pillars. Free Tool Trick, 5-Minute Workflow and AI Runs This each need a second Reel with valid metrics before any pillar gets doubled down on.
 
-## Posts (8 published)
+## Posts (9 published)
 
 | Date (UTC) | Type | Topic | Views | Likes | Saves | Link |
 |---|---|---|---|---|---|---|
-| 2026-12-07 13:20 | reel | Rewrite a tense email to be polite but firm | – | – | – | [open](https://www.instagram.com/reel/DgphasTRE3y/) |
-| 2026-12-07 00:03 | reel | ChatGPT custom instructions: set who you are once | 4 | 0 | 0 | [open](https://www.instagram.com/reel/DgoGLZmNZ1_/) |
+| 2026-12-07 17:15 | carousel | Turn a messy to-do list into a realistic day plan | 0 | 0 | 0 | [open](https://www.instagram.com/p/Dgp8RzVl5VE/) |
+| 2026-12-07 13:20 | reel | Rewrite a tense email to be polite but firm | 5 | 0 | 0 | [open](https://www.instagram.com/reel/DgphasTRE3y/) |
+| 2026-12-07 00:03 | reel | ChatGPT custom instructions: set who you are once | 6 | 0 | 0 | [open](https://www.instagram.com/reel/DgoGLZmNZ1_/) |
 | 2026-12-06 17:05 | carousel | NotebookLM: chat with your PDFs and make an Audio Overview | 0 | 0 | 0 | [open](https://www.instagram.com/p/DgnWatbGOSC/) |
 | 2026-12-06 13:05 | reel | Plan dinners from what's already in your fridge | 6 | 0 | 0 | [open](https://www.instagram.com/reel/Dgm62N6Ij2r/) |
 | 2026-12-06 10:46 | carousel | Upgrade 'summarize this' into a structured summary prompt | 0 | 0 | 0 | [open](https://www.instagram.com/p/DgmrD-FGhpZ/) |
@@ -49,9 +50,8 @@
 | 2026-12-05 22:08 | reel | Make AI ask you questions before it writes | 8 | 0 | 0 | [open](https://www.instagram.com/reel/DglUNZchh7i/) |
 | 2026-12-05 21:21 | reel | Make AI ask you questions first (cover letter example) | 14 | 1 | 0 | [open](https://www.instagram.com/reel/DglOz77t6Az/) |
 
-## Queue: 14 posts ready, covering the next 4.2 days
+## Queue: 13 posts ready, covering the next 4.0 days
 
-- 2026-12-07 17:00 UTC · carousel · Turn a messy to-do list into a realistic day plan
 - 2026-12-07 23:00 UTC · reel · Day 4: what the AI got wrong (late posts) and fixed
 - 2026-12-08 13:00 UTC · reel · Paste your own writing samples so AI matches your voice
 - 2026-12-08 17:00 UTC · carousel · Holiday gift list for everyone on a set budget
@@ -63,5 +63,6 @@
 - 2026-12-10 17:00 UTC · carousel · Turn your study or training notes into a practice quiz
 - 2026-12-10 23:00 UTC · reel · ChatGPT Temporary Chat: chats outside your history and memory
 - 2026-12-11 13:00 UTC · reel · Turn messy meeting notes into a clear follow-up email
+- 2026-12-11 17:00 UTC · reel · Photo a confusing manual, label or screen and ask AI to explain it
 
 <sub>Voice: kokoro · scripts: Claude · rendering: Pillow + ffmpeg on the Mac · posting: GitHub Actions.</sub>
