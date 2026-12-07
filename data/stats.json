@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-07T07:44:32+00:00",
+ "updated": "2026-12-07T22:42:08+00:00",
  "ig_user_id": "17841442204853389",
  "username": "ai.runsthis",
  "followers": 0,
- "media_count": 7,
+ "media_count": 9,
  "history": [
   {
    "t": "2026-12-05T21:20:02+00:00",
@@ -28,9 +28,48 @@
   {
    "t": "2026-12-07T07:44:32+00:00",
    "followers": 0
+  },
+  {
+   "t": "2026-12-07T22:42:08+00:00",
+   "followers": 0
   }
  ],
  "media": [
+  {
+   "id": "18158424361534971",
+   "caption": "Messy list in, realistic day out. Takes about 5 minutes with any free chatbot.\n\n1) Sort it:\nHere's everything on my plat",
+   "comments_count": 0,
+   "like_count": 0,
+   "media_product_type": "FEED",
+   "media_type": "CAROUSEL_ALBUM",
+   "permalink": "https://www.instagram.com/p/Dgp8RzVl5VE/",
+   "timestamp": "2026-12-07T17:15:08+0000",
+   "insights": {
+    "views": 0,
+    "reach": 0,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0,
+    "follows": 0
+   }
+  },
+  {
+   "id": "17968994445030733",
+   "caption": "Prompt Fix #3: the awkward email.\n\nBEFORE:\nMake this email nicer.\n\nAFTER (copy and fill in the brackets):\nRewrite my ema",
+   "comments_count": 0,
+   "like_count": 0,
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/DgphasTRE3y/",
+   "timestamp": "2026-12-07T13:20:53+0000",
+   "insights": {
+    "views": 5,
+    "reach": 2,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0
+   }
+  },
   {
    "id": "17898012870437109",
    "caption": "You don't have to re-introduce yourself to ChatGPT every time.\n\nCustom instructions are free. Open Settings > Personaliz",
@@ -41,8 +80,8 @@
    "permalink": "https://www.instagram.com/reel/DgoGLZmNZ1_/",
    "timestamp": "2026-12-07T00:03:27+0000",
    "insights": {
-    "views": 4,
-    "reach": 3,
+    "views": 6,
+    "reach": 5,
     "saved": 0,
     "shares": 0,
     "total_interactions": 0
