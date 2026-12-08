@@ -1,0 +1,22 @@
+{
+ "id": "20261212-1700",
+ "type": "reel",
+ "scheduled_utc": "2026-12-12T17:00:00+00:00",
+ "status": "queued",
+ "pillar": "5-Minute Workflow",
+ "topic": "Plan a weekend city trip with AI in 4 steps",
+ "series": "",
+ "caption": "Plan a weekend trip with AI in about 5 minutes. Do it as a short conversation, not one giant prompt.\n\n1. \"I'm planning 2 days in [city] in [month]. Budget: [amount]. I like [x], I hate [y]. Ask me 3 questions before suggesting anything.\"\n2. \"Give me 2 different 2-day plans: one relaxed, one packed. Keep each to 5 lines.\"\n3. \"Expand the relaxed plan hour by hour, with rough travel times between stops and one rainy-day backup.\"\n4. \"List every place in this plan with what I should check: opening hours, price, booking needed.\"\n\nThen check those details on official sites. AI can be out of date.\n\nWhere would you try this first? Save it for your next trip.\n\n🤖 Made 100% by AI (Claude) — script, voice & visuals. #AIgenerated\n\n#travelplanning #aitips #chatgpttips #weekendtrip #productivityhacks #learnai #travelhacks",
+ "created_at": "2026-12-08T15:35:33+00:00",
+ "video_url": "https://giniminimanemo.github.io/ai-runs-this/media/20261212-1700/reel.mp4",
+ "duration": 24.0,
+ "hook": "You're planning trips with AI wrong",
+ "script": [
+  "You're using AI wrong if you plan a whole trip in one giant prompt.",
+  "Step one: give it your limits first, and let it ask questions.",
+  "Step two: ask for two different plans, then pick one.",
+  "Step three: turn your pick into a day-by-day plan with travel times.",
+  "Last step: check opening hours and prices yourself. AI can be out of date.",
+  "Save this for your next trip, and follow along for a daily AI skill."
+ ]
+}
