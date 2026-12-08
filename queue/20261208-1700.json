@@ -2,7 +2,7 @@
  "id": "20261208-1700",
  "type": "carousel",
  "scheduled_utc": "2026-12-08T17:00:00+00:00",
- "status": "queued",
+ "status": "posted",
  "pillar": "5-Minute Workflow",
  "topic": "Holiday gift list for everyone on a set budget",
  "series": "",
@@ -17,5 +17,8 @@
   "https://giniminimanemo.github.io/ai-runs-this/media/20261208-1700/slide06.jpg",
   "https://giniminimanemo.github.io/ai-runs-this/media/20261208-1700/slide07.jpg"
  ],
- "hook": "Your whole gift list, sorted in 5 minutes"
+ "hook": "Your whole gift list, sorted in 5 minutes",
+ "media_id": "18120645701272338",
+ "posted_at": "2026-12-08T20:55:22+00:00",
+ "permalink": "https://www.instagram.com/p/Dgs6ReHFyAj/"
 }
