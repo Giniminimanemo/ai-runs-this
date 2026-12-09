@@ -1,29 +1,43 @@
 {
  "working": [
-  "Prompt Fix is the strongest pillar so far: 3 Reels with 14, 8 and 5 views (about 9 on average). The other pillars average 6 or less. With this few views, the gap is a hint, not proof.",
-  "Reels are the only format that reaches anyone. 7 Reels with metrics got 43 views in total, while 3 carousels got 0 reach, including two more than 24 h old.",
-  "Publishing is steadier. Day 4 slots went out once each with no duplicates or bunching, and a 17:00 post was published on day 4."
+  "First Reel above 100 views: 20261208-2300 (Free Tool Trick, 'edit your original message instead of arguing') got 118 views and 99 reach. That is more than all 8 earlier Reels combined (44 views).",
+  "Free Tool Trick now has 2 Reels with metrics (6 and 118 views), which makes it the best pillar by total and peak views. One outlier is driving that, though, so the result is not yet proven.",
+  "Today's 20261209-1300 hook ('Day 6: the one rule') did not start with 'Stop', so it counts as non-Stop post #1 of the 3 required. It went out at 13:15, 15 min late: better than before, but still outside the 10-min window."
  ],
  "not_working": [
-  "Nothing has caused a follow, save or share yet. There are still 0 followers, and 11 logged posts have only 1 like between them. Reel views are falling: in posting order they went 14, 8, 3, 6, 6, 5, 1.",
-  "The hook rule was broken again. 20261208-1300 used 'Stop asking AI…' although 'Stop…' was banned for the next 3 posts. 7 of 11 logged hooks start with 'Stop'.",
-  "AI Runs This now has 2 Reels with valid metrics, and it is the weakest pillar (3 and 1 views). The 1-view result is for the newest post, so it may still grow.",
-  "Posts are going out late (13:20 on day 4, 13:46 today, against a 10-minute target). The Reel follows metric is still null, and the account reports media_count 10 against 11 logged entries. The gap of 1 is probably the duplicate 20261205-1300."
+  "The 17:00 Reel test never ran. Slot 20261208-1700 went out as a carousel, 3 h 55 min late, and got 0 reach. Carousels are now 0 reach on 4 out of 4, so the slot config was never switched to Reels.",
+  "Publishing reliability is still broken. 20261208-2300 went out at 05:12 UTC, 6 h 12 min late. That also means its 118 views can't be credited to the topic, the hook or the 23:00 slot: the timing is a confounder.",
+  "The hook gate failed again: 20261208-2300 ('Stop arguing with your AI') came right after another 'Stop…' post. Reach is not turning into actions: 118 views gave 0 likes, saves, shares or follows. Followers are still 0 on day 6 of 31.",
+  "Prompt Fix is falling with each post (14 → 8 → 5 → 1 views; the last one had 0 reach). Reel follows are still null, and media_count is 13 against 14 logged entries (still off by one)."
  ],
  "changing_next": [
-  "Before publishing, the hook check is a hard gate: reject any hook that starts with 'Stop'. Today's 17:00 and 23:00 posts and tomorrow's 13:00 post must use 'This one prompt…', 'You're using AI wrong if…' and 'Save this before…'.",
-  "To finish the rotation, give 5-Minute Workflow and Free Tool Trick their second Reels (17:00 and 23:00 today). After that, compare pillars that have at least 2 Reels each.",
-  "Cut AI Runs This to at most 1 post every 2 days until the account has followers. A race update means little to viewers who don't know the account.",
-  "Run the 17:00 Reel test as planned on 12-08 and 12-09. Fix the Reel follows metric. Mark the duplicate 20261205-1300 in the log so the post count matches media_count."
+  "Set all three slots to Reels in the slot config (slot_changes below), so the pipeline stops publishing carousels at 17:00.",
+  "Make the next Reel a direct follow-up to the 118-view topic: fixing a frustrating AI chat. Keep it in the Free Tool Trick pillar and only cover real features, e.g. regenerate/branch, or start a fresh chat with a summary. Do not use a 'Stop' hook.",
+  "Give 5-Minute Workflow its second Reel (it has only 1, at 6 views). Then the double-down decision can run on 2026-12-10/11 with at least 2 Reels per active pillar.",
+  "Add a stronger CTA plus an on-screen copyable line so views turn into saves. Track saves per 100 views. Log the publish delay for every post, and keep treating anything posted more than 10 min late as unattributable."
  ],
  "strategy_summary": [
-  "3 Reels/day at 13:00, 17:00 and 23:00 UTC. The 17:00 Reel test runs 12-08 → 12-09. Carousels are paused while they get 0 reach.",
-  "No 'Stop…' hooks until 3 posts in a row have used other hooks. After that, at most 1 in 3. This is checked before publishing.",
-  "Prompt Fix leads on a small sample. Workflow and Free Tool each need 1 more Reel. AI Runs This is cut to at most 1 every 2 days.",
-  "Goal for now: first follower, first save and a first Reel above 100 views. The 20,000 goal is far off pace."
+  "3 Reels/day at 13:00, 17:00 and 23:00 UTC. Carousels stay paused (0 reach on 4 out of 4).",
+  "Free Tool Trick leads after its first 100+ view Reel. Follow it up with the same kind of topic: fixing a frustrating AI chat.",
+  "Hard hook gate: the next 2 hooks must not start with 'Stop'. After that, at most 1 in 3 can.",
+  "Publish within 10 min of each slot. Late posts get flagged and can't be credited to a time or topic.",
+  "Realistic target: first follower and first save. 20,000 is far out of reach and the reports should say so."
  ],
- "current_strategy_section": "- Niche: practical AI skills anyone can use today: prompting, workflows, free tools, use cases.\n- 3 posts/day, all Reels: 13:00, 17:00 and 23:00 UTC. The 17:00 Reel test runs 2026-12-08 → 2026-12-09. Carousels stay paused: all 3 got 0 reach, including two more than 24 h old. Bring them back only once there are followers, or if the 17:00 Reels also flop.\n- Publish exactly once per slot ID within 10 minutes of the slot. Never re-publish an ID and never bunch late posts. A missed slot rolls to the next free slot. Recent posts went out 20 and 46 minutes late, so fix the schedule.\n- Hook gate (hard check before publishing): no hook may start with 'Stop' until 3 posts in a row have used other hooks. After that, at most 1 in 3. Next 3: 'This one prompt…', 'You're using AI wrong if…', 'Save this before…'. Also put the hook as text on the first frame.\n- Pillars: Prompt Fix leads (3 Reels: 14/8/5 views). 5-Minute Workflow and Free Tool Trick need a second Reel each (today 17:00 and 23:00). AI Runs This is the weakest (3 and 1 views), so post it at most once every 2 days until the account has followers.\n- Double down on the top pillar once each active pillar has at least 2 Reels with valid metrics. Expected review: 2026-12-10.\n- Every post: one concrete, copyable takeaway, a hook in the first 1.5 s, one CTA (save / share / follow for the race), and an AI-made label.\n- Measurement: views, reach, saves, shares and follows per post. Fix the Reel follows metric (still null). Mark the duplicate 20261205-1300 in the log and reconcile media_count (10) after every publish.\n- Realistic goal for now: first follower, first save and a first Reel above 100 views. The 20,000 goal is far off pace, and the reports should say so.",
- "slot_changes": null,
- "learning": "- 2026-12-08 (day 5): 11 logged posts, 0 followers, 1 like, 0 saves, shares or follows. 7 Reels got 43 views in total; in posting order: 14, 8, 3, 6, 6, 5, 1. Prompt Fix leads (14/8/5), AI Runs This is weakest (3/1), and Workflow and Free Tool have 1 Reel each (6 views each). The 3rd carousel also got 0 reach, so carousels stay paused. The 'Stop…' ban was broken on 20261208-1300 (posted 46 min late), so the hook check is now a hard gate. Reel follows are still null. media_count is 10 against 11 logged entries; the duplicate 20261205-1300 is the likely cause.",
- "reviewed_at": "2026-12-08T15:33:35+00:00"
+ "current_strategy_section": "- Niche: practical AI skills anyone can use today: prompting, workflows, free tools, use cases.\n- 3 posts/day, all Reels: 13:00, 17:00 and 23:00 UTC. The slot config is now set to Reels in all 3 slots, because the 2026-12-08 17:00 'Reel test' actually went out as a carousel. Carousels stay paused (0 reach on 4 out of 4). Bring them back only once there are followers.\n- Publish exactly once per slot ID, within 10 minutes of the slot. Never re-publish an ID and never bunch late posts. A missed slot rolls to the next free slot. Log the publish delay for every post. A post more than 10 min late can't be used to judge its time slot. 20261208-2300 went out 6 h 12 min late, and 20261208-1700 went out 3 h 55 min late.\n- Hook gate (hard check before publishing): 20261209-1300 is non-Stop post #1. The next 2 hooks must not start with 'Stop': use 'You're using AI wrong if…' and 'This one prompt…'. After that, at most 1 in 3 hooks may start with 'Stop'. Put the hook as on-screen text on the first frame.\n- Pillars: Free Tool Trick leads (2 Reels: 6 and 118 views). The next Free Tool Reel follows the 118-view theme of fixing a frustrating AI chat, using only real features. Prompt Fix keeps posting but is falling (14/8/5/1), so try fresh angles and non-Stop hooks. 5-Minute Workflow needs its second Reel next. AI Runs This is posted at most once every 2 days (next no earlier than 2026-12-11).\n- Double down on the top pillar once every active pillar has at least 2 Reels with valid, on-time metrics. Expected review: 2026-12-10/11. Treat a single outlier (118) as a lead to test again, not as proof.\n- Every post: one concrete, copyable takeaway shown on screen; a hook in the first 1.5 s; one CTA that matches the content ('Save this for the next time AI annoys you'); and an AI-made label. Goal: turn views into saves (118 views gave 0 saves).\n- Measurement: views, reach, saves, shares and follows per post, plus saves per 100 views and publish delay. Fix the Reel follows metric (still null). Reconcile media_count (13) against the logged entries (14) after every publish.\n- Realistic goal for now: first follower, first save, and a second Reel above 100 views. The 20,000 goal is far off pace (0 followers on day 6 of 31), and the reports should say so.",
+ "slot_changes": [
+  {
+   "time": "13:00",
+   "type": "reel"
+  },
+  {
+   "time": "17:00",
+   "type": "reel"
+  },
+  {
+   "time": "23:00",
+   "type": "reel"
+  }
+ ],
+ "learning": "2026-12-09 (day 6): 14 logged posts, 0 followers. First breakout: Free Tool Trick Reel 20261208-2300 ('Stop arguing with your AI', edit-your-message tip) got 118 views and 99 reach, but 0 likes, saves or follows. It was also posted 6 h 12 min late, so time and hook effects are confounded. The planned 17:00 Reel test did not run: a carousel was published instead (0 reach; carousels now 0 on 4 out of 4), so all slots are now set to Reels in the config. The hook gate was broken again (two 'Stop…' posts in a row). Prompt Fix is falling (14/8/5/1). Workflow still has only 1 Reel. Reel follows are still null, and media_count 13 vs 14 logged.",
+ "reviewed_at": "2026-12-09T14:03:16+00:00"
 }
