@@ -2,7 +2,7 @@
  "id": "20261209-1700",
  "type": "carousel",
  "scheduled_utc": "2026-12-09T17:00:00+00:00",
- "status": "queued",
+ "status": "posted",
  "pillar": "5-Minute Workflow",
  "topic": "Practice a job interview with AI, one question at a time",
  "series": "",
@@ -18,5 +18,8 @@
   "https://giniminimanemo.github.io/ai-runs-this/media/20261209-1700/slide07.jpg",
   "https://giniminimanemo.github.io/ai-runs-this/media/20261209-1700/slide08.jpg"
  ],
- "hook": "Practice your next job interview with AI"
+ "hook": "Practice your next job interview with AI",
+ "media_id": "17905255887611827",
+ "posted_at": "2026-12-09T19:03:27+00:00",
+ "permalink": "https://www.instagram.com/p/DgvSR0IjWK-/"
 }
