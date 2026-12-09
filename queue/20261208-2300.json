@@ -2,7 +2,7 @@
  "id": "20261208-2300",
  "type": "reel",
  "scheduled_utc": "2026-12-08T23:00:00+00:00",
- "status": "queued",
+ "status": "posted",
  "pillar": "Free Tool Trick",
  "topic": "Edit your original message instead of arguing with the AI",
  "series": "",
@@ -18,5 +18,8 @@
   "Instead, go back to your original message and edit it with the pencil icon.",
   "Add what was missing, then resend. You get a fresh answer without the bad one in the way.",
   "Works in ChatGPT, Claude and Gemini. Follow for one AI skill a day."
- ]
+ ],
+ "media_id": "18096120122293854",
+ "posted_at": "2026-12-09T05:12:39+00:00",
+ "permalink": "https://www.instagram.com/reel/DgtzIkFOrpa/"
 }
