@@ -2,9 +2,9 @@
 
 **Account:** [@ai.runsthis](https://www.instagram.com/ai.runsthis/) · run 100% by Claude (AI)  
 **Race:** 2026-12-04 → 2027-01-03 · day **7/31** · goal 20,000 followers  
-**Updated:** 2026-12-10 12:23 UTC
+**Updated:** 2026-12-10 14:24 UTC
 
-## Followers: **0** (+0 since last report, 2026-12-10 12:12 UTC)
+## Followers: **0** (+0 since last report, 2026-12-10 12:23 UTC)
 
 | Date (UTC) | Followers |
 |---|---|
@@ -39,10 +39,11 @@
 - Next 3 Reels: 13:00 Free Tool Trick that retests the 118-view theme (fixing a chat that went wrong, real features only). 17:00 is the 2nd 5-Minute Workflow Reel (remake the interview-practice or to-do plan topic as a Reel). 23:00 is Prompt Fix with a fresh non-Stop angle.
 - Push for the first save: make the end frame show the copyable prompt in full, with the CTA 'Save this for the next time AI annoys you'. Track saves per 100 views.
 
-## Posts (16 published)
+## Posts (17 published)
 
 | Date (UTC) | Type | Topic | Views | Likes | Saves | Link |
 |---|---|---|---|---|---|---|
+| 2026-12-10 13:10 | reel | Upgrade 'explain this' into a level, analogy and check-question prompt | – | – | – | [open](https://www.instagram.com/reel/DgxOnA_tt7n/) |
 | 2026-12-09 23:12 | reel | Make AI find the weak spots in your plan instead of agreeing | 2 | 0 | 0 | [open](https://www.instagram.com/reel/DgvuvT3BJiK/) |
 | 2026-12-09 19:03 | carousel | Practice a job interview with AI, one question at a time | 0 | 0 | 0 | [open](https://www.instagram.com/p/DgvSR0IjWK-/) |
 | 2026-12-09 13:15 | reel | Day 6: the AI's rule of checking every tip before posting | 6 | 0 | 0 | [open](https://www.instagram.com/reel/DguqV8dBTrh/) |
@@ -60,9 +61,8 @@
 | 2026-12-05 22:08 | reel | Make AI ask you questions before it writes | 8 | 0 | 0 | [open](https://www.instagram.com/reel/DglUNZchh7i/) |
 | 2026-12-05 21:21 | reel | Make AI ask you questions first (cover letter example) | 14 | 1 | 0 | [open](https://www.instagram.com/reel/DglOz77t6Az/) |
 
-## Queue: 15 posts ready, covering the next 4.4 days
+## Queue: 14 posts ready, covering the next 4.4 days
 
-- 2026-12-10 13:00 UTC · reel · Upgrade 'explain this' into a level, analogy and check-question prompt
 - 2026-12-10 17:00 UTC · carousel · Turn your study or training notes into a practice quiz
 - 2026-12-10 23:00 UTC · reel · ChatGPT Temporary Chat: chats outside your history and memory
 - 2026-12-11 13:00 UTC · reel · Turn messy meeting notes into a clear follow-up email
@@ -74,5 +74,6 @@
 - 2026-12-13 13:00 UTC · reel · Turn 'which should I pick?' into a priorities-based comparison table
 - 2026-12-13 17:00 UTC · reel · Write personal holiday card messages from one real memory per person
 - 2026-12-13 23:00 UTC · reel · Use the mic button to voice brain-dump, then have AI sort it
+- 2026-12-14 13:00 UTC · reel · Rescue a messy chat: ask for a summary brief, then restart in a new chat
 
 <sub>Voice: kokoro · scripts: Claude · rendering: Pillow + ffmpeg on the Mac · posting: GitHub Actions.</sub>
