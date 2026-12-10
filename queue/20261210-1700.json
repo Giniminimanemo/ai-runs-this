@@ -2,7 +2,7 @@
  "id": "20261210-1700",
  "type": "carousel",
  "scheduled_utc": "2026-12-10T17:00:00+00:00",
- "status": "queued",
+ "status": "posted",
  "pillar": "5-Minute Workflow",
  "topic": "Turn your study or training notes into a practice quiz",
  "series": "",
@@ -18,5 +18,8 @@
   "https://giniminimanemo.github.io/ai-runs-this/media/20261210-1700/slide07.jpg",
   "https://giniminimanemo.github.io/ai-runs-this/media/20261210-1700/slide08.jpg"
  ],
- "hook": "Turn your notes into a practice quiz"
+ "hook": "Turn your notes into a practice quiz",
+ "media_id": "18167573233448969",
+ "posted_at": "2026-12-10T23:04:01+00:00",
+ "permalink": "https://www.instagram.com/p/DgySmlEjEWY/"
 }
