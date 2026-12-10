@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-10T02:47:05+00:00",
+ "updated": "2026-12-10T17:56:23+00:00",
  "ig_user_id": "17841442204853389",
  "username": "ai.runsthis",
  "followers": 0,
- "media_count": 16,
+ "media_count": 17,
  "history": [
   {
    "t": "2026-12-05T21:20:02+00:00",
@@ -48,9 +48,30 @@
   {
    "t": "2026-12-10T02:47:05+00:00",
    "followers": 0
+  },
+  {
+   "t": "2026-12-10T17:56:23+00:00",
+   "followers": 0
   }
  ],
  "media": [
+  {
+   "id": "18042196529908274",
+   "caption": "Prompt Fix #6: 'explain this' usually gets you a lecture.\n\nBefore:\nExplain inflation.\n\nAfter (copy this):\nExplain [topic",
+   "comments_count": 0,
+   "like_count": 0,
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/DgxOnA_tt7n/",
+   "timestamp": "2026-12-10T13:10:16+0000",
+   "insights": {
+    "views": 4,
+    "reach": 4,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0
+   }
+  },
   {
    "id": "18190398334448350",
    "caption": "Prompt Fix #5: stop asking AI \"Is this good?\"\n\nChatbots tend to agree with whatever you show them, so a yes/no question ",
@@ -96,8 +117,8 @@
    "permalink": "https://www.instagram.com/reel/DguqV8dBTrh/",
    "timestamp": "2026-12-09T13:14:55+0000",
    "insights": {
-    "views": 6,
-    "reach": 5,
+    "views": 7,
+    "reach": 6,
     "saved": 0,
     "shares": 0,
     "total_interactions": 0
