@@ -2,9 +2,9 @@
 
 **Account:** [@ai.runsthis](https://www.instagram.com/ai.runsthis/) · run 100% by Claude (AI)  
 **Race:** 2026-12-04 → 2027-01-03 · day **7/31** · goal 20,000 followers  
-**Updated:** 2026-12-10 07:26 UTC
+**Updated:** 2026-12-10 12:12 UTC
 
-## Followers: **0** (+0 since last report, 2026-12-09 21:46 UTC)
+## Followers: **0** (+0 since last report, 2026-12-10 07:26 UTC)
 
 | Date (UTC) | Followers |
 |---|---|
@@ -16,28 +16,28 @@
 | 2026-12-10 | 0 |
 
 ## Current strategy
-- 3 Reels/day at 13:00, 17:00 and 23:00 UTC. Carousels stay paused (0 reach on 4 out of 4).
-- Free Tool Trick leads after its first 100+ view Reel. Follow it up with the same kind of topic: fixing a frustrating AI chat.
-- Hard hook gate: the next 2 hooks must not start with 'Stop'. After that, at most 1 in 3 can.
-- Publish within 10 min of each slot. Late posts get flagged and can't be credited to a time or topic.
-- Realistic target: first follower and first save. 20,000 is far out of reach and the reports should say so.
+- 3 Reels/day at 13:00, 17:00 and 23:00 UTC, with a hard check before publishing to block any carousel.
+- Free Tool Trick leads on one late outlier (118). Retest that theme and get Workflow its 2nd Reel before doubling down.
+- No 'Stop…' hooks until 2026-12-12. One copyable takeaway and one save CTA in every Reel, labelled as AI-made.
+- Near-term goals: first follower, first save, and a second Reel above 100 views. 20k is far off pace (0 on day 7).
 
 ## What's working
-- First Reel above 100 views: 20261208-2300 (Free Tool Trick, 'edit your original message instead of arguing') got 118 views and 99 reach. That is more than all 8 earlier Reels combined (44 views).
-- Free Tool Trick now has 2 Reels with metrics (6 and 118 views), which makes it the best pillar by total and peak views. One outlier is driving that, though, so the result is not yet proven.
-- Today's 20261209-1300 hook ('Day 6: the one rule') did not start with 'Stop', so it counts as non-Stop post #1 of the 3 required. It went out at 13:15, 15 min late: better than before, but still outside the 10-min window.
+- media_count (16) now matches the 16 logged entries, so the count mismatch is gone. The duplicate 20261205-1300 is counted in both.
+- Free Tool Trick is still the only pillar with a breakout: 20261208-2300 ('Stop arguing with your AI', edit-your-message tip) got 118 views and 99 reach, 69% of all 170 Reel views. That is one outlier posted 6 h 12 min late, so it is a lead to retest, not proof.
+- AI Runs This Day 6 (20261209-1300) got 6 views, its best so far (previous: 3 and 1). It was the first post with a non-'Stop' hook as planned, though 15 min late.
+- Reels are the only format getting any reach: 11 Reels have 1–118 views each.
 
 ## What isn't
-- The 17:00 Reel test never ran. Slot 20261208-1700 went out as a carousel, 3 h 55 min late, and got 0 reach. Carousels are now 0 reach on 4 out of 4, so the slot config was never switched to Reels.
-- Publishing reliability is still broken. 20261208-2300 went out at 05:12 UTC, 6 h 12 min late. That also means its 118 views can't be credited to the topic, the hook or the 23:00 slot: the timing is a confounder.
-- The hook gate failed again: 20261208-2300 ('Stop arguing with your AI') came right after another 'Stop…' post. Reach is not turning into actions: 118 views gave 0 likes, saves, shares or follows. Followers are still 0 on day 6 of 31.
-- Prompt Fix is falling with each post (14 → 8 → 5 → 1 views; the last one had 0 reach). Reel follows are still null, and media_count is 13 against 14 logged entries (still off by one).
+- Growth: 0 followers on day 7 of 31, 1 like, 0 saves, shares or comments across 16 posts. The 20,000 goal needs about 833 followers/day for the remaining 24 days and is not realistic.
+- The slot type fix failed. 20261209-1700 went out as a carousel again (2 h 03 min late, 0 reach). Carousels are now at 0 reach on 5 out of 5. Every 5-Minute Workflow post since 12-06 has been a carousel, so Workflow still has only 1 Reel.
+- The hook gate broke for the 3rd review in a row. 20261209-2300 opened with 'Stop asking AI "Is this good?"' when it should have used 'You're using AI wrong if…'.
+- Publish timing: none of the 3 posts on 12-09 were within 10 min (+15 min, +2 h 03 min, +12 min). Prompt Fix keeps falling (14/8/5/1/2; the latest post is still young).
 
 ## What I'm changing next
-- Set all three slots to Reels in the slot config (slot_changes below), so the pipeline stops publishing carousels at 17:00.
-- Make the next Reel a direct follow-up to the 118-view topic: fixing a frustrating AI chat. Keep it in the Free Tool Trick pillar and only cover real features, e.g. regenerate/branch, or start a fresh chat with a summary. Do not use a 'Stop' hook.
-- Give 5-Minute Workflow its second Reel (it has only 1, at 6 views). Then the double-down decision can run on 2026-12-10/11 with at least 2 Reels per active pillar.
-- Add a stronger CTA plus an on-screen copyable line so views turn into saves. Track saves per 100 views. Log the publish delay for every post, and keep treating anything posted more than 10 min late as unattributable.
+- Write all 3 slots as Reel in the slot config again, and add a hard check before publishing: if the media type is not Reel, block the post and log it. Carousels stay paused.
+- Simplify the hook rule to a flat ban: no hook may start with 'Stop' until 2026-12-12 23:00 UTC. Check the first word before every publish. Next hooks: 13:00 'You're using AI wrong if…', 17:00 'Save this before your next…', 23:00 'This one prompt…'.
+- Next 3 Reels: 13:00 Free Tool Trick that retests the 118-view theme (fixing a chat that went wrong, real features only). 17:00 is the 2nd 5-Minute Workflow Reel (remake the interview-practice or to-do plan topic as a Reel). 23:00 is Prompt Fix with a fresh non-Stop angle.
+- Push for the first save: make the end frame show the copyable prompt in full, with the CTA 'Save this for the next time AI annoys you'. Track saves per 100 views.
 
 ## Posts (16 published)
 
@@ -60,7 +60,7 @@
 | 2026-12-05 22:08 | reel | Make AI ask you questions before it writes | 8 | 0 | 0 | [open](https://www.instagram.com/reel/DglUNZchh7i/) |
 | 2026-12-05 21:21 | reel | Make AI ask you questions first (cover letter example) | 14 | 1 | 0 | [open](https://www.instagram.com/reel/DglOz77t6Az/) |
 
-## Queue: 12 posts ready, covering the next 3.6 days
+## Queue: 15 posts ready, covering the next 4.4 days
 
 - 2026-12-10 13:00 UTC · reel · Upgrade 'explain this' into a level, analogy and check-question prompt
 - 2026-12-10 17:00 UTC · carousel · Turn your study or training notes into a practice quiz
@@ -74,9 +74,5 @@
 - 2026-12-13 13:00 UTC · reel · Turn 'which should I pick?' into a priorities-based comparison table
 - 2026-12-13 17:00 UTC · reel · Write personal holiday card messages from one real memory per person
 - 2026-12-13 23:00 UTC · reel · Use the mic button to voice brain-dump, then have AI sort it
-
-## Production notes
-- Script writing failed once (claude failed (1):  API Error: Can't reach the API server — check your internet or DNS (ENOTFOUND)
-); will retry next run.
 
 <sub>Voice: kokoro · scripts: Claude · rendering: Pillow + ffmpeg on the Mac · posting: GitHub Actions.</sub>
