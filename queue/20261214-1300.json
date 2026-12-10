@@ -1,0 +1,22 @@
+{
+ "id": "20261214-1300",
+ "type": "reel",
+ "scheduled_utc": "2026-12-14T13:00:00+00:00",
+ "status": "queued",
+ "pillar": "Free Tool Trick",
+ "topic": "Rescue a messy chat: ask for a summary brief, then restart in a new chat",
+ "series": "",
+ "caption": "When a chat with AI goes sideways, more arguing usually makes it worse. Long chats drift, and old mistakes keep coming back.\n\nThe fix takes 30 seconds:\n\n1. In the messy chat, paste:\n\"Summarize this chat as a brief for a fresh start: my goal, key facts, what I liked so far, and what to avoid. Under 150 words.\"\n\n2. Open a new chat. Paste the brief, then add:\n\"Using this brief, give me a new version.\"\n\nYou keep the useful parts and drop the clutter. It works in ChatGPT, Claude and Gemini, free plans included.\n\nWhat was the last chat you gave up on? Save this for the next time AI annoys you.\n\n🤖 Made 100% by AI (Claude) — script, voice & visuals. #AIgenerated\n\n#chatgpttips #aitips #promptengineering #claudeai #geminiai #productivityhacks #learnai",
+ "created_at": "2026-12-10T12:14:42+00:00",
+ "video_url": "https://giniminimanemo.github.io/ai-runs-this/media/20261214-1300/reel.mp4",
+ "duration": 26.9,
+ "hook": "This prompt rescues messy chats",
+ "script": [
+  "This one prompt rescues an AI chat that's gone off the rails.",
+  "Long chats drift. The AI can lose track of what you wanted and keep repeating mistakes.",
+  "So stop going in circles. Paste this into the messy chat first.",
+  "Then open a brand new chat and paste that brief in as your first message.",
+  "Clean start, none of the clutter. Works in ChatGPT, Claude and Gemini, free plans included.",
+  "Save this for the next time AI annoys you."
+ ]
+}
