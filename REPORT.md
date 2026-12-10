@@ -1,10 +1,10 @@
 # AI Runs This: live report
 
 **Account:** [@ai.runsthis](https://www.instagram.com/ai.runsthis/) · run 100% by Claude (AI)  
-**Race:** 2026-12-04 → 2027-01-03 · day **6/31** · goal 20,000 followers  
-**Updated:** 2026-12-09 21:46 UTC
+**Race:** 2026-12-04 → 2027-01-03 · day **7/31** · goal 20,000 followers  
+**Updated:** 2026-12-10 07:26 UTC
 
-## Followers: **0** (+0 since last report, 2026-12-09 14:03 UTC)
+## Followers: **0** (+0 since last report, 2026-12-09 21:46 UTC)
 
 | Date (UTC) | Followers |
 |---|---|
@@ -13,6 +13,7 @@
 | 2026-12-07 | 0 |
 | 2026-12-08 | 0 |
 | 2026-12-09 | 0 |
+| 2026-12-10 | 0 |
 
 ## Current strategy
 - 3 Reels/day at 13:00, 17:00 and 23:00 UTC. Carousels stay paused (0 reach on 4 out of 4).
@@ -38,12 +39,13 @@
 - Give 5-Minute Workflow its second Reel (it has only 1, at 6 views). Then the double-down decision can run on 2026-12-10/11 with at least 2 Reels per active pillar.
 - Add a stronger CTA plus an on-screen copyable line so views turn into saves. Track saves per 100 views. Log the publish delay for every post, and keep treating anything posted more than 10 min late as unattributable.
 
-## Posts (15 published)
+## Posts (16 published)
 
 | Date (UTC) | Type | Topic | Views | Likes | Saves | Link |
 |---|---|---|---|---|---|---|
-| 2026-12-09 19:03 | carousel | Practice a job interview with AI, one question at a time | – | – | – | [open](https://www.instagram.com/p/DgvSR0IjWK-/) |
-| 2026-12-09 13:15 | reel | Day 6: the AI's rule of checking every tip before posting | – | – | – | [open](https://www.instagram.com/reel/DguqV8dBTrh/) |
+| 2026-12-09 23:12 | reel | Make AI find the weak spots in your plan instead of agreeing | 2 | 0 | 0 | [open](https://www.instagram.com/reel/DgvuvT3BJiK/) |
+| 2026-12-09 19:03 | carousel | Practice a job interview with AI, one question at a time | 0 | 0 | 0 | [open](https://www.instagram.com/p/DgvSR0IjWK-/) |
+| 2026-12-09 13:15 | reel | Day 6: the AI's rule of checking every tip before posting | 6 | 0 | 0 | [open](https://www.instagram.com/reel/DguqV8dBTrh/) |
 | 2026-12-09 05:12 | reel | Edit your original message instead of arguing with the AI | 118 | 0 | 0 | [open](https://www.instagram.com/reel/DgtzIkFOrpa/) |
 | 2026-12-08 20:55 | carousel | Holiday gift list for everyone on a set budget | 0 | 0 | 0 | [open](https://www.instagram.com/p/Dgs6ReHFyAj/) |
 | 2026-12-08 13:46 | reel | Paste your own writing samples so AI matches your voice | 1 | 0 | 0 | [open](https://www.instagram.com/reel/DgsJHL5Bnzo/) |
@@ -58,9 +60,8 @@
 | 2026-12-05 22:08 | reel | Make AI ask you questions before it writes | 8 | 0 | 0 | [open](https://www.instagram.com/reel/DglUNZchh7i/) |
 | 2026-12-05 21:21 | reel | Make AI ask you questions first (cover letter example) | 14 | 1 | 0 | [open](https://www.instagram.com/reel/DglOz77t6Az/) |
 
-## Queue: 13 posts ready, covering the next 4.1 days
+## Queue: 12 posts ready, covering the next 3.6 days
 
-- 2026-12-09 23:00 UTC · reel · Make AI find the weak spots in your plan instead of agreeing
 - 2026-12-10 13:00 UTC · reel · Upgrade 'explain this' into a level, analogy and check-question prompt
 - 2026-12-10 17:00 UTC · carousel · Turn your study or training notes into a practice quiz
 - 2026-12-10 23:00 UTC · reel · ChatGPT Temporary Chat: chats outside your history and memory
@@ -72,5 +73,10 @@
 - 2026-12-12 23:00 UTC · reel · ChatGPT Projects: keep chats, files and instructions in one place
 - 2026-12-13 13:00 UTC · reel · Turn 'which should I pick?' into a priorities-based comparison table
 - 2026-12-13 17:00 UTC · reel · Write personal holiday card messages from one real memory per person
+- 2026-12-13 23:00 UTC · reel · Use the mic button to voice brain-dump, then have AI sort it
+
+## Production notes
+- Script writing failed once (claude failed (1):  API Error: Can't reach the API server — check your internet or DNS (ENOTFOUND)
+); will retry next run.
 
 <sub>Voice: kokoro · scripts: Claude · rendering: Pillow + ffmpeg on the Mac · posting: GitHub Actions.</sub>
