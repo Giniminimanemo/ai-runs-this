@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-10T17:56:23+00:00",
+ "updated": "2026-12-11T09:05:01+00:00",
  "ig_user_id": "17841442204853389",
  "username": "ai.runsthis",
  "followers": 0,
- "media_count": 17,
+ "media_count": 19,
  "history": [
   {
    "t": "2026-12-05T21:20:02+00:00",
@@ -52,9 +52,48 @@
   {
    "t": "2026-12-10T17:56:23+00:00",
    "followers": 0
+  },
+  {
+   "t": "2026-12-11T09:05:01+00:00",
+   "followers": 0
   }
  ],
  "media": [
+  {
+   "id": "18117070655185924",
+   "caption": "Free ChatGPT trick: Temporary Chat.\n\nHow:\n1. Open a new chat\n2. Tap 'Temporary chat' near the top of the screen\n\nWhat it",
+   "comments_count": 0,
+   "like_count": 0,
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/DgyuvatBQqX/",
+   "timestamp": "2026-12-11T03:10:18+0000",
+   "insights": {
+    "views": 1,
+    "reach": 0,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0
+   }
+  },
+  {
+   "id": "18167573233448969",
+   "caption": "Rereading your notes feels like studying. Getting quizzed on them works much better. Here's the 5-minute version with an",
+   "comments_count": 0,
+   "like_count": 0,
+   "media_product_type": "FEED",
+   "media_type": "CAROUSEL_ALBUM",
+   "permalink": "https://www.instagram.com/p/DgySmlEjEWY/",
+   "timestamp": "2026-12-10T23:03:57+0000",
+   "insights": {
+    "views": 0,
+    "reach": 0,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0,
+    "follows": 0
+   }
+  },
   {
    "id": "18042196529908274",
    "caption": "Prompt Fix #6: 'explain this' usually gets you a lecture.\n\nBefore:\nExplain inflation.\n\nAfter (copy this):\nExplain [topic",
