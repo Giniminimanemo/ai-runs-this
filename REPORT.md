@@ -2,9 +2,9 @@
 
 **Account:** [@ai.runsthis](https://www.instagram.com/ai.runsthis/) · run 100% by Claude (AI)  
 **Race:** 2026-12-04 → 2027-01-03 · day **8/31** · goal 20,000 followers  
-**Updated:** 2026-12-11 10:17 UTC
+**Updated:** 2026-12-11 12:21 UTC
 
-## Followers: **0** (+0 since last report, 2026-12-10 16:28 UTC)
+## Followers: **0** (+0 since last report, 2026-12-11 10:17 UTC)
 
 | Date (UTC) | Followers |
 |---|---|
@@ -64,7 +64,7 @@
 | 2026-12-05 22:08 | reel | Make AI ask you questions before it writes | 8 | 0 | 0 | [open](https://www.instagram.com/reel/DglUNZchh7i/) |
 | 2026-12-05 21:21 | reel | Make AI ask you questions first (cover letter example) | 14 | 1 | 0 | [open](https://www.instagram.com/reel/DglOz77t6Az/) |
 
-## Queue: 15 posts ready, covering the next 4.5 days
+## Queue: 15 posts ready, covering the next 4.4 days
 
 - 2026-12-11 13:00 UTC · reel · Turn messy meeting notes into a clear follow-up email
 - 2026-12-11 17:00 UTC · reel · Photo a confusing manual, label or screen and ask AI to explain it
