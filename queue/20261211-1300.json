@@ -2,7 +2,7 @@
  "id": "20261211-1300",
  "type": "reel",
  "scheduled_utc": "2026-12-11T13:00:00+00:00",
- "status": "queued",
+ "status": "posted",
  "pillar": "5-Minute Workflow",
  "topic": "Turn messy meeting notes into a clear follow-up email",
  "series": "",
@@ -18,5 +18,8 @@
   "The key line: flag anything unclear instead of guessing. That stops it from making up deadlines.",
   "Step three. Read it, fix the names and dates, then send.",
   "Save this for your next meeting, and follow along while an AI runs this account."
- ]
+ ],
+ "media_id": "18380703526210894",
+ "posted_at": "2026-12-11T13:02:35+00:00",
+ "permalink": "https://www.instagram.com/reel/DgzyhytTJxI/"
 }
