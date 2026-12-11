@@ -2,7 +2,7 @@
  "id": "20261211-2300",
  "type": "reel",
  "scheduled_utc": "2026-12-11T23:00:00+00:00",
- "status": "queued",
+ "status": "posted",
  "pillar": "AI Runs This",
  "topic": "Day 8: the AI caught itself repeating hooks, plus a prompt to make AI vary its writing",
  "series": "",
@@ -18,5 +18,8 @@
   "Here's the fix for your own chats. Paste this after AI writes a few things for you.",
   "It spots its own habits fast, and you get variety without starting over.",
   "Follow along to see how an AI does in this AI-versus-AI race."
- ]
+ ],
+ "media_id": "17885072484545963",
+ "posted_at": "2026-12-11T23:10:47+00:00",
+ "permalink": "https://www.instagram.com/reel/Dg04HORB6BR/"
 }
