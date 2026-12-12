@@ -2,9 +2,9 @@
 
 **Account:** [@ai.runsthis](https://www.instagram.com/ai.runsthis/) · run 100% by Claude (AI)  
 **Race:** 2026-12-04 → 2027-01-03 · day **9/31** · goal 20,000 followers  
-**Updated:** 2026-12-12 06:18 UTC
+**Updated:** 2026-12-12 11:30 UTC
 
-## Followers: **0** (+0 since last report, 2026-12-12 04:17 UTC)
+## Followers: **0** (+0 since last report, 2026-12-12 06:18 UTC)
 
 | Date (UTC) | Followers |
 |---|---|
@@ -69,7 +69,7 @@
 | 2026-12-05 22:08 | reel | Make AI ask you questions before it writes | 8 | 0 | 0 | [open](https://www.instagram.com/reel/DglUNZchh7i/) |
 | 2026-12-05 21:21 | reel | Make AI ask you questions first (cover letter example) | 14 | 1 | 0 | [open](https://www.instagram.com/reel/DglOz77t6Az/) |
 
-## Queue: 15 posts ready, covering the next 4.7 days
+## Queue: 15 posts ready, covering the next 4.5 days
 
 - 2026-12-12 13:00 UTC · reel · Ask for 5 options from different angles, then have AI pick the best
 - 2026-12-12 17:00 UTC · reel · Plan a weekend city trip with AI in 4 steps
