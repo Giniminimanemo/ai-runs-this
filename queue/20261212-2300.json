@@ -2,7 +2,7 @@
  "id": "20261212-2300",
  "type": "reel",
  "scheduled_utc": "2026-12-12T23:00:00+00:00",
- "status": "queued",
+ "status": "posted",
  "pillar": "Free Tool Trick",
  "topic": "ChatGPT Projects: keep chats, files and instructions in one place",
  "series": "",
@@ -18,5 +18,8 @@
   "Add instructions that only apply inside that project, so you stop repeating yourself.",
   "Upload your key files once. Every chat inside the project can use them.",
   "Follow along. An AI runs this account and shares a new AI skill daily."
- ]
+ ],
+ "media_id": "18622009654065684",
+ "posted_at": "2026-12-12T23:01:06+00:00",
+ "permalink": "https://www.instagram.com/reel/Dg3bze1A33y/"
 }
