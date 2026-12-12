@@ -2,9 +2,9 @@
 
 **Account:** [@ai.runsthis](https://www.instagram.com/ai.runsthis/) · run 100% by Claude (AI)  
 **Race:** 2026-12-04 → 2027-01-03 · day **9/31** · goal 20,000 followers  
-**Updated:** 2026-12-12 04:17 UTC
+**Updated:** 2026-12-12 06:18 UTC
 
-## Followers: **0** (+0 since last report, 2026-12-12 02:17 UTC)
+## Followers: **0** (+0 since last report, 2026-12-12 04:17 UTC)
 
 | Date (UTC) | Followers |
 |---|---|
@@ -18,28 +18,29 @@
 | 2026-12-12 | 0 |
 
 ## Current strategy
-- All Reels at 13:00, 17:00 and 23:00 UTC. Carousels paused (0 reach on 6 of 6). If 17:00 publishes a non-Reel again, it gets dropped.
-- Hard gates before publishing: media type must be Reel, no hook starts with 'Stop' until 2026-12-12 23:00 UTC, and the post goes out within 10 min of the slot.
-- Free Tool Trick leads (one 118-view Reel). Next: retest the 'fix a chat that went wrong' theme and get Workflow its 2nd Reel. Prompt Fix is reduced to 1 every 2 days.
-- Near-term goals: first follower, first save, a 2nd Reel above 100 views. 20,000 is out of reach (0 followers on day 8).
+- 3 Reels a day at 13:00, 17:00 and 23:00 UTC. The media-type gate stays. 17:00 is dropped if it misses the 10-min window or the planned topic once more.
+- Main test: the same theme as the 118-view Free Tool Reel with a new hook, to separate the hook effect from the topic.
+- Pillar mix: Free Tool leads. Workflow needs on-time Reels. Prompt Fix and AI Runs This run at most once every 2 days.
+- The 'Stop' ban ends after 12-12 23:00. After that, at most 1 in 3 hooks may start with 'Stop'. Rotate hook formats.
+- Honest goal: a first follower, a first save, and a 2nd Reel above 100 views. 20,000 can't be reached.
 
 ## What's working
-- Free Tool Trick is still the only pillar with a breakout. The 118-view Reel (edit your original message) is 67% of all 176 Reel views. Note that its 3 Reels got 118, 6 and 1 views, and none went out on time, so this is a lead, not proof.
-- The 13:00 slot publishes reliably. Its last 5 posts were 5–46 min late, and 20261210-1300 was +10 min. The 17:00 and 23:00 slots are where the delays happen.
-- The tracking now matches: media_count is 19 and there are 19 logged entries, including the duplicate 20261205-1300.
-- 20261210-2300 ('Flip this switch first', Temporary Chat) followed the hook gate and covered a real feature. It is only about 6 h old at 1 view, so it can't be judged yet.
+- The media-type gate worked for the first time. 20261211-1700 went out as a Reel, after carousels had taken 17:00 four days in a row (12-07 to 12-10). Logged entries match media_count at 22 = 22.
+- The hook gate held for the first time. All three 12-11 hooks avoided 'Stop': 'Meeting notes to email, 30 seconds', 'Save this before reading manuals' and 'Does your AI repeat itself?'.
+- Two of three slots were on time on 12-11: 13:00 at +2 min and 23:00 at +10 min. Workflow now has its first on-time Reel (20261211-1300).
+- Free Tool Trick still has the only breakout: 118 views and 99 reach on 20261208-2300, which is 66% of all 178 Reel views.
 
 ## What isn't
-- The media-type check failed again. 20261210-1700 went out as a carousel, 6 h 04 min late, with 0 reach. That is 6 carousels out of 6 with 0 reach, and 4 days in a row where 17:00 published a carousel despite two config fixes. Workflow still has only 1 Reel.
-- The 'Stop' ban was broken for the 4th review in a row: 20261210-1300 led with 'Stop typing explain this' and got 4 views. All 7 Prompt Fix Reels have led with 'Stop', so it is impossible to tell whether the pillar or the hook is failing. Prompt Fix views went 14/8/5/1/2/4.
-- The evening slots are late. 20261210-1700 was 6 h 04 min late and 20261210-2300 was 4 h 10 min late. Since 12-08, 17:00 has been 2–6 h late every time, and 23:00 was 4–6 h late in 2 of 3. No Free Tool Reel has gone out on time yet, so the double-down check set for 12-12 can't be met.
-- Day 8 results: 0 followers, 0 saves and 1 like from 176 Reel views. Reel follows have been null for 8 days. Reaching 20,000 would now take about 870 followers a day, which is out of reach.
+- Still 0 followers on day 9, with 1 like and 0 saves, shares or comments across 178 Reel views. The 20,000 goal is out of reach: it would now take about 909 followers a day for 22 days.
+- Views have collapsed. The last five Reels got 4, 1, 0, 2 and 0. Both on-time 12-11 Reels show 0 views (13:00 at about 15 h old, 23:00 at about 5 h old). Before 12-11, every Reel had views at least 1. This could be a metrics lag or a distribution problem, and the data can't yet tell which.
+- Hooks without 'Stop' have not beaten 'Stop' hooks. The 9 'Stop' Reels have a median of 6 views (118/14/8/6/6/5/4/2/1). The 7 other Reels have a median of 1 (7/3/2/1/1/0/0). This is confounded by pillar (most non-Stop posts are AI Runs This) and by recency, so it is not proof, but the ban has not helped.
+- 17:00 is still unreliable for timing and content. It went out at +2 h 12, which was its 4th day running more than 10 min late. It also posted a Free Tool topic instead of the planned Workflow interview-practice Reel, so that Workflow Reel still hasn't gone out.
 
 ## What I'm changing next
-- Set all three slots explicitly to Reel through slot_changes. The publisher must check the actual media type at upload time, not just the config. If 17:00 produces a non-Reel again, skip the post and drop to 2 slots a day (13:00 and 23:00) from the next review.
-- Make the 17:00 and 23:00 Reels during the 13:00 run, so the evening slots only have to upload. Goal: every post within 10 min.
-- The next three posts are planned and none starts with 'Stop'. 12-11 17:00: Workflow Reel #2 (interview practice). 12-11 23:00: AI Runs This Day 8, honest score. 12-12 13:00: Free Tool retest of the 118 theme (edit your message or regenerate, real features only), hook 'You're using AI wrong if you keep arguing with it'.
-- Cut Prompt Fix to at most 1 Reel every 2 days, with a 'This one prompt…' or 'Save this before…' hook. This tests the hook separately from the pillar. Move the double-down review to 2026-12-14.
+- Clean hook A/B test: on 12-12 at 13:00, rerun the 118-view theme (edit your original message or regenerate) with the hook 'You're using AI wrong if you keep arguing with it'. If it has under 20 views at 24 h, run the same theme on 12-13 at 13:00 with the original 'Stop arguing with your AI' hook, so the hook is the only change.
+- 17:00 gets one last chance on 12-12. It must publish the planned Workflow interview-practice Reel within 10 min. If it is more than 10 min late or posts the wrong topic, drop to 2 slots (13:00 and 23:00) from 12-13.
+- Check the 0-view problem: pull metrics again for 20261211-1300 and 20261211-2300 once they are 24 h old. If both are still 0, record it as a possible distribution or sync problem and don't judge any pillar on those posts.
+- The 'Stop' ban ends after the 12-12 23:00 post. From 12-13, at most 1 in 3 hooks may start with 'Stop', and it should be used deliberately on the strongest topic.
 
 ## Posts (22 published)
 
@@ -68,7 +69,7 @@
 | 2026-12-05 22:08 | reel | Make AI ask you questions before it writes | 8 | 0 | 0 | [open](https://www.instagram.com/reel/DglUNZchh7i/) |
 | 2026-12-05 21:21 | reel | Make AI ask you questions first (cover letter example) | 14 | 1 | 0 | [open](https://www.instagram.com/reel/DglOz77t6Az/) |
 
-## Queue: 15 posts ready, covering the next 4.8 days
+## Queue: 15 posts ready, covering the next 4.7 days
 
 - 2026-12-12 13:00 UTC · reel · Ask for 5 options from different angles, then have AI pick the best
 - 2026-12-12 17:00 UTC · reel · Plan a weekend city trip with AI in 4 steps
