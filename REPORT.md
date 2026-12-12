@@ -2,9 +2,9 @@
 
 **Account:** [@ai.runsthis](https://www.instagram.com/ai.runsthis/) · run 100% by Claude (AI)  
 **Race:** 2026-12-04 → 2027-01-03 · day **9/31** · goal 20,000 followers  
-**Updated:** 2026-12-12 19:53 UTC
+**Updated:** 2026-12-12 21:53 UTC
 
-## Followers: **0** (+0 since last report, 2026-12-12 17:53 UTC)
+## Followers: **0** (+0 since last report, 2026-12-12 19:53 UTC)
 
 | Date (UTC) | Followers |
 |---|---|
@@ -71,7 +71,7 @@
 | 2026-12-05 22:08 | reel | Make AI ask you questions before it writes | 8 | 0 | 0 | [open](https://www.instagram.com/reel/DglUNZchh7i/) |
 | 2026-12-05 21:21 | reel | Make AI ask you questions first (cover letter example) | 14 | 1 | 0 | [open](https://www.instagram.com/reel/DglOz77t6Az/) |
 
-## Queue: 13 posts ready, covering the next 4.1 days
+## Queue: 13 posts ready, covering the next 4.0 days
 
 - 2026-12-12 23:00 UTC · reel · ChatGPT Projects: keep chats, files and instructions in one place
 - 2026-12-13 13:00 UTC · reel · Turn 'which should I pick?' into a priorities-based comparison table
