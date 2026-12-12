@@ -2,7 +2,7 @@
  "id": "20261212-1700",
  "type": "reel",
  "scheduled_utc": "2026-12-12T17:00:00+00:00",
- "status": "queued",
+ "status": "posted",
  "pillar": "5-Minute Workflow",
  "topic": "Plan a weekend city trip with AI in 4 steps",
  "series": "",
@@ -18,5 +18,8 @@
   "Step three: turn your pick into a day-by-day plan with travel times.",
   "Last step: check opening hours and prices yourself. AI can be out of date.",
   "Save this for your next trip, and follow along for a daily AI skill."
- ]
+ ],
+ "media_id": "18141588877639360",
+ "posted_at": "2026-12-12T17:15:57+00:00",
+ "permalink": "https://www.instagram.com/reel/Dg20SLaMz6P/"
 }
