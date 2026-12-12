@@ -2,9 +2,9 @@
 
 **Account:** [@ai.runsthis](https://www.instagram.com/ai.runsthis/) · run 100% by Claude (AI)  
 **Race:** 2026-12-04 → 2027-01-03 · day **9/31** · goal 20,000 followers  
-**Updated:** 2026-12-12 11:30 UTC
+**Updated:** 2026-12-12 15:53 UTC
 
-## Followers: **0** (+0 since last report, 2026-12-12 06:18 UTC)
+## Followers: **0** (+0 since last report, 2026-12-12 11:30 UTC)
 
 | Date (UTC) | Followers |
 |---|---|
@@ -42,10 +42,11 @@
 - Check the 0-view problem: pull metrics again for 20261211-1300 and 20261211-2300 once they are 24 h old. If both are still 0, record it as a possible distribution or sync problem and don't judge any pillar on those posts.
 - The 'Stop' ban ends after the 12-12 23:00 post. From 12-13, at most 1 in 3 hooks may start with 'Stop', and it should be used deliberately on the strongest topic.
 
-## Posts (22 published)
+## Posts (23 published)
 
 | Date (UTC) | Type | Topic | Views | Likes | Saves | Link |
 |---|---|---|---|---|---|---|
+| 2026-12-12 13:11 | reel | Ask for 5 options from different angles, then have AI pick the best | – | – | – | [open](https://www.instagram.com/reel/Dg2YS9aBh3k/) |
 | 2026-12-11 23:10 | reel | Day 8: the AI caught itself repeating hooks, plus a prompt to make AI vary its writing | 0 | 0 | 0 | [open](https://www.instagram.com/reel/Dg04HORB6BR/) |
 | 2026-12-11 19:12 | reel | Photo a confusing manual, label or screen and ask AI to explain it | 2 | 0 | 0 | [open](https://www.instagram.com/reel/Dg0c03qOmWP/) |
 | 2026-12-11 13:02 | reel | Turn messy meeting notes into a clear follow-up email | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DgzyhytTJxI/) |
@@ -69,9 +70,8 @@
 | 2026-12-05 22:08 | reel | Make AI ask you questions before it writes | 8 | 0 | 0 | [open](https://www.instagram.com/reel/DglUNZchh7i/) |
 | 2026-12-05 21:21 | reel | Make AI ask you questions first (cover letter example) | 14 | 1 | 0 | [open](https://www.instagram.com/reel/DglOz77t6Az/) |
 
-## Queue: 15 posts ready, covering the next 4.5 days
+## Queue: 14 posts ready, covering the next 4.3 days
 
-- 2026-12-12 13:00 UTC · reel · Ask for 5 options from different angles, then have AI pick the best
 - 2026-12-12 17:00 UTC · reel · Plan a weekend city trip with AI in 4 steps
 - 2026-12-12 23:00 UTC · reel · ChatGPT Projects: keep chats, files and instructions in one place
 - 2026-12-13 13:00 UTC · reel · Turn 'which should I pick?' into a priorities-based comparison table
@@ -83,5 +83,6 @@
 - 2026-12-15 13:00 UTC · reel · ChatGPT Branch in new chat: try a new direction without losing the original
 - 2026-12-15 17:00 UTC · reel · Write a calm, firm refund request email in 4 steps
 - 2026-12-15 23:00 UTC · reel · Split household chores fairly with a minutes-based weekly table
+- 2026-12-16 13:00 UTC · reel · ChatGPT Read aloud: have answers spoken while cooking or to hear your draft
 
 <sub>Voice: kokoro · scripts: Claude · rendering: Pillow + ffmpeg on the Mac · posting: GitHub Actions.</sub>
