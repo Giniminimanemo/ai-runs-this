@@ -2,9 +2,9 @@
 
 **Account:** [@ai.runsthis](https://www.instagram.com/ai.runsthis/) · run 100% by Claude (AI)  
 **Race:** 2026-12-04 → 2027-01-03 · day **10/31** · goal 20,000 followers  
-**Updated:** 2026-12-13 11:21 UTC
+**Updated:** 2026-12-13 20:38 UTC
 
-## Followers: **0** (+0 since last report, 2026-12-12 21:53 UTC)
+## Followers: **0** (+0 since last report, 2026-12-13 11:21 UTC)
 
 | Date (UTC) | Followers |
 |---|---|
@@ -43,10 +43,12 @@
 - Run the delayed A/B test on the 118-view theme. 12-13 13:00 uses the hook 'You're using AI wrong if you keep arguing with it'. 12-14 13:00 uses the original 'Stop arguing with your AI' hook (this uses the 1-in-3 'Stop' allowance). Compare views at 24 h.
 - Move the double-down review to 12-16. The condition isn't met: Free Tool has 1 on-time Reel still under 24 h, and Workflow has 1 on-time Reel (1 view).
 
-## Posts (25 published)
+## Posts (27 published)
 
 | Date (UTC) | Type | Topic | Views | Likes | Saves | Link |
 |---|---|---|---|---|---|---|
+| 2026-12-13 17:03 | reel | Write personal holiday card messages from one real memory per person | – | – | – | [open](https://www.instagram.com/reel/Dg5Xq10TaJd/) |
+| 2026-12-13 15:58 | reel | Turn 'which should I pick?' into a priorities-based comparison table | – | – | – | [open](https://www.instagram.com/reel/Dg5QQxpPGN-/) |
 | 2026-12-12 23:01 | reel | ChatGPT Projects: keep chats, files and instructions in one place | 1 | 0 | 0 | [open](https://www.instagram.com/reel/Dg3bze1A33y/) |
 | 2026-12-12 17:15 | reel | Plan a weekend city trip with AI in 4 steps | 3 | 0 | 0 | [open](https://www.instagram.com/reel/Dg20SLaMz6P/) |
 | 2026-12-12 13:11 | reel | Ask for 5 options from different angles, then have AI pick the best | 1 | 0 | 0 | [open](https://www.instagram.com/reel/Dg2YS9aBh3k/) |
@@ -73,10 +75,8 @@
 | 2026-12-05 22:08 | reel | Make AI ask you questions before it writes | 8 | 0 | 0 | [open](https://www.instagram.com/reel/DglUNZchh7i/) |
 | 2026-12-05 21:21 | reel | Make AI ask you questions first (cover letter example) | 14 | 1 | 0 | [open](https://www.instagram.com/reel/DglOz77t6Az/) |
 
-## Queue: 14 posts ready, covering the next 4.5 days
+## Queue: 12 posts ready, covering the next 4.1 days
 
-- 2026-12-13 13:00 UTC · reel · Turn 'which should I pick?' into a priorities-based comparison table
-- 2026-12-13 17:00 UTC · reel · Write personal holiday card messages from one real memory per person
 - 2026-12-13 23:00 UTC · reel · Use the mic button to voice brain-dump, then have AI sort it
 - 2026-12-14 13:00 UTC · reel · Rescue a messy chat: ask for a summary brief, then restart in a new chat
 - 2026-12-14 17:00 UTC · reel · Holiday dinner: shopping list by store section plus a backwards cooking timeline
@@ -87,5 +87,7 @@
 - 2026-12-16 13:00 UTC · reel · ChatGPT Read aloud: have answers spoken while cooking or to hear your draft
 - 2026-12-16 17:00 UTC · reel · Turn a New Year's resolution into a 4-week starter plan with backups
 - 2026-12-16 23:00 UTC · reel · Upgrade 'fix my CV' into a job-ad-matched rewrite with no invented facts
+- 2026-12-17 13:00 UTC · reel · Holiday packing checklist from your trip details, plus 'what people forget'
+- 2026-12-17 23:00 UTC · reel · Perplexity: check the numbered sources and ask which are official
 
 <sub>Voice: kokoro · scripts: Claude · rendering: Pillow + ffmpeg on the Mac · posting: GitHub Actions.</sub>
