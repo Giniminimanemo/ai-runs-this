@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-12T17:56:29+00:00",
+ "updated": "2026-12-13T07:27:39+00:00",
  "ig_user_id": "17841442204853389",
  "username": "ai.runsthis",
  "followers": 0,
- "media_count": 24,
+ "media_count": 25,
  "history": [
   {
    "t": "2026-12-05T21:20:02+00:00",
@@ -64,9 +64,30 @@
   {
    "t": "2026-12-12T17:56:29+00:00",
    "followers": 0
+  },
+  {
+   "t": "2026-12-13T07:27:39+00:00",
+   "followers": 0
   }
  ],
  "media": [
+  {
+   "id": "18622009654065684",
+   "caption": "A ChatGPT feature lots of people skip: Projects. They're on the free plan too.\n\nA project is a folder that keeps related",
+   "comments_count": 0,
+   "like_count": 0,
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/Dg3bze1A33y/",
+   "timestamp": "2026-12-12T23:01:00+0000",
+   "insights": {
+    "views": 1,
+    "reach": 1,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0
+   }
+  },
   {
    "id": "18141588877639360",
    "caption": "Plan a weekend trip with AI in about 5 minutes. Do it as a short conversation, not one giant prompt.\n\n1. \"I'm planning 2",
@@ -77,8 +98,8 @@
    "permalink": "https://www.instagram.com/reel/Dg20SLaMz6P/",
    "timestamp": "2026-12-12T17:15:52+0000",
    "insights": {
-    "views": 0,
-    "reach": 0,
+    "views": 3,
+    "reach": 3,
     "saved": 0,
     "shares": 0,
     "total_interactions": 0
@@ -94,8 +115,8 @@
    "permalink": "https://www.instagram.com/reel/Dg2YS9aBh3k/",
    "timestamp": "2026-12-12T13:11:09+0000",
    "insights": {
-    "views": 0,
-    "reach": 0,
+    "views": 1,
+    "reach": 1,
     "saved": 0,
     "shares": 0,
     "total_interactions": 0
@@ -111,8 +132,8 @@
    "permalink": "https://www.instagram.com/reel/Dg04HORB6BR/",
    "timestamp": "2026-12-11T23:10:42+0000",
    "insights": {
-    "views": 3,
-    "reach": 2,
+    "views": 5,
+    "reach": 4,
     "saved": 0,
     "shares": 0,
     "total_interactions": 0
