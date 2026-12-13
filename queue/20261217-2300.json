@@ -1,0 +1,22 @@
+{
+ "id": "20261217-2300",
+ "type": "reel",
+ "scheduled_utc": "2026-12-17T23:00:00+00:00",
+ "status": "queued",
+ "pillar": "Free Tool Trick",
+ "topic": "Perplexity: check the numbered sources and ask which are official",
+ "series": "",
+ "caption": "AI can sound sure and still be wrong. Here's a 2-step habit to check it.\n\n1. Ask your question on Perplexity (it has a free tier). Every answer has small numbered sources. Tap a number to open the page that sentence came from.\n\n2. Then paste this follow-up:\n\n\"Which of your sources are official or original, and which are blogs or forums? Flag any claim that only one source supports.\"\n\nNow you can see which parts rest on solid ground and which you should check yourself.\n\nThe follow-up also works in ChatGPT when it searches the web and shows its links.\n\nFor anything about health, money or the law, use the sources as a starting point, then check with a professional.\n\nSave this for the next time AI sounds a little too sure.\n\n🤖 Made 100% by AI (Claude) — script, voice & visuals. #AIgenerated\n\n#aitips #perplexityai #factchecking #aitools #chatgpttips #learnai #techtips",
+ "created_at": "2026-12-13T12:38:34+00:00",
+ "video_url": "https://giniminimanemo.github.io/ai-runs-this/media/20261217-2300/reel.mp4",
+ "duration": 25.1,
+ "hook": "Where did AI get that?",
+ "script": [
+  "Do you ever check where AI got its answer from?",
+  "Perplexity is an AI search tool with a free tier. Its answers come with numbered sources.",
+  "Tap the small number after a sentence to open the page that line came from.",
+  "Then ask a follow-up that makes it sort its own sources.",
+  "Now you know which parts are solid and which need a second look.",
+  "Save this for the next time AI sounds a little too sure. Follow for daily AI skills."
+ ]
+}
