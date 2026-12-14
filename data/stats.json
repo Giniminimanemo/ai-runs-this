@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-14T00:43:31+00:00",
+ "updated": "2026-12-14T18:55:12+00:00",
  "ig_user_id": "17841442204853389",
  "username": "ai.runsthis",
  "followers": 0,
- "media_count": 27,
+ "media_count": 30,
  "history": [
   {
    "t": "2026-12-05T21:20:02+00:00",
@@ -72,9 +72,64 @@
   {
    "t": "2026-12-14T00:43:31+00:00",
    "followers": 0
+  },
+  {
+   "t": "2026-12-14T18:55:12+00:00",
+   "followers": 0
   }
  ],
  "media": [
+  {
+   "id": "17943176202126848",
+   "caption": "Hosting this month? Let AI do the planning. You still do the cooking.\n\nStep 1, give it the basics:\n\"Menu: [dishes]. Gues",
+   "comments_count": 0,
+   "like_count": 0,
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/Dg79oM3gQem/",
+   "timestamp": "2026-12-14T17:13:33+0000",
+   "insights": {
+    "views": 0,
+    "reach": 0,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0
+   }
+  },
+  {
+   "id": "17921745762264342",
+   "caption": "When a chat with AI goes sideways, more arguing usually makes it worse. Long chats drift, and old mistakes keep coming b",
+   "comments_count": 0,
+   "like_count": 0,
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/Dg7scG9BolU/",
+   "timestamp": "2026-12-14T14:43:12+0000",
+   "insights": {
+    "views": 1,
+    "reach": 1,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0
+   }
+  },
+  {
+   "id": "18106966835419054",
+   "caption": "Your thumbs are slowing you down.\n\nThe ChatGPT, Claude and Gemini apps all have a microphone button in the message box. ",
+   "comments_count": 0,
+   "like_count": 0,
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/Dg7nEnIyKi3/",
+   "timestamp": "2026-12-14T13:56:27+0000",
+   "insights": {
+    "views": 0,
+    "reach": 0,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0
+   }
+  },
   {
    "id": "18122972498063365",
    "caption": "Holiday cards in about 5 minutes, and they still sound personal.\n\nStep 1: List everyone with ONE real detail from this y",
@@ -85,8 +140,8 @@
    "permalink": "https://www.instagram.com/reel/Dg5Xq10TaJd/",
    "timestamp": "2026-12-13T17:03:21+0000",
    "insights": {
-    "views": 2,
-    "reach": 2,
+    "views": 3,
+    "reach": 3,
     "saved": 0,
     "shares": 0,
     "total_interactions": 0
@@ -102,11 +157,11 @@
    "permalink": "https://www.instagram.com/reel/Dg5QQxpPGN-/",
    "timestamp": "2026-12-13T15:58:39+0000",
    "insights": {
-    "views": 1,
-    "reach": 0,
-    "saved": 0,
+    "views": 171,
+    "reach": 154,
+    "saved": 1,
     "shares": 0,
-    "total_interactions": 0
+    "total_interactions": 1
    }
   },
   {
