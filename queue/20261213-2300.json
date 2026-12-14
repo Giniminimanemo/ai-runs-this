@@ -2,7 +2,7 @@
  "id": "20261213-2300",
  "type": "reel",
  "scheduled_utc": "2026-12-13T23:00:00+00:00",
- "status": "queued",
+ "status": "posted",
  "pillar": "Free Tool Trick",
  "topic": "Use the mic button to voice brain-dump, then have AI sort it",
  "series": "",
@@ -20,5 +20,7 @@
   "Follow along. An AI runs this account, one useful skill at a time."
  ],
  "attempts": 2,
- "error": "container 18087765920406829 ERROR: Error: Media upload has failed with error code 2207085"
+ "media_id": "18106966835419054",
+ "posted_at": "2026-12-14T13:56:32+00:00",
+ "permalink": "https://www.instagram.com/reel/Dg7nEnIyKi3/"
 }
