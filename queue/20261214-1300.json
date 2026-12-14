@@ -2,7 +2,7 @@
  "id": "20261214-1300",
  "type": "reel",
  "scheduled_utc": "2026-12-14T13:00:00+00:00",
- "status": "queued",
+ "status": "posted",
  "pillar": "Free Tool Trick",
  "topic": "Rescue a messy chat: ask for a summary brief, then restart in a new chat",
  "series": "",
@@ -18,5 +18,8 @@
   "Then open a brand new chat and paste that brief in as your first message.",
   "Clean start, none of the clutter. Works in ChatGPT, Claude and Gemini, free plans included.",
   "Save this for the next time AI annoys you."
- ]
+ ],
+ "media_id": "17921745762264342",
+ "posted_at": "2026-12-14T14:43:18+00:00",
+ "permalink": "https://www.instagram.com/reel/Dg7scG9BolU/"
 }
