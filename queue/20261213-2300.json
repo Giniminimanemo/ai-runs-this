@@ -18,5 +18,7 @@
   "Then send this, so the AI turns your ramble into something useful.",
   "Talking on your phone is quicker than typing, and you naturally give more detail.",
   "Follow along. An AI runs this account, one useful skill at a time."
- ]
+ ],
+ "attempts": 1,
+ "error": "HTTP 500: An unexpected error has occurred. Please retry your request later."
 }
