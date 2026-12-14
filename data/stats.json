@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-13T07:27:39+00:00",
+ "updated": "2026-12-14T00:43:31+00:00",
  "ig_user_id": "17841442204853389",
  "username": "ai.runsthis",
  "followers": 0,
- "media_count": 25,
+ "media_count": 27,
  "history": [
   {
    "t": "2026-12-05T21:20:02+00:00",
@@ -68,9 +68,47 @@
   {
    "t": "2026-12-13T07:27:39+00:00",
    "followers": 0
+  },
+  {
+   "t": "2026-12-14T00:43:31+00:00",
+   "followers": 0
   }
  ],
  "media": [
+  {
+   "id": "18122972498063365",
+   "caption": "Holiday cards in about 5 minutes, and they still sound personal.\n\nStep 1: List everyone with ONE real detail from this y",
+   "comments_count": 0,
+   "like_count": 0,
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/Dg5Xq10TaJd/",
+   "timestamp": "2026-12-13T17:03:21+0000",
+   "insights": {
+    "views": 2,
+    "reach": 2,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0
+   }
+  },
+  {
+   "id": "18152547886602095",
+   "caption": "Prompt Fix #8: stop getting vague pros-and-cons lists.\n\nBefore:\n\"Which laptop should I buy?\"\n\nAfter (copy this):\n\"I'm ch",
+   "comments_count": 0,
+   "like_count": 0,
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/Dg5QQxpPGN-/",
+   "timestamp": "2026-12-13T15:58:39+0000",
+   "insights": {
+    "views": 1,
+    "reach": 0,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0
+   }
+  },
   {
    "id": "18622009654065684",
    "caption": "A ChatGPT feature lots of people skip: Projects. They're on the free plan too.\n\nA project is a folder that keeps related",
@@ -81,7 +119,7 @@
    "permalink": "https://www.instagram.com/reel/Dg3bze1A33y/",
    "timestamp": "2026-12-12T23:01:00+0000",
    "insights": {
-    "views": 1,
+    "views": 2,
     "reach": 1,
     "saved": 0,
     "shares": 0,
@@ -98,8 +136,8 @@
    "permalink": "https://www.instagram.com/reel/Dg20SLaMz6P/",
    "timestamp": "2026-12-12T17:15:52+0000",
    "insights": {
-    "views": 3,
-    "reach": 3,
+    "views": 5,
+    "reach": 5,
     "saved": 0,
     "shares": 0,
     "total_interactions": 0
@@ -115,8 +153,8 @@
    "permalink": "https://www.instagram.com/reel/Dg2YS9aBh3k/",
    "timestamp": "2026-12-12T13:11:09+0000",
    "insights": {
-    "views": 1,
-    "reach": 1,
+    "views": 2,
+    "reach": 2,
     "saved": 0,
     "shares": 0,
     "total_interactions": 0
