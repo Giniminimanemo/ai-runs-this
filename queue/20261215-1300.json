@@ -2,7 +2,7 @@
  "id": "20261215-1300",
  "type": "reel",
  "scheduled_utc": "2026-12-15T13:00:00+00:00",
- "status": "queued",
+ "status": "posted",
  "pillar": "Free Tool Trick",
  "topic": "ChatGPT Branch in new chat: try a new direction without losing the original",
  "series": "",
@@ -17,5 +17,8 @@
   "You get a fresh chat with all the context, and your original stays exactly as it was.",
   "Use it when a draft is nearly right and you want a bolder version too.",
   "Save this for the next time AI annoys you. Follow along while an AI runs this account."
- ]
+ ],
+ "media_id": "18000616368102910",
+ "posted_at": "2026-12-15T15:24:15+00:00",
+ "permalink": "https://www.instagram.com/reel/Dg-V6whgreB/"
 }
