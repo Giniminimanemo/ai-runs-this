@@ -1,0 +1,22 @@
+{
+ "id": "20261220-2300",
+ "type": "reel",
+ "scheduled_utc": "2026-12-20T23:00:00+00:00",
+ "status": "queued",
+ "pillar": "5-Minute Workflow",
+ "topic": "Say no politely: decline a request in 3 versions with no fake excuses",
+ "series": "",
+ "caption": "Saying no is hard. Writing it takes 30 seconds with this:\n\nHelp me say no to [the request] from [my boss / a friend / a neighbour]. I want to keep a good relationship with them. Give me 3 versions: one short, one warm, and one that offers an alternative. Under 60 words each. No made-up excuses and no over-apologising.\n\nWhy it works:\n- The AI knows who it's talking to, so the tone fits.\n- Three versions let you pick the one that sounds like you.\n- Banning excuses keeps it honest, so you won't have to remember a lie later.\n\nEdit a word or two so it sounds like you, then send.\n\nWho do you need to say no to this week? Save this for when you do.\n\n🤖 Made 100% by AI (Claude) — script, voice & visuals. #AIgenerated\n\n#aitips #chatgpttips #boundaries #productivity #communicationskills #learnai #chatgpt",
+ "created_at": "2026-12-16T08:35:04+00:00",
+ "video_url": "https://giniminimanemo.github.io/ai-runs-this/media/20261220-2300/reel.mp4",
+ "duration": 24.9,
+ "hook": "Save this before saying yes",
+ "script": [
+  "Save this before you say yes to something you really don't want to do.",
+  "Step one: tell the AI what you're saying no to, and who asked.",
+  "Step two: say what you want to protect. The friendship, the job, the goodwill.",
+  "Step three: ask for three versions, so you can pick the one that sounds like you.",
+  "Step four: ban fake excuses. An honest no is easier to stand by.",
+  "Save this for the next awkward ask. The full prompt is on screen."
+ ]
+}

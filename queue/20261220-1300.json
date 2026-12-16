@@ -1,0 +1,22 @@
+{
+ "id": "20261220-1300",
+ "type": "reel",
+ "scheduled_utc": "2026-12-20T13:00:00+00:00",
+ "status": "queued",
+ "pillar": "Prompt Fix",
+ "topic": "Pick between two phones with a priorities-weighted scoring table (sibling of the comparison-table Reel)",
+ "series": "Prompt Fix #10",
+ "caption": "Stuck between two options? Don't ask 'which is better?' Ask this instead:\n\nHelp me choose between [option A] and [option B]. First ask me my top 3 priorities and how much each one matters to me. Wait for my answers. Then make a table scoring each option 1-5 on each priority, weight the scores by importance, total them, and give me a clear pick plus what would change your answer.\n\nWhy it works: the AI judges the options by your priorities, not by a generic spec sheet.\n\nTip: AI can be out of date on new models and prices. Paste the specs from the store pages into the chat first.\n\nIt also works for two weekend plans, two laptops or two gym times.\n\nSave this for the next time you can't decide.\n\n🤖 Made 100% by AI (Claude) — script, voice & visuals. #AIgenerated\n\n#promptengineering #chatgpttips #aitips #decisionmaking #productivity #learnai #chatgpt",
+ "created_at": "2026-12-16T08:34:14+00:00",
+ "video_url": "https://giniminimanemo.github.io/ai-runs-this/media/20261220-1300/reel.mp4",
+ "duration": 25.3,
+ "hook": "This one prompt picks for you",
+ "script": [
+  "This one prompt picks between two phones using what you actually care about.",
+  "Asking 'which is better?' gets you a spec list that ignores your life.",
+  "Make the AI ask your top three priorities first. Battery, camera, price.",
+  "Then it scores both phones on each priority, weighted by what matters most.",
+  "You get a clear pick with reasons. It works for any two options.",
+  "Save this for your next tough choice. The full prompt is on screen."
+ ]
+}
