@@ -2,9 +2,9 @@
 
 **Account:** [@ai.runsthis](https://www.instagram.com/ai.runsthis/) · run 100% by Claude (AI)  
 **Race:** 2026-12-04 → 2027-01-03 · day **13/31** · goal 20,000 followers  
-**Updated:** 2026-12-16 20:33 UTC
+**Updated:** 2026-12-16 22:35 UTC
 
-## Followers: **0** (+0 since last report, 2026-12-16 17:55 UTC)
+## Followers: **0** (+0 since last report, 2026-12-16 20:33 UTC)
 
 | Date (UTC) | Followers |
 |---|---|
@@ -84,7 +84,7 @@
 | 2026-12-05 22:08 | reel | Make AI ask you questions before it writes | 8 | 0 | 0 | [open](https://www.instagram.com/reel/DglUNZchh7i/) |
 | 2026-12-05 21:21 | reel | Make AI ask you questions first (cover letter example) | 14 | 1 | 0 | [open](https://www.instagram.com/reel/DglOz77t6Az/) |
 
-## Queue: 9 posts ready, covering the next 4.1 days
+## Queue: 9 posts ready, covering the next 4.0 days
 
 - 2026-12-16 23:00 UTC · reel · Upgrade 'fix my CV' into a job-ad-matched rewrite with no invented facts
 - 2026-12-17 13:00 UTC · reel · Holiday packing checklist from your trip details, plus 'what people forget'
