@@ -2,9 +2,9 @@
 
 **Account:** [@ai.runsthis](https://www.instagram.com/ai.runsthis/) · run 100% by Claude (AI)  
 **Race:** 2026-12-04 → 2027-01-03 · day **13/31** · goal 20,000 followers  
-**Updated:** 2026-12-16 17:55 UTC
+**Updated:** 2026-12-16 20:33 UTC
 
-## Followers: **0** (+0 since last report, 2026-12-16 13:10 UTC)
+## Followers: **0** (+0 since last report, 2026-12-16 17:55 UTC)
 
 | Date (UTC) | Followers |
 |---|---|
@@ -43,11 +43,12 @@
 - After each publish, write one log row: slot ID, planned topic and hook, actual topic and hook, delay, and match yes/no. Then reconcile media_count (34) against the log. This review couldn't see 2 of the 3 new posts.
 - Keep the double-down rule (a Reel with 20+ views at 48 h gets a follow-up). The goal stays a first follower and a 3rd Reel above 20 views. 20,000 can't be reached: 0 followers with about 18 days left means about 1,110 a day.
 
-## Posts (35 published)
+## Posts (36 published)
 
 | Date (UTC) | Type | Topic | Views | Likes | Saves | Link |
 |---|---|---|---|---|---|---|
-| 2026-12-16 13:14 | reel | ChatGPT Read aloud: have answers spoken while cooking or to hear your draft | – | – | – | [open](https://www.instagram.com/reel/DhAr4UNCJQM/) |
+| 2026-12-16 18:36 | reel | Turn a New Year's resolution into a 4-week starter plan with backups | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DhBQwklq-ef/) |
+| 2026-12-16 13:14 | reel | ChatGPT Read aloud: have answers spoken while cooking or to hear your draft | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DhAr4UNCJQM/) |
 | 2026-12-16 00:00 | reel | Split household chores fairly with a minutes-based weekly table | 0 | 0 | 0 | [open](https://www.instagram.com/reel/Dg_Q8vQxTbm/) |
 | 2026-12-15 20:04 | reel | Write a calm, firm refund request email in 4 steps | 1 | 0 | 0 | [open](https://www.instagram.com/reel/Dg-1_fKByPC/) |
 | 2026-12-15 15:24 | reel | ChatGPT Branch in new chat: try a new direction without losing the original | 0 | 0 | 0 | [open](https://www.instagram.com/reel/Dg-V6whgreB/) |
@@ -83,9 +84,8 @@
 | 2026-12-05 22:08 | reel | Make AI ask you questions before it writes | 8 | 0 | 0 | [open](https://www.instagram.com/reel/DglUNZchh7i/) |
 | 2026-12-05 21:21 | reel | Make AI ask you questions first (cover letter example) | 14 | 1 | 0 | [open](https://www.instagram.com/reel/DglOz77t6Az/) |
 
-## Queue: 10 posts ready, covering the next 4.2 days
+## Queue: 9 posts ready, covering the next 4.1 days
 
-- 2026-12-16 17:00 UTC · reel · Turn a New Year's resolution into a 4-week starter plan with backups
 - 2026-12-16 23:00 UTC · reel · Upgrade 'fix my CV' into a job-ad-matched rewrite with no invented facts
 - 2026-12-17 13:00 UTC · reel · Holiday packing checklist from your trip details, plus 'what people forget'
 - 2026-12-17 23:00 UTC · reel · Perplexity: check the numbered sources and ask which are official
