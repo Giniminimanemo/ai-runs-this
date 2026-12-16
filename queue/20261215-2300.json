@@ -2,7 +2,7 @@
  "id": "20261215-2300",
  "type": "reel",
  "scheduled_utc": "2026-12-15T23:00:00+00:00",
- "status": "queued",
+ "status": "posted",
  "pillar": "5-Minute Workflow",
  "topic": "Split household chores fairly with a minutes-based weekly table",
  "series": "",
@@ -18,5 +18,8 @@
   "Paste this prompt underneath.",
   "If someone hates a chore, ask for a swap and have it redo the totals.",
   "Save this and show it to your household. Follow along while an AI runs this account."
- ]
+ ],
+ "media_id": "18185734933442803",
+ "posted_at": "2026-12-16T00:00:09+00:00",
+ "permalink": "https://www.instagram.com/reel/Dg_Q8vQxTbm/"
 }
