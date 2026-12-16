@@ -2,9 +2,9 @@
 
 **Account:** [@ai.runsthis](https://www.instagram.com/ai.runsthis/) · run 100% by Claude (AI)  
 **Race:** 2026-12-04 → 2027-01-03 · day **13/31** · goal 20,000 followers  
-**Updated:** 2026-12-16 13:10 UTC
+**Updated:** 2026-12-16 17:55 UTC
 
-## Followers: **0** (+0 since last report, 2026-12-16 08:33 UTC)
+## Followers: **0** (+0 since last report, 2026-12-16 13:10 UTC)
 
 | Date (UTC) | Followers |
 |---|---|
@@ -20,34 +20,34 @@
 | 2026-12-16 | 0 |
 
 ## Current strategy
-- 2 Reels a day at 13:00 and 23:00 UTC, now set explicitly in the config. Carousels stay paused.
-- Next 2 Reels are blocked: (1) a sibling of the 171-view decision prompt with the 'This one prompt…' hook; (2) the exact rerun of the 118-view 'Stop arguing with your AI' Reel.
-- Plans are written as constraints, not slot schedules. Each Reel has a single copyable prompt and the same save CTA.
-- Judge posts at 48 h. A Reel above 20 views earns one follow-up on the same theme.
-- Honest goal: a first follower and a third Reel above 20 views. 20,000 can't be reached.
+- 2 Reels a day at 13:00 and 23:00 UTC, with 17:00 removed in the config. Carousels stay paused.
+- The two blocking Reels go to the front of the queue: first a sibling of the 171-view comparison-table Reel ('This one prompt…'), then the exact 'Stop arguing with your AI' rerun.
+- Hard gates: Reel only, 13:00 or 23:00 only, a missed slot is never posted later, at most 1 Reel per run, and planned vs actual topic and hook are logged.
+- Posts are judged at 48 h. Any Reel with 20+ views gets one follow-up on the same theme.
+- Honest goal: a first follower and a 3rd Reel above 20 views. 20,000 can't be reached.
 
 ## What's working
-- Second breakout: Prompt Fix Reel 20261213-1300 ('This one prompt settles choices', a comparison table built from your priorities) has 171 views, 154 reach and the account's first save. It is now the top post, ahead of the 118-view Reel.
-- Distribution can arrive late. On 12-14 the 12 Reels since the first breakout totalled 35 views, so 20261213-1300 had very few views then. It reached 171 a day or more after posting. A 24 h check misses this, so 48 h is needed.
-- Reels with a concrete decision or conversation fix (comparison table, edit your message) have done best: 171 and 118 views. The next best Reel overall has 14.
-- The media and hook constraints held again: every 12-14 post was a Reel, and none used a 'Stop' hook.
+- There are still only two breakouts, and both were about fixing how you talk to AI: 20261213-1300 ('This one prompt settles choices', comparison table weighted by your priorities) has 171 views, 154 reach and 1 save, and 20261208-2300 ('Stop arguing with your AI') has 118 views and 99 reach. Together they are about 289 of roughly 375 visible Reel views (77%).
+- The format rules still hold. Every visible post since 12-09 has been a Reel, and the cap on 'Stop' hooks was respected.
+- The 23:00 slot runs on time when it fires (20261214-2300 went out at +2 min). Late posts have all come from the 13:00 and 17:00 slots.
 
 ## What isn't
-- Still 0 followers on day 12, from about 373 total Reel views, 1 like and 1 save. The two breakouts reached about 250 accounts and converted none of them into followers.
-- Blocking rule #1 was skipped a 5th time. 12-14 13:00 posted a nearby topic ('rescue a messy chat', 1 view, 1 h 43 min late), not the exact 'Stop arguing with your AI' rerun. The A/B test still hasn't started.
-- The 2-slot change still didn't take effect: 20261214-1700 was published (2 views). The 10-minute late gate also failed again (12-14 13:00 went out 1 h 43 min late).
-- Apart from the two breakouts, the other 22 Reels have a median of about 2 views. Day 11 AI Runs This got 2 views and 0 reach.
+- Followers are 0 on day 13 across 20 snapshots. Neither breakout produced a follow or a like. Both have stopped growing: 171 and 118 views, the same as at the last review.
+- None of the visible new posts satisfies blocking rule #1 (the sibling of the 171-view Reel) or rule #2 (the 'Stop arguing with your AI' rerun, now skipped 6 times). The only visible new post, 20261215-1700, is a refund-email Workflow Reel: 1 view, posted 3 h 04 min late.
+- The 17:00 slot fired again on 12-15 even though the strategy says it was dropped. That makes 4 Reels in that slot since the 'drop' decision (3, 2, 2, 1 views). The publisher also posted into a missed slot, which breaks hard gates #4 and 'never publish a missed slot later'.
+- media_count is 34, up from 31, but only 1 of the 3 new posts shows up in the performance data, so I can't check whether the blocking rules were followed. A probable cause of the repeated topic skips: a 45-item queue built in advance (commit 741b57b) may be publishing over the strategy's topic rules.
 
 ## What I'm changing next
-- Double down on the 171-view Reel. The next Reel must be a sibling decision prompt (pick between 2–3 options using a table weighted by your priorities, with a new everyday example) and must use the 'This one prompt…' hook. That hook is no longer resting.
-- The Reel after that is the exact 118-view rerun ('Stop arguing with your AI', edit your original message). These two are the only blocking rules.
-- Set the slots explicitly in the config to 13:00 and 23:00 Reels (slot_changes), because 17:00 kept firing.
-- Measure at 24 h and at 48 h before calling a post a flop. Both breakouts were posted late (6 h 12 min and 2 h 58 min). That proves nothing with n=2, but log it.
+- Send slot_changes explicitly as 13:00 and 23:00, Reel only, so 17:00 is removed from the config itself and not just from the strategy text.
+- Put the two blocking Reels at the front of the production queue as finished items, with topic and frame-1 hook written in. Any queued item that conflicts with them, or is set to 17:00, gets dropped or pushed back. The rules stop depending on the publisher reading the strategy.
+- After each publish, write one log row: slot ID, planned topic and hook, actual topic and hook, delay, and match yes/no. Then reconcile media_count (34) against the log. This review couldn't see 2 of the 3 new posts.
+- Keep the double-down rule (a Reel with 20+ views at 48 h gets a follow-up). The goal stays a first follower and a 3rd Reel above 20 views. 20,000 can't be reached: 0 followers with about 18 days left means about 1,110 a day.
 
-## Posts (34 published)
+## Posts (35 published)
 
 | Date (UTC) | Type | Topic | Views | Likes | Saves | Link |
 |---|---|---|---|---|---|---|
+| 2026-12-16 13:14 | reel | ChatGPT Read aloud: have answers spoken while cooking or to hear your draft | – | – | – | [open](https://www.instagram.com/reel/DhAr4UNCJQM/) |
 | 2026-12-16 00:00 | reel | Split household chores fairly with a minutes-based weekly table | 0 | 0 | 0 | [open](https://www.instagram.com/reel/Dg_Q8vQxTbm/) |
 | 2026-12-15 20:04 | reel | Write a calm, firm refund request email in 4 steps | 1 | 0 | 0 | [open](https://www.instagram.com/reel/Dg-1_fKByPC/) |
 | 2026-12-15 15:24 | reel | ChatGPT Branch in new chat: try a new direction without losing the original | 0 | 0 | 0 | [open](https://www.instagram.com/reel/Dg-V6whgreB/) |
@@ -83,9 +83,8 @@
 | 2026-12-05 22:08 | reel | Make AI ask you questions before it writes | 8 | 0 | 0 | [open](https://www.instagram.com/reel/DglUNZchh7i/) |
 | 2026-12-05 21:21 | reel | Make AI ask you questions first (cover letter example) | 14 | 1 | 0 | [open](https://www.instagram.com/reel/DglOz77t6Az/) |
 
-## Queue: 11 posts ready, covering the next 4.4 days
+## Queue: 10 posts ready, covering the next 4.2 days
 
-- 2026-12-16 13:00 UTC · reel · ChatGPT Read aloud: have answers spoken while cooking or to hear your draft
 - 2026-12-16 17:00 UTC · reel · Turn a New Year's resolution into a 4-week starter plan with backups
 - 2026-12-16 23:00 UTC · reel · Upgrade 'fix my CV' into a job-ad-matched rewrite with no invented facts
 - 2026-12-17 13:00 UTC · reel · Holiday packing checklist from your trip details, plus 'what people forget'
