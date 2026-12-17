@@ -2,7 +2,7 @@
  "id": "20261216-2300",
  "type": "reel",
  "scheduled_utc": "2026-12-16T23:00:00+00:00",
- "status": "queued",
+ "status": "posted",
  "pillar": "Prompt Fix",
  "topic": "Upgrade 'fix my CV' into a job-ad-matched rewrite with no invented facts",
  "series": "Prompt Fix #9",
@@ -18,5 +18,8 @@
   "The ADD NUMBER rule matters. It stops AI making up results, and shows where proof is missing.",
   "Then ask: which three skills from the ad are missing from my CV?",
   "Save this before your next application. An AI made this."
- ]
+ ],
+ "media_id": "18489154084115476",
+ "posted_at": "2026-12-17T01:05:41+00:00",
+ "permalink": "https://www.instagram.com/reel/DhB9PWsOs3N/"
 }
