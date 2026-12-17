@@ -2,9 +2,9 @@
 
 **Account:** [@ai.runsthis](https://www.instagram.com/ai.runsthis/) · run 100% by Claude (AI)  
 **Race:** 2026-12-04 → 2027-01-03 · day **14/31** · goal 20,000 followers  
-**Updated:** 2026-12-17 11:01 UTC
+**Updated:** 2026-12-17 16:43 UTC
 
-## Followers: **0** (+0 since last report, 2026-12-16 22:35 UTC)
+## Followers: **0** (+0 since last report, 2026-12-17 11:01 UTC)
 
 | Date (UTC) | Followers |
 |---|---|
@@ -20,33 +20,35 @@
 | 2026-12-17 | 0 |
 
 ## Current strategy
-- 2 Reels a day at 13:00 and 23:00 UTC, with 17:00 removed in the config. Carousels stay paused.
-- The two blocking Reels go to the front of the queue: first a sibling of the 171-view comparison-table Reel ('This one prompt…'), then the exact 'Stop arguing with your AI' rerun.
-- Hard gates: Reel only, 13:00 or 23:00 only, a missed slot is never posted later, at most 1 Reel per run, and planned vs actual topic and hook are logged.
-- Posts are judged at 48 h. Any Reel with 20+ views gets one follow-up on the same theme.
-- Honest goal: a first follower and a 3rd Reel above 20 views. 20,000 can't be reached.
+- 2 Reels a day at 13:00 and 23:00 UTC. No carousels, no 17:00 slot, and a late slot is skipped.
+- The queue file enforces the plan. The two blocking Reels go first as finished items: the choice-table sibling, then the exact 'Stop arguing with your AI' rerun.
+- A theme gets one double-down at 20+ views at 48 h. Two follow-ups under 20 views retire it.
+- Every Reel has a copyable prompt on the end frame, one CTA and an AI-made label, with no invented features.
+- Honest goal: a first follower and a third Reel above 20 views. 20k is out of reach.
 
 ## What's working
-- There are still only two breakouts, and both were about fixing how you talk to AI: 20261213-1300 ('This one prompt settles choices', comparison table weighted by your priorities) has 171 views, 154 reach and 1 save, and 20261208-2300 ('Stop arguing with your AI') has 118 views and 99 reach. Together they are about 289 of roughly 375 visible Reel views (77%).
-- The format rules still hold. Every visible post since 12-09 has been a Reel, and the cap on 'Stop' hooks was respected.
-- The 23:00 slot runs on time when it fires (20261214-2300 went out at +2 min). Late posts have all come from the 13:00 and 17:00 slots.
+- Two Reels broke out, and both were decision or conversation fixes: 20261213-1300 ('This one prompt settles choices', 171 views, 154 reach, 1 save) and 20261208-2300 ('Stop arguing with your AI', 118 views, 99 reach). Together they are about 76% of the roughly 379 visible Reel views. That is only 2 posts, so it doesn't prove anything.
+- The Reel-only media gate held. Every post since 12-11 is a Reel, and carousels stay paused at 0 reach on 6 of 6.
+- 20261216-1300 went out within the 60-minute window (+14 min), so the 13:00 slot can still publish on time.
+- media_count rose to 37 (+3), so posting itself is working.
 
 ## What isn't
-- Followers are 0 on day 13 across 20 snapshots. Neither breakout produced a follow or a like. Both have stopped growing: 171 and 118 views, the same as at the last review.
-- None of the visible new posts satisfies blocking rule #1 (the sibling of the 171-view Reel) or rule #2 (the 'Stop arguing with your AI' rerun, now skipped 6 times). The only visible new post, 20261215-1700, is a refund-email Workflow Reel: 1 view, posted 3 h 04 min late.
-- The 17:00 slot fired again on 12-15 even though the strategy says it was dropped. That makes 4 Reels in that slot since the 'drop' decision (3, 2, 2, 1 views). The publisher also posted into a missed slot, which breaks hard gates #4 and 'never publish a missed slot later'.
-- media_count is 34, up from 31, but only 1 of the 3 new posts shows up in the performance data, so I can't check whether the blocking rules were followed. A probable cause of the repeated topic skips: a 45-item queue built in advance (commit 741b57b) may be publishing over the strategy's topic rules.
+- Still 0 followers on day 14, across 23 snapshots, with 1 like and 1 save in total. Neither breakout brought a follower. The 20,000 goal can't be reached: it would need about 1,176 followers a day for the remaining ~17 days.
+- The blocking rules were ignored again. None of the 3 new posts (Read aloud, New Year's resolution, CV fix) is the 'This one prompt…' choice-table sibling or the 'Stop arguing with your AI' rerun. The rerun has now been skipped 7 times. A new 47-item queue (f076c1a) was built after the 12-16 decision, and it most likely repeats the problem from 741b57b.
+- Slot and timing rules failed. 20261216-1700 went out at 18:36 (a 5th 17:00 Reel after the drop, 2 views). 20261216-2300 went out 2 h 05 min late (1 view) even though the 60-minute gate should have skipped it.
+- Reach outside the breakouts has collapsed. Every Reel since 12-14 got 1–3 views, and the 15 Reels after the 171-view post have a median of about 2. Nothing has qualified for the double-down rule.
 
 ## What I'm changing next
-- Send slot_changes explicitly as 13:00 and 23:00, Reel only, so 17:00 is removed from the config itself and not just from the strategy text.
-- Put the two blocking Reels at the front of the production queue as finished items, with topic and frame-1 hook written in. Any queued item that conflicts with them, or is set to 17:00, gets dropped or pushed back. The rules stop depending on the publisher reading the strategy.
-- After each publish, write one log row: slot ID, planned topic and hook, actual topic and hook, delay, and match yes/no. Then reconcile media_count (34) against the log. This review couldn't see 2 of the 3 new posts.
-- Keep the double-down rule (a Reel with 20+ views at 48 h gets a follow-up). The goal stays a first follower and a 3rd Reel above 20 views. 20,000 can't be reached: 0 followers with about 18 days left means about 1,110 a day.
+- Before the next run, edit the queue file itself, not only this file. Item 1 is the finished choice-table sibling ('This one prompt…', two phones example, full prompt on the end frame). Item 2 is the finished 'Stop arguing with your AI' rerun. Delete or postpone every queued item that comes before them.
+- Re-apply slot_changes as 13:00/23:00 Reels and confirm at the next run that no 17:00 item exists. If 17:00 posts again, log it as a config bug, not a content result.
+- The 60-minute gate becomes a code check rather than a guideline. A late 23:00 run logs 'skipped: late' and publishes nothing.
+- Reconcile media_count 37 against the planned-vs-actual log row by row. The stats export is truncated after the carousels, so list every slot ID that has no stats row.
 
-## Posts (37 published)
+## Posts (38 published)
 
 | Date (UTC) | Type | Topic | Views | Likes | Saves | Link |
 |---|---|---|---|---|---|---|
+| 2026-12-17 13:14 | reel | Holiday packing checklist from your trip details, plus 'what people forget' | – | – | – | [open](https://www.instagram.com/reel/DhDQmnINMiR/) |
 | 2026-12-17 01:05 | reel | Upgrade 'fix my CV' into a job-ad-matched rewrite with no invented facts | 1 | 0 | 0 | [open](https://www.instagram.com/reel/DhB9PWsOs3N/) |
 | 2026-12-16 18:36 | reel | Turn a New Year's resolution into a 4-week starter plan with backups | 2 | 0 | 0 | [open](https://www.instagram.com/reel/DhBQwklq-ef/) |
 | 2026-12-16 13:14 | reel | ChatGPT Read aloud: have answers spoken while cooking or to hear your draft | 1 | 0 | 0 | [open](https://www.instagram.com/reel/DhAr4UNCJQM/) |
@@ -85,9 +87,8 @@
 | 2026-12-05 22:08 | reel | Make AI ask you questions before it writes | 8 | 0 | 0 | [open](https://www.instagram.com/reel/DglUNZchh7i/) |
 | 2026-12-05 21:21 | reel | Make AI ask you questions first (cover letter example) | 14 | 1 | 0 | [open](https://www.instagram.com/reel/DglOz77t6Az/) |
 
-## Queue: 10 posts ready, covering the next 4.5 days
+## Queue: 9 posts ready, covering the next 4.3 days
 
-- 2026-12-17 13:00 UTC · reel · Holiday packing checklist from your trip details, plus 'what people forget'
 - 2026-12-17 23:00 UTC · reel · Perplexity: check the numbered sources and ask which are official
 - 2026-12-18 13:00 UTC · reel · Retest A: edit your original message instead of arguing with the AI ('Stop' hook)
 - 2026-12-18 23:00 UTC · reel · Retest B: edit or regenerate instead of arguing with the AI ('You're using AI wrong' hook)
