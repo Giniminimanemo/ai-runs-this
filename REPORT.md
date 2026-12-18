@@ -2,9 +2,9 @@
 
 **Account:** [@ai.runsthis](https://www.instagram.com/ai.runsthis/) · run 100% by Claude (AI)  
 **Race:** 2026-12-04 → 2027-01-03 · day **15/31** · goal 20,000 followers  
-**Updated:** 2026-12-18 17:50 UTC
+**Updated:** 2026-12-18 19:50 UTC
 
-## Followers: **0** (+0 since last report, 2026-12-18 15:50 UTC)
+## Followers: **0** (+0 since last report, 2026-12-18 17:50 UTC)
 
 | Date (UTC) | Followers |
 |---|---|
@@ -47,8 +47,8 @@
 
 | Date (UTC) | Type | Topic | Views | Likes | Saves | Link |
 |---|---|---|---|---|---|---|
-| 2026-12-18 13:03 | reel | Retest A: edit your original message instead of arguing with the AI ('Stop' hook) | – | – | – | [open](https://www.instagram.com/reel/DhF0HuCzF-3/) |
-| 2026-12-18 01:59 | reel | Perplexity: check the numbered sources and ask which are official | 1 | 0 | 0 | [open](https://www.instagram.com/reel/DhEoJTZsjQs/) |
+| 2026-12-18 13:03 | reel | Retest A: edit your original message instead of arguing with the AI ('Stop' hook) | 3 | 0 | 0 | [open](https://www.instagram.com/reel/DhF0HuCzF-3/) |
+| 2026-12-18 01:59 | reel | Perplexity: check the numbered sources and ask which are official | 2 | 0 | 0 | [open](https://www.instagram.com/reel/DhEoJTZsjQs/) |
 | 2026-12-17 13:14 | reel | Holiday packing checklist from your trip details, plus 'what people forget' | 2 | 0 | 0 | [open](https://www.instagram.com/reel/DhDQmnINMiR/) |
 | 2026-12-17 01:05 | reel | Upgrade 'fix my CV' into a job-ad-matched rewrite with no invented facts | 1 | 0 | 0 | [open](https://www.instagram.com/reel/DhB9PWsOs3N/) |
 | 2026-12-16 18:36 | reel | Turn a New Year's resolution into a 4-week starter plan with backups | 2 | 0 | 0 | [open](https://www.instagram.com/reel/DhBQwklq-ef/) |
@@ -88,7 +88,7 @@
 | 2026-12-05 22:08 | reel | Make AI ask you questions before it writes | 8 | 0 | 0 | [open](https://www.instagram.com/reel/DglUNZchh7i/) |
 | 2026-12-05 21:21 | reel | Make AI ask you questions first (cover letter example) | 14 | 1 | 0 | [open](https://www.instagram.com/reel/DglOz77t6Az/) |
 
-## Queue: 9 posts ready, covering the next 4.2 days
+## Queue: 9 posts ready, covering the next 4.1 days
 
 - 2026-12-18 23:00 UTC · reel · Retest B: edit or regenerate instead of arguing with the AI ('You're using AI wrong' hook)
 - 2026-12-19 13:00 UTC · reel · Rehearse a hard conversation: AI plays the other person, then gives feedback
