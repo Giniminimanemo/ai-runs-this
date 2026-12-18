@@ -2,7 +2,7 @@
  "id": "20261217-2300",
  "type": "reel",
  "scheduled_utc": "2026-12-17T23:00:00+00:00",
- "status": "queued",
+ "status": "posted",
  "pillar": "Free Tool Trick",
  "topic": "Perplexity: check the numbered sources and ask which are official",
  "series": "",
@@ -18,5 +18,8 @@
   "Then ask a follow-up that makes it sort its own sources.",
   "Now you know which parts are solid and which need a second look.",
   "Save this for the next time AI sounds a little too sure. Follow for daily AI skills."
- ]
+ ],
+ "media_id": "18233887969332156",
+ "posted_at": "2026-12-18T01:59:05+00:00",
+ "permalink": "https://www.instagram.com/reel/DhEoJTZsjQs/"
 }
