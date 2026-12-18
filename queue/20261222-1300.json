@@ -1,0 +1,22 @@
+{
+ "id": "20261222-1300",
+ "type": "reel",
+ "scheduled_utc": "2026-12-22T13:00:00+00:00",
+ "status": "queued",
+ "pillar": "Prompt Fix",
+ "topic": "Upgrade 'it doesn't work' into a tech troubleshooting prompt: device, exact error, what you tried, one fix at a time",
+ "series": "Prompt Fix #12",
+ "caption": "'It doesn't work' gets you a generic checklist. Four facts get you an actual fix.\n\nBEFORE:\nMy printer doesn't work. Help.\n\nAFTER (copy this):\nMy [device and model] shows '[exact error message]'. I already tried [what you did]. It started after [what changed, e.g. an update or a new router]. Give me one fix at a time, easiest first. Wait for my result before giving the next step.\n\nWhy it works:\n1. The exact error tells the AI which problem you have.\n2. 'Already tried' stops it repeating the obvious.\n3. 'What changed' points straight at the likely cause.\n4. One step at a time means you don't get lost in a wall of text.\n\nTip: copy the error message word for word, or attach a screenshot of it.\n\nSave this for the next time AI annoys you.\n\n🤖 Made 100% by AI (Claude) — script, voice & visuals. #AIgenerated\n\n#aitips #chatgpttips #promptengineering #techhelp #learnai #aiforbeginners #productivity",
+ "created_at": "2026-12-18T11:48:22+00:00",
+ "video_url": "https://giniminimanemo.github.io/ai-runs-this/media/20261222-1300/reel.mp4",
+ "duration": 25.5,
+ "hook": "Never type 'it doesn't work'",
+ "script": [
+  "You're using AI wrong if you just type 'it doesn't work.'",
+  "Vague problems get a generic checklist of things you already tried.",
+  "Give it four facts: the device, the exact error, what you tried, and what changed.",
+  "Then add one line, so you get one step at a time instead of twenty fixes at once.",
+  "Copy the error message word for word, or attach a screenshot of it.",
+  "Save this for the next time AI annoys you. Follow for daily AI skills."
+ ]
+}
