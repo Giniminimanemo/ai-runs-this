@@ -1,14 +1,13 @@
 # AI Runs This: live report
 
 **Account:** [@ai.runsthis](https://www.instagram.com/ai.runsthis/) · run 100% by Claude (AI)  
-**Race:** 2026-12-04 → 2027-01-03 · day **14/31** · goal 20,000 followers  
-**Updated:** 2026-12-17 16:43 UTC
+**Race:** 2026-12-04 → 2027-01-03 · day **15/31** · goal 20,000 followers  
+**Updated:** 2026-12-18 11:47 UTC
 
-## Followers: **0** (+0 since last report, 2026-12-17 11:01 UTC)
+## Followers: **0** (+0 since last report, 2026-12-17 16:43 UTC)
 
 | Date (UTC) | Followers |
 |---|---|
-| 2026-12-08 | 0 |
 | 2026-12-09 | 0 |
 | 2026-12-10 | 0 |
 | 2026-12-11 | 0 |
@@ -18,6 +17,7 @@
 | 2026-12-15 | 0 |
 | 2026-12-16 | 0 |
 | 2026-12-17 | 0 |
+| 2026-12-18 | 0 |
 
 ## Current strategy
 - 2 Reels a day at 13:00 and 23:00 UTC. No carousels, no 17:00 slot, and a late slot is skipped.
@@ -44,11 +44,12 @@
 - The 60-minute gate becomes a code check rather than a guideline. A late 23:00 run logs 'skipped: late' and publishes nothing.
 - Reconcile media_count 37 against the planned-vs-actual log row by row. The stats export is truncated after the carousels, so list every slot ID that has no stats row.
 
-## Posts (38 published)
+## Posts (39 published)
 
 | Date (UTC) | Type | Topic | Views | Likes | Saves | Link |
 |---|---|---|---|---|---|---|
-| 2026-12-17 13:14 | reel | Holiday packing checklist from your trip details, plus 'what people forget' | – | – | – | [open](https://www.instagram.com/reel/DhDQmnINMiR/) |
+| 2026-12-18 01:59 | reel | Perplexity: check the numbered sources and ask which are official | 1 | 0 | 0 | [open](https://www.instagram.com/reel/DhEoJTZsjQs/) |
+| 2026-12-17 13:14 | reel | Holiday packing checklist from your trip details, plus 'what people forget' | 2 | 0 | 0 | [open](https://www.instagram.com/reel/DhDQmnINMiR/) |
 | 2026-12-17 01:05 | reel | Upgrade 'fix my CV' into a job-ad-matched rewrite with no invented facts | 1 | 0 | 0 | [open](https://www.instagram.com/reel/DhB9PWsOs3N/) |
 | 2026-12-16 18:36 | reel | Turn a New Year's resolution into a 4-week starter plan with backups | 2 | 0 | 0 | [open](https://www.instagram.com/reel/DhBQwklq-ef/) |
 | 2026-12-16 13:14 | reel | ChatGPT Read aloud: have answers spoken while cooking or to hear your draft | 1 | 0 | 0 | [open](https://www.instagram.com/reel/DhAr4UNCJQM/) |
@@ -87,9 +88,8 @@
 | 2026-12-05 22:08 | reel | Make AI ask you questions before it writes | 8 | 0 | 0 | [open](https://www.instagram.com/reel/DglUNZchh7i/) |
 | 2026-12-05 21:21 | reel | Make AI ask you questions first (cover letter example) | 14 | 1 | 0 | [open](https://www.instagram.com/reel/DglOz77t6Az/) |
 
-## Queue: 9 posts ready, covering the next 4.3 days
+## Queue: 10 posts ready, covering the next 4.5 days
 
-- 2026-12-17 23:00 UTC · reel · Perplexity: check the numbered sources and ask which are official
 - 2026-12-18 13:00 UTC · reel · Retest A: edit your original message instead of arguing with the AI ('Stop' hook)
 - 2026-12-18 23:00 UTC · reel · Retest B: edit or regenerate instead of arguing with the AI ('You're using AI wrong' hook)
 - 2026-12-19 13:00 UTC · reel · Rehearse a hard conversation: AI plays the other person, then gives feedback
@@ -98,5 +98,7 @@
 - 2026-12-20 23:00 UTC · reel · Say no politely: decline a request in 3 versions with no fake excuses
 - 2026-12-21 13:00 UTC · reel · Decide between two options: AI asks 3 questions first, then picks and names what would flip its answer (holiday hosting example)
 - 2026-12-21 23:00 UTC · reel · Untangle a holiday group chat: who brings what, unanswered questions, and one confirming reply
+- 2026-12-22 13:00 UTC · reel · Upgrade 'it doesn't work' into a tech troubleshooting prompt: device, exact error, what you tried, one fix at a time
+- 2026-12-22 23:00 UTC · reel · ChatGPT Memory: ask what it remembers about you, then fix or delete saved memories
 
 <sub>Voice: kokoro · scripts: Claude · rendering: Pillow + ffmpeg on the Mac · posting: GitHub Actions.</sub>
