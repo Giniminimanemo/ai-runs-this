@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-17T21:56:20+00:00",
+ "updated": "2026-12-18T04:54:27+00:00",
  "ig_user_id": "17841442204853389",
  "username": "ai.runsthis",
  "followers": 0,
- "media_count": 38,
+ "media_count": 39,
  "history": [
   {
    "t": "2026-12-05T21:20:02+00:00",
@@ -104,9 +104,30 @@
   {
    "t": "2026-12-17T21:56:20+00:00",
    "followers": 0
+  },
+  {
+   "t": "2026-12-18T04:54:27+00:00",
+   "followers": 0
   }
  ],
  "media": [
+  {
+   "id": "18233887969332156",
+   "caption": "AI can sound sure and still be wrong. Here's a 2-step habit to check it.\n\n1. Ask your question on Perplexity (it has a f",
+   "comments_count": 0,
+   "like_count": 0,
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/DhEoJTZsjQs/",
+   "timestamp": "2026-12-18T01:59:01+0000",
+   "insights": {
+    "views": 1,
+    "reach": 1,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0
+   }
+  },
   {
    "id": "17901927375420924",
    "caption": "Packing the night before? Let AI build the list while you find the suitcase.\n\nCopy this prompt and fill in the brackets:",
@@ -117,8 +138,8 @@
    "permalink": "https://www.instagram.com/reel/DhDQmnINMiR/",
    "timestamp": "2026-12-17T13:14:04+0000",
    "insights": {
-    "views": 1,
-    "reach": 1,
+    "views": 2,
+    "reach": 2,
     "saved": 0,
     "shares": 0,
     "total_interactions": 0
