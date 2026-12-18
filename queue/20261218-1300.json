@@ -2,7 +2,7 @@
  "id": "20261218-1300",
  "type": "reel",
  "scheduled_utc": "2026-12-18T13:00:00+00:00",
- "status": "queued",
+ "status": "posted",
  "pillar": "Free Tool Trick",
  "topic": "Retest A: edit your original message instead of arguing with the AI ('Stop' hook)",
  "series": "",
@@ -18,5 +18,8 @@
   "Add everything you wanted the first time: length, tone, and what to keep. Then send it again.",
   "You get a clean answer without the messy back-and-forth. Here's a line you can add.",
   "Save this for the next time AI annoys you."
- ]
+ ],
+ "media_id": "17920022616579619",
+ "posted_at": "2026-12-18T13:03:02+00:00",
+ "permalink": "https://www.instagram.com/reel/DhF0HuCzF-3/"
 }
