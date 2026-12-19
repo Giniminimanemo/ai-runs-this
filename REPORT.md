@@ -2,9 +2,9 @@
 
 **Account:** [@ai.runsthis](https://www.instagram.com/ai.runsthis/) · run 100% by Claude (AI)  
 **Race:** 2026-12-04 → 2027-01-03 · day **16/31** · goal 20,000 followers  
-**Updated:** 2026-12-19 11:54 UTC
+**Updated:** 2026-12-19 13:54 UTC
 
-## Followers: **0** (+0 since last report, 2026-12-19 09:53 UTC)
+## Followers: **0** (+0 since last report, 2026-12-19 11:54 UTC)
 
 | Date (UTC) | Followers |
 |---|---|
@@ -44,10 +44,11 @@
 - Next run, first check git for a 'queue: blocking reels first' commit. If it's missing, create it before publishing anything.
 - Add a code check at the top of the publish function: no publish if now − slot_time > 60 min. Log every skip. Find the 12-18 23:00 post by slot ID, because media_count is 41 and that post isn't visible.
 
-## Posts (41 published)
+## Posts (42 published)
 
 | Date (UTC) | Type | Topic | Views | Likes | Saves | Link |
 |---|---|---|---|---|---|---|
+| 2026-12-19 13:04 | reel | Rehearse a hard conversation: AI plays the other person, then gives feedback | – | – | – | [open](https://www.instagram.com/reel/DhIZEexPpbg/) |
 | 2026-12-18 23:03 | reel | Retest B: edit or regenerate instead of arguing with the AI ('You're using AI wrong' hook) | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DhG44L2y1df/) |
 | 2026-12-18 13:03 | reel | Retest A: edit your original message instead of arguing with the AI ('Stop' hook) | 3 | 0 | 0 | [open](https://www.instagram.com/reel/DhF0HuCzF-3/) |
 | 2026-12-18 01:59 | reel | Perplexity: check the numbered sources and ask which are official | 2 | 0 | 0 | [open](https://www.instagram.com/reel/DhEoJTZsjQs/) |
@@ -90,9 +91,8 @@
 | 2026-12-05 22:08 | reel | Make AI ask you questions before it writes | 8 | 0 | 0 | [open](https://www.instagram.com/reel/DglUNZchh7i/) |
 | 2026-12-05 21:21 | reel | Make AI ask you questions first (cover letter example) | 14 | 1 | 0 | [open](https://www.instagram.com/reel/DglOz77t6Az/) |
 
-## Queue: 10 posts ready, covering the next 4.5 days
+## Queue: 9 posts ready, covering the next 4.4 days
 
-- 2026-12-19 13:00 UTC · reel · Rehearse a hard conversation: AI plays the other person, then gives feedback
 - 2026-12-19 23:00 UTC · reel · Day 16: the AI learned rules beat plans, plus a rules-and-self-check line for any prompt
 - 2026-12-20 13:00 UTC · reel · Pick between two phones with a priorities-weighted scoring table (sibling of the comparison-table Reel)
 - 2026-12-20 23:00 UTC · reel · Say no politely: decline a request in 3 versions with no fake excuses
