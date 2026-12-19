@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-18T19:37:26+00:00",
+ "updated": "2026-12-19T00:13:30+00:00",
  "ig_user_id": "17841442204853389",
  "username": "ai.runsthis",
  "followers": 0,
- "media_count": 40,
+ "media_count": 41,
  "history": [
   {
    "t": "2026-12-05T21:20:02+00:00",
@@ -116,9 +116,30 @@
   {
    "t": "2026-12-18T19:37:26+00:00",
    "followers": 0
+  },
+  {
+   "t": "2026-12-19T00:13:30+00:00",
+   "followers": 0
   }
  ],
  "media": [
+  {
+   "id": "18136768105830408",
+   "caption": "You're using AI wrong if you keep arguing with it.\n\nIt comes down to two buttons:\n\nRequest was missing details? EDIT you",
+   "comments_count": 0,
+   "like_count": 0,
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/DhG44L2y1df/",
+   "timestamp": "2026-12-18T23:03:40+0000",
+   "insights": {
+    "views": 0,
+    "reach": 0,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0
+   }
+  },
   {
    "id": "17920022616579619",
    "caption": "Stop arguing with your AI. Edit the message that started it.\n\nTyping 'no, shorter' and then 'no, friendlier' just stacks",
