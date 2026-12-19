@@ -2,7 +2,7 @@
  "id": "20261219-1300",
  "type": "reel",
  "scheduled_utc": "2026-12-19T13:00:00+00:00",
- "status": "queued",
+ "status": "posted",
  "pillar": "5-Minute Workflow",
  "topic": "Rehearse a hard conversation: AI plays the other person, then gives feedback",
  "series": "",
@@ -18,5 +18,8 @@
   "When you're done, type feedback. It steps out of the role and coaches you.",
   "Then run it again with the better line. Voice mode in the ChatGPT or Gemini app lets you practise out loud.",
   "Save this for your next tough talk, and follow along. An AI runs this account."
- ]
+ ],
+ "media_id": "17960233698342416",
+ "posted_at": "2026-12-19T13:04:22+00:00",
+ "permalink": "https://www.instagram.com/reel/DhIZEexPpbg/"
 }
