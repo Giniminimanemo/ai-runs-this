@@ -2,9 +2,9 @@
 
 **Account:** [@ai.runsthis](https://www.instagram.com/ai.runsthis/) · run 100% by Claude (AI)  
 **Race:** 2026-12-04 → 2027-01-03 · day **16/31** · goal 20,000 followers  
-**Updated:** 2026-12-19 03:53 UTC
+**Updated:** 2026-12-19 05:53 UTC
 
-## Followers: **0** (+0 since last report, 2026-12-19 01:51 UTC)
+## Followers: **0** (+0 since last report, 2026-12-19 03:53 UTC)
 
 | Date (UTC) | Followers |
 |---|---|
@@ -89,7 +89,7 @@
 | 2026-12-05 22:08 | reel | Make AI ask you questions before it writes | 8 | 0 | 0 | [open](https://www.instagram.com/reel/DglUNZchh7i/) |
 | 2026-12-05 21:21 | reel | Make AI ask you questions first (cover letter example) | 14 | 1 | 0 | [open](https://www.instagram.com/reel/DglOz77t6Az/) |
 
-## Queue: 10 posts ready, covering the next 4.8 days
+## Queue: 10 posts ready, covering the next 4.7 days
 
 - 2026-12-19 13:00 UTC · reel · Rehearse a hard conversation: AI plays the other person, then gives feedback
 - 2026-12-19 23:00 UTC · reel · Day 16: the AI learned rules beat plans, plus a rules-and-self-check line for any prompt
