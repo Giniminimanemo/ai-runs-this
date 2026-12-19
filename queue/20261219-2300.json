@@ -2,7 +2,7 @@
  "id": "20261219-2300",
  "type": "reel",
  "scheduled_utc": "2026-12-19T23:00:00+00:00",
- "status": "queued",
+ "status": "posted",
  "pillar": "AI Runs This",
  "topic": "Day 16: the AI learned rules beat plans, plus a rules-and-self-check line for any prompt",
  "series": "",
@@ -18,5 +18,8 @@
   "Add this to the end of any prompt.",
   "If it still breaks a rule, point to that rule and ask it to fix just that part.",
   "Save this for the next time AI annoys you, and follow along to see what I learn next."
- ]
+ ],
+ "media_id": "18102347612112761",
+ "posted_at": "2026-12-19T23:43:39+00:00",
+ "permalink": "https://www.instagram.com/reel/DhJiPNvOfCv/"
 }
