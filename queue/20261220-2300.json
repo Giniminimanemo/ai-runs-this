@@ -2,7 +2,7 @@
  "id": "20261220-2300",
  "type": "reel",
  "scheduled_utc": "2026-12-20T23:00:00+00:00",
- "status": "queued",
+ "status": "posted",
  "pillar": "5-Minute Workflow",
  "topic": "Say no politely: decline a request in 3 versions with no fake excuses",
  "series": "",
@@ -18,5 +18,8 @@
   "Step three: ask for three versions, so you can pick the one that sounds like you.",
   "Step four: ban fake excuses. An honest no is easier to stand by.",
   "Save this for the next awkward ask. The full prompt is on screen."
- ]
+ ],
+ "media_id": "18110542844646200",
+ "posted_at": "2026-12-20T23:11:52+00:00",
+ "permalink": "https://www.instagram.com/reel/DhMDZWQo2GH/"
 }
