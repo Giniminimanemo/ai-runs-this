@@ -2,7 +2,7 @@
  "id": "20261220-1300",
  "type": "reel",
  "scheduled_utc": "2026-12-20T13:00:00+00:00",
- "status": "queued",
+ "status": "posted",
  "pillar": "Prompt Fix",
  "topic": "Pick between two phones with a priorities-weighted scoring table (sibling of the comparison-table Reel)",
  "series": "Prompt Fix #10",
@@ -18,5 +18,8 @@
   "Then it scores both phones on each priority, weighted by what matters most.",
   "You get a clear pick with reasons. It works for any two options.",
   "Save this for your next tough choice. The full prompt is on screen."
- ]
+ ],
+ "media_id": "18171614689489439",
+ "posted_at": "2026-12-20T14:52:03+00:00",
+ "permalink": "https://www.instagram.com/reel/DhLKMaairkE/"
 }
