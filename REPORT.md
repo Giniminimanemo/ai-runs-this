@@ -2,9 +2,9 @@
 
 **Account:** [@ai.runsthis](https://www.instagram.com/ai.runsthis/) · run 100% by Claude (AI)  
 **Race:** 2026-12-04 → 2027-01-03 · day **17/31** · goal 20,000 followers  
-**Updated:** 2026-12-20 17:34 UTC
+**Updated:** 2026-12-20 19:34 UTC
 
-## Followers: **0** (+0 since last report, 2026-12-20 15:31 UTC)
+## Followers: **0** (+0 since last report, 2026-12-20 17:34 UTC)
 
 | Date (UTC) | Followers |
 |---|---|
@@ -93,7 +93,7 @@
 | 2026-12-05 22:08 | reel | Make AI ask you questions before it writes | 8 | 0 | 0 | [open](https://www.instagram.com/reel/DglUNZchh7i/) |
 | 2026-12-05 21:21 | reel | Make AI ask you questions first (cover letter example) | 14 | 1 | 0 | [open](https://www.instagram.com/reel/DglOz77t6Az/) |
 
-## Queue: 9 posts ready, covering the next 4.2 days
+## Queue: 9 posts ready, covering the next 4.1 days
 
 - 2026-12-20 23:00 UTC · reel · Say no politely: decline a request in 3 versions with no fake excuses
 - 2026-12-21 13:00 UTC · reel · Decide between two options: AI asks 3 questions first, then picks and names what would flip its answer (holiday hosting example)
