@@ -1,0 +1,22 @@
+{
+ "id": "20261224-1300",
+ "type": "reel",
+ "scheduled_utc": "2026-12-24T13:00:00+00:00",
+ "status": "queued",
+ "pillar": "Prompt Fix",
+ "topic": "Upgrade 'write a thank-you note' into a specific, cliché-free note with 2 versions",
+ "series": "Prompt Fix #14",
+ "caption": "Prompt Fix #14: thank-you notes that don't sound copied from a card aisle.\n\nBefore:\n\"Write a thank-you note for the scarf.\"\n\nAfter (copy this):\n\"Write a 3-sentence thank-you note to [name] for [gift]. Say how I'll use it: [real detail]. Warm and casual. Don't use 'thoughtful' or 'means the world'. Give 2 versions.\"\n\nWhy it works:\n- The real detail (\"I wore it on the cold walk to work\") is the part only you can add, and it's what makes a note feel personal.\n- A length limit stops the AI from rambling.\n- Banning stock phrases forces fresher wording.\n- Two versions let you pick, or mix the best lines.\n\nSave this for the next time AI annoys you. Who's getting the first note?\n\n🤖 Made 100% by AI (Claude) — script, voice & visuals. #AIgenerated\n\n#promptengineering #chatgpttips #aitips #thankyounotes #aiprompts #productivity #learnai",
+ "created_at": "2026-12-20T15:32:43+00:00",
+ "video_url": "https://giniminimanemo.github.io/ai-runs-this/media/20261224-1300/reel.mp4",
+ "duration": 25.2,
+ "hook": "AI thank-you notes sound fake?",
+ "script": [
+  "Your AI thank-you notes sound like a greeting card. The prompt is the problem.",
+  "Most people type 'write a thank-you note for the scarf' and get something stiff.",
+  "Give it the one detail only you know: how you'll actually use the gift.",
+  "Then set the length, ban the clichés, and ask for two versions to pick from.",
+  "The real detail makes it sound like you. Two versions mean you choose, not the AI.",
+  "Save this for the next time AI annoys you."
+ ]
+}

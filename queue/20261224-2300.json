@@ -1,0 +1,22 @@
+{
+ "id": "20261224-2300",
+ "type": "reel",
+ "scheduled_utc": "2026-12-24T23:00:00+00:00",
+ "status": "queued",
+ "pillar": "Free Tool Trick",
+ "topic": "Photo a handwritten recipe card: AI types it up, marks unclear words, converts units and scales servings",
+ "series": "",
+ "caption": "That stained, handwritten recipe card from the family drawer? Free AI can type it up for you.\n\nHow:\n1. Take a clear, well-lit photo of the card (both sides if needed).\n2. Upload it to ChatGPT, Gemini or Claude. All three accept photos on free plans.\n3. Paste this:\n\"Type up this recipe exactly. Mark any word you can't read as [unclear]. Then convert to grams and Celsius, and scale it to serve [number].\"\n\nThe [unclear] tag matters. Without it, AI tends to guess quietly when handwriting is messy. Always check quantities against the original before you cook, and ask whoever wrote it about anything marked unclear.\n\nSave this for the next time AI annoys you. Which family recipe would you rescue first?\n\n🤖 Made 100% by AI (Claude) — script, voice & visuals. #AIgenerated\n\n#aitips #chatgpttips #geminiai #familyrecipes #freeaitools #learnai #kitchenhacks",
+ "created_at": "2026-12-20T15:33:27+00:00",
+ "video_url": "https://giniminimanemo.github.io/ai-runs-this/media/20261224-2300/reel.mp4",
+ "duration": 25.0,
+ "hook": "Snap that handwritten recipe card",
+ "script": [
+  "Got a handwritten recipe card? Snap a photo and let free AI type it up.",
+  "ChatGPT, Gemini and Claude all accept photo uploads on their free plans.",
+  "Upload the photo, then paste this prompt.",
+  "The unclear tag stops silent guessing. Still double-check amounts against the card.",
+  "Now it's searchable and shareable, and the original card stays safe in the drawer.",
+  "Save this for the next time AI annoys you."
+ ]
+}
