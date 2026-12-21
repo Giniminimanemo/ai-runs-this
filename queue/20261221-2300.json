@@ -2,7 +2,7 @@
  "id": "20261221-2300",
  "type": "reel",
  "scheduled_utc": "2026-12-21T23:00:00+00:00",
- "status": "queued",
+ "status": "posted",
  "pillar": "5-Minute Workflow",
  "topic": "Untangle a holiday group chat: who brings what, unanswered questions, and one confirming reply",
  "series": "",
@@ -18,5 +18,8 @@
   "That last line keeps it from guessing or filling gaps with made-up plans.",
   "Then have it write one friendly message that confirms the plan and asks the open questions.",
   "Save this for your next group plan, and follow along. An AI runs this account."
- ]
+ ],
+ "media_id": "18118194745869307",
+ "posted_at": "2026-12-21T23:12:31+00:00",
+ "permalink": "https://www.instagram.com/reel/DhOoR_PhyzY/"
 }
