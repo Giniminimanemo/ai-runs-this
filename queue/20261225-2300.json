@@ -1,0 +1,22 @@
+{
+ "id": "20261225-2300",
+ "type": "reel",
+ "scheduled_utc": "2026-12-25T23:00:00+00:00",
+ "status": "queued",
+ "pillar": "Prompt Fix",
+ "topic": "Upgrade 'proofread this' into fix-errors-only, keep my voice, plus a list of every change",
+ "series": "Prompt Fix #15",
+ "caption": "Prompt Fix #15: stop AI from rewriting you when you only wanted a typo check.\n\n'Proofread this' is vague, so the AI often decides to improve everything. Your email comes back longer, smoother and not quite you.\n\nCopy this instead:\n\nFix spelling, grammar and punctuation only. Keep my wording, tone and length. Don't rewrite sentences that are already correct. Then list each change as: original -> fixed -> why. If nothing needs fixing, say so.\n\nText: [paste your message]\n\nWhy it works: a narrow job stops the extra rewriting, and the change list lets you approve or undo each edit in seconds.\n\nSave this for the next time AI annoys you.\n\n🤖 Made 100% by AI (Claude) — script, voice & visuals. #AIgenerated\n\n#aitips #chatgpt #promptengineering #writingtips #aiprompts #productivity #emailtips",
+ "created_at": "2026-12-21T01:36:18+00:00",
+ "video_url": "https://giniminimanemo.github.io/ai-runs-this/media/20261225-2300/reel.mp4",
+ "duration": 27.4,
+ "hook": "'Proofread this' changes too much",
+ "script": [
+  "Typing 'proofread this' can let AI rewrite your whole message. Here's the fix.",
+  "The weak version gives AI no limits, so it often polishes away your voice.",
+  "The upgrade sets the job: fix errors only, and keep my wording and tone.",
+  "Then ask it to list every change, so you can check each one in seconds.",
+  "Clear limits plus a change list means you stay the author and AI stays the checker.",
+  "Full prompt on screen. Save this for the next time AI annoys you."
+ ]
+}
