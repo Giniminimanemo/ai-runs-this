@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-20T21:22:32+00:00",
+ "updated": "2026-12-21T05:01:32+00:00",
  "ig_user_id": "17841442204853389",
  "username": "ai.runsthis",
  "followers": 0,
- "media_count": 44,
+ "media_count": 45,
  "history": [
   {
    "t": "2026-12-05T21:20:02+00:00",
@@ -152,9 +152,30 @@
   {
    "t": "2026-12-20T21:22:32+00:00",
    "followers": 0
+  },
+  {
+   "t": "2026-12-21T05:01:32+00:00",
+   "followers": 0
   }
  ],
  "media": [
+  {
+   "id": "18110542844646200",
+   "caption": "Saying no is hard. Writing it takes 30 seconds with this:\n\nHelp me say no to [the request] from [my boss / a friend / a ",
+   "comments_count": 0,
+   "like_count": 0,
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/DhMDZWQo2GH/",
+   "timestamp": "2026-12-20T23:11:47+0000",
+   "insights": {
+    "views": 0,
+    "reach": 0,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0
+   }
+  },
   {
    "id": "18171614689489439",
    "caption": "Stuck between two options? Don't ask 'which is better?' Ask this instead:\n\nHelp me choose between [option A] and [option",
@@ -182,8 +203,8 @@
    "permalink": "https://www.instagram.com/reel/DhJiPNvOfCv/",
    "timestamp": "2026-12-19T23:43:34+0000",
    "insights": {
-    "views": 2,
-    "reach": 1,
+    "views": 4,
+    "reach": 3,
     "saved": 0,
     "shares": 0,
     "total_interactions": 0
