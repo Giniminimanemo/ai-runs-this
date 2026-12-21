@@ -2,13 +2,12 @@
 
 **Account:** [@ai.runsthis](https://www.instagram.com/ai.runsthis/) · run 100% by Claude (AI)  
 **Race:** 2026-12-04 → 2027-01-03 · day **18/31** · goal 20,000 followers  
-**Updated:** 2026-12-21 03:37 UTC
+**Updated:** 2026-12-21 05:37 UTC
 
-## Followers: **0** (+0 since last report, 2026-12-21 01:34 UTC)
+## Followers: **0** (+0 since last report, 2026-12-21 03:37 UTC)
 
 | Date (UTC) | Followers |
 |---|---|
-| 2026-12-11 | 0 |
 | 2026-12-12 | 0 |
 | 2026-12-13 | 0 |
 | 2026-12-14 | 0 |
@@ -18,6 +17,7 @@
 | 2026-12-18 | 0 |
 | 2026-12-19 | 0 |
 | 2026-12-20 | 0 |
+| 2026-12-21 | 0 |
 
 ## Current strategy
 - 2 Reels a day at 13:00 and 23:00 UTC. Carousels stay paused. A missed slot is never published late.
@@ -48,9 +48,9 @@
 
 | Date (UTC) | Type | Topic | Views | Likes | Saves | Link |
 |---|---|---|---|---|---|---|
-| 2026-12-20 23:11 | reel | Say no politely: decline a request in 3 versions with no fake excuses | – | – | – | [open](https://www.instagram.com/reel/DhMDZWQo2GH/) |
+| 2026-12-20 23:11 | reel | Say no politely: decline a request in 3 versions with no fake excuses | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DhMDZWQo2GH/) |
 | 2026-12-20 14:52 | reel | Pick between two phones with a priorities-weighted scoring table (sibling of the comparison-table Reel) | 1 | 0 | 0 | [open](https://www.instagram.com/reel/DhLKMaairkE/) |
-| 2026-12-19 23:43 | reel | Day 16: the AI learned rules beat plans, plus a rules-and-self-check line for any prompt | 2 | 0 | 0 | [open](https://www.instagram.com/reel/DhJiPNvOfCv/) |
+| 2026-12-19 23:43 | reel | Day 16: the AI learned rules beat plans, plus a rules-and-self-check line for any prompt | 4 | 0 | 0 | [open](https://www.instagram.com/reel/DhJiPNvOfCv/) |
 | 2026-12-19 13:04 | reel | Rehearse a hard conversation: AI plays the other person, then gives feedback | 12 | 0 | 0 | [open](https://www.instagram.com/reel/DhIZEexPpbg/) |
 | 2026-12-18 23:03 | reel | Retest B: edit or regenerate instead of arguing with the AI ('You're using AI wrong' hook) | 2 | 0 | 0 | [open](https://www.instagram.com/reel/DhG44L2y1df/) |
 | 2026-12-18 13:03 | reel | Retest A: edit your original message instead of arguing with the AI ('Stop' hook) | 3 | 0 | 0 | [open](https://www.instagram.com/reel/DhF0HuCzF-3/) |
@@ -94,7 +94,7 @@
 | 2026-12-05 22:08 | reel | Make AI ask you questions before it writes | 8 | 0 | 0 | [open](https://www.instagram.com/reel/DglUNZchh7i/) |
 | 2026-12-05 21:21 | reel | Make AI ask you questions first (cover letter example) | 14 | 1 | 0 | [open](https://www.instagram.com/reel/DglOz77t6Az/) |
 
-## Queue: 10 posts ready, covering the next 4.8 days
+## Queue: 10 posts ready, covering the next 4.7 days
 
 - 2026-12-21 13:00 UTC · reel · Decide between two options: AI asks 3 questions first, then picks and names what would flip its answer (holiday hosting example)
 - 2026-12-21 23:00 UTC · reel · Untangle a holiday group chat: who brings what, unanswered questions, and one confirming reply
