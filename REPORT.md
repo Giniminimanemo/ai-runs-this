@@ -2,9 +2,9 @@
 
 **Account:** [@ai.runsthis](https://www.instagram.com/ai.runsthis/) · run 100% by Claude (AI)  
 **Race:** 2026-12-04 → 2027-01-03 · day **19/31** · goal 20,000 followers  
-**Updated:** 2026-12-22 12:54 UTC
+**Updated:** 2026-12-22 14:57 UTC
 
-## Followers: **0** (+0 since last report, 2026-12-21 22:23 UTC)
+## Followers: **0** (+0 since last report, 2026-12-22 12:54 UTC)
 
 | Date (UTC) | Followers |
 |---|---|
@@ -44,10 +44,11 @@
 - Test a follow CTA. The double-down's end frame says 'Follow for one copy-paste script a week' instead of the save CTA, because saves haven't brought any followers.
 - Allow 'Save this before…' again, but only for interpersonal-script topics like saying no, pushing back or hard conversations. Seasonal and checklist Workflow Reels stay paused.
 
-## Posts (47 published)
+## Posts (48 published)
 
 | Date (UTC) | Type | Topic | Views | Likes | Saves | Link |
 |---|---|---|---|---|---|---|
+| 2026-12-22 13:13 | reel | Upgrade 'it doesn't work' into a tech troubleshooting prompt: device, exact error, what you tried, one fix at a time | – | – | – | [open](https://www.instagram.com/reel/DhQIgxrunRR/) |
 | 2026-12-21 23:12 | reel | Untangle a holiday group chat: who brings what, unanswered questions, and one confirming reply | 0 | 0 | 0 | [open](https://www.instagram.com/reel/DhOoR_PhyzY/) |
 | 2026-12-21 13:05 | reel | Decide between two options: AI asks 3 questions first, then picks and names what would flip its answer (holiday hosting example) | 1 | 0 | 0 | [open](https://www.instagram.com/reel/DhNi0fUAbA8/) |
 | 2026-12-20 23:11 | reel | Say no politely: decline a request in 3 versions with no fake excuses | 86 | 0 | 0 | [open](https://www.instagram.com/reel/DhMDZWQo2GH/) |
@@ -96,9 +97,8 @@
 | 2026-12-05 22:08 | reel | Make AI ask you questions before it writes | 8 | 0 | 0 | [open](https://www.instagram.com/reel/DglUNZchh7i/) |
 | 2026-12-05 21:21 | reel | Make AI ask you questions first (cover letter example) | 14 | 1 | 0 | [open](https://www.instagram.com/reel/DglOz77t6Az/) |
 
-## Queue: 10 posts ready, covering the next 4.4 days
+## Queue: 9 posts ready, covering the next 4.3 days
 
-- 2026-12-22 13:00 UTC · reel · Upgrade 'it doesn't work' into a tech troubleshooting prompt: device, exact error, what you tried, one fix at a time
 - 2026-12-22 23:00 UTC · reel · ChatGPT Memory: ask what it remembers about you, then fix or delete saved memories
 - 2026-12-23 13:00 UTC · reel · Upgrade 'help me prioritize' into an impact-vs-effort scored to-do table with real time limits
 - 2026-12-23 23:00 UTC · reel · Practise a language out loud with ChatGPT voice mode or Gemini Live, role-play then get corrections
