@@ -2,7 +2,7 @@
  "id": "20261222-1300",
  "type": "reel",
  "scheduled_utc": "2026-12-22T13:00:00+00:00",
- "status": "queued",
+ "status": "posted",
  "pillar": "Prompt Fix",
  "topic": "Upgrade 'it doesn't work' into a tech troubleshooting prompt: device, exact error, what you tried, one fix at a time",
  "series": "Prompt Fix #12",
@@ -18,5 +18,8 @@
   "Then add one line, so you get one step at a time instead of twenty fixes at once.",
   "Copy the error message word for word, or attach a screenshot of it.",
   "Save this for the next time AI annoys you. Follow for daily AI skills."
- ]
+ ],
+ "media_id": "17925034701465914",
+ "posted_at": "2026-12-22T13:13:29+00:00",
+ "permalink": "https://www.instagram.com/reel/DhQIgxrunRR/"
 }
