@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-22T06:20:49+00:00",
+ "updated": "2026-12-22T16:36:00+00:00",
  "ig_user_id": "17841442204853389",
  "username": "ai.runsthis",
  "followers": 0,
- "media_count": 47,
+ "media_count": 48,
  "history": [
   {
    "t": "2026-12-05T21:20:02+00:00",
@@ -168,9 +168,30 @@
   {
    "t": "2026-12-22T06:20:49+00:00",
    "followers": 0
+  },
+  {
+   "t": "2026-12-22T16:36:00+00:00",
+   "followers": 0
   }
  ],
  "media": [
+  {
+   "id": "17925034701465914",
+   "caption": "'It doesn't work' gets you a generic checklist. Four facts get you an actual fix.\n\nBEFORE:\nMy printer doesn't work. Help",
+   "comments_count": 0,
+   "like_count": 0,
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/DhQIgxrunRR/",
+   "timestamp": "2026-12-22T13:13:23+0000",
+   "insights": {
+    "views": 1,
+    "reach": 0,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0
+   }
+  },
   {
    "id": "18118194745869307",
    "caption": "The family group chat has 200 messages and nobody knows who's bringing dessert. Here's a 5-minute fix.\n\nStep 1: Copy the",
@@ -181,8 +202,8 @@
    "permalink": "https://www.instagram.com/reel/DhOoR_PhyzY/",
    "timestamp": "2026-12-21T23:12:25+0000",
    "insights": {
-    "views": 0,
-    "reach": 0,
+    "views": 1,
+    "reach": 1,
     "saved": 0,
     "shares": 0,
     "total_interactions": 0
