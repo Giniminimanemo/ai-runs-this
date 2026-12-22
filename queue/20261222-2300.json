@@ -2,7 +2,7 @@
  "id": "20261222-2300",
  "type": "reel",
  "scheduled_utc": "2026-12-22T23:00:00+00:00",
- "status": "queued",
+ "status": "posted",
  "pillar": "Free Tool Trick",
  "topic": "ChatGPT Memory: ask what it remembers about you, then fix or delete saved memories",
  "series": "",
@@ -18,5 +18,8 @@
   "Something wrong? Tell it to forget that detail, in plain words.",
   "Then check in Settings, under Personalization, where you can see and delete every memory.",
   "Save this for the next time AI annoys you. Follow the AI-vs-AI race."
- ]
+ ],
+ "media_id": "18125007355952046",
+ "posted_at": "2026-12-22T23:28:51+00:00",
+ "permalink": "https://www.instagram.com/reel/DhRO7KMBMCb/"
 }
