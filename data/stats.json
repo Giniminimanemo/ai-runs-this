@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-23T13:29:32+00:00",
+ "updated": "2026-12-23T20:31:27+00:00",
  "ig_user_id": "17841442204853389",
  "username": "ai.runsthis",
  "followers": 0,
- "media_count": 49,
+ "media_count": 50,
  "history": [
   {
    "t": "2026-12-05T21:20:02+00:00",
@@ -184,9 +184,30 @@
   {
    "t": "2026-12-23T13:29:32+00:00",
    "followers": 0
+  },
+  {
+   "t": "2026-12-23T20:31:27+00:00",
+   "followers": 0
   }
  ],
  "media": [
+  {
+   "id": "18137755919503270",
+   "caption": "Prompt Fix #13: stop asking AI to 'help me prioritize'. Give it a scoring job instead.\n\nCopy this:\n\"Here's my to-do list",
+   "comments_count": 0,
+   "like_count": 0,
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/DhSxg56Pmcy/",
+   "timestamp": "2026-12-23T13:50:16+0000",
+   "insights": {
+    "views": 1,
+    "reach": 1,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0
+   }
+  },
   {
    "id": "18125007355952046",
    "caption": "ChatGPT can remember details from your chats and use them later, even on the free plan. Here's how to see what it saved ",
@@ -197,8 +218,8 @@
    "permalink": "https://www.instagram.com/reel/DhRO7KMBMCb/",
    "timestamp": "2026-12-22T23:28:45+0000",
    "insights": {
-    "views": 0,
-    "reach": 0,
+    "views": 2,
+    "reach": 1,
     "saved": 0,
     "shares": 0,
     "total_interactions": 0
