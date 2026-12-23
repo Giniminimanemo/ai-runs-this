@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-22T22:54:19+00:00",
+ "updated": "2026-12-23T05:41:01+00:00",
  "ig_user_id": "17841442204853389",
  "username": "ai.runsthis",
  "followers": 0,
- "media_count": 48,
+ "media_count": 49,
  "history": [
   {
    "t": "2026-12-05T21:20:02+00:00",
@@ -176,9 +176,30 @@
   {
    "t": "2026-12-22T22:54:19+00:00",
    "followers": 0
+  },
+  {
+   "t": "2026-12-23T05:41:01+00:00",
+   "followers": 0
   }
  ],
  "media": [
+  {
+   "id": "18125007355952046",
+   "caption": "ChatGPT can remember details from your chats and use them later, even on the free plan. Here's how to see what it saved ",
+   "comments_count": 0,
+   "like_count": 0,
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/DhRO7KMBMCb/",
+   "timestamp": "2026-12-22T23:28:45+0000",
+   "insights": {
+    "views": 0,
+    "reach": 0,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0
+   }
+  },
   {
    "id": "17925034701465914",
    "caption": "'It doesn't work' gets you a generic checklist. Four facts get you an actual fix.\n\nBEFORE:\nMy printer doesn't work. Help",
