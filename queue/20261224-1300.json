@@ -2,7 +2,7 @@
  "id": "20261224-1300",
  "type": "reel",
  "scheduled_utc": "2026-12-24T13:00:00+00:00",
- "status": "queued",
+ "status": "posted",
  "pillar": "Prompt Fix",
  "topic": "Upgrade 'write a thank-you note' into a specific, cliché-free note with 2 versions",
  "series": "Prompt Fix #14",
@@ -18,5 +18,8 @@
   "Then set the length, ban the clichés, and ask for two versions to pick from.",
   "The real detail makes it sound like you. Two versions mean you choose, not the AI.",
   "Save this for the next time AI annoys you."
- ]
+ ],
+ "media_id": "18396873934237366",
+ "posted_at": "2026-12-24T16:43:34+00:00",
+ "permalink": "https://www.instagram.com/reel/DhVqIq5TPO0/"
 }
