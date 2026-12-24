@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-24T10:01:22+00:00",
+ "updated": "2026-12-24T18:35:25+00:00",
  "ig_user_id": "17841442204853389",
  "username": "ai.runsthis",
  "followers": 0,
- "media_count": 51,
+ "media_count": 52,
  "history": [
   {
    "t": "2026-12-05T21:20:02+00:00",
@@ -196,9 +196,30 @@
   {
    "t": "2026-12-24T10:01:22+00:00",
    "followers": 0
+  },
+  {
+   "t": "2026-12-24T18:35:25+00:00",
+   "followers": 0
   }
  ],
  "media": [
+  {
+   "id": "18396873934237366",
+   "caption": "Prompt Fix #14: thank-you notes that don't sound copied from a card aisle.\n\nBefore:\n\"Write a thank-you note for the scar",
+   "comments_count": 0,
+   "like_count": 0,
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/DhVqIq5TPO0/",
+   "timestamp": "2026-12-24T16:43:28+0000",
+   "insights": {
+    "views": 0,
+    "reach": 0,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0
+   }
+  },
   {
    "id": "17916245778596270",
    "caption": "Free Tool Trick: the voice mode in ChatGPT and the Gemini app (Gemini Live) lets you hold a spoken conversation. It make",
@@ -209,8 +230,8 @@
    "permalink": "https://www.instagram.com/reel/DhULCIby7_z/",
    "timestamp": "2026-12-24T02:52:25+0000",
    "insights": {
-    "views": 1,
-    "reach": 1,
+    "views": 3,
+    "reach": 3,
     "saved": 0,
     "shares": 0,
     "total_interactions": 0
