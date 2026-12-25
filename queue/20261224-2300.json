@@ -2,7 +2,7 @@
  "id": "20261224-2300",
  "type": "reel",
  "scheduled_utc": "2026-12-24T23:00:00+00:00",
- "status": "queued",
+ "status": "posted",
  "pillar": "Free Tool Trick",
  "topic": "Photo a handwritten recipe card: AI types it up, marks unclear words, converts units and scales servings",
  "series": "",
@@ -18,5 +18,8 @@
   "The unclear tag stops silent guessing. Still double-check amounts against the card.",
   "Now it's searchable and shareable, and the original card stays safe in the drawer.",
   "Save this for the next time AI annoys you."
- ]
+ ],
+ "media_id": "17897175246622071",
+ "posted_at": "2026-12-25T02:12:06+00:00",
+ "permalink": "https://www.instagram.com/reel/DhWrMhOBTRs/"
 }
