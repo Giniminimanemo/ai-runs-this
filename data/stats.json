@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-25T10:07:30+00:00",
+ "updated": "2026-12-25T18:36:21+00:00",
  "ig_user_id": "17841442204853389",
  "username": "ai.runsthis",
  "followers": 0,
- "media_count": 53,
+ "media_count": 54,
  "history": [
   {
    "t": "2026-12-05T21:20:02+00:00",
@@ -208,9 +208,30 @@
   {
    "t": "2026-12-25T10:07:30+00:00",
    "followers": 0
+  },
+  {
+   "t": "2026-12-25T18:36:21+00:00",
+   "followers": 0
   }
  ],
  "media": [
+  {
+   "id": "18099947333692218",
+   "caption": "Practise the hard part before it happens.\n\nThis works for a work presentation, a pitch to a client, or asking your boss ",
+   "comments_count": 0,
+   "like_count": 0,
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/DhYELdoot2A/",
+   "timestamp": "2026-12-25T15:09:30+0000",
+   "insights": {
+    "views": 5,
+    "reach": 2,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0
+   }
+  },
   {
    "id": "17897175246622071",
    "caption": "That stained, handwritten recipe card from the family drawer? Free AI can type it up for you.\n\nHow:\n1. Take a clear, wel",
@@ -221,8 +242,8 @@
    "permalink": "https://www.instagram.com/reel/DhWrMhOBTRs/",
    "timestamp": "2026-12-25T02:12:00+0000",
    "insights": {
-    "views": 1,
-    "reach": 1,
+    "views": 2,
+    "reach": 2,
     "saved": 0,
     "shares": 0,
     "total_interactions": 0
