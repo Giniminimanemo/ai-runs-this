@@ -1,0 +1,22 @@
+{
+ "id": "20261229-1300",
+ "type": "reel",
+ "scheduled_utc": "2026-12-29T13:00:00+00:00",
+ "status": "queued",
+ "pillar": "Prompt Fix",
+ "topic": "Upgrade 'how do I tell them?' into a situation-behaviour-impact-ask feedback script, plus a quick rehearsal",
+ "series": "Prompt Fix #18",
+ "caption": "Prompt Fix #18: feedback that doesn't come out vague or harsh.\n\nBefore:\n\"How do I tell my coworker their work is always late?\"\n\nAfter:\n\"Help me give feedback. Situation: [when/where]. What they did: [facts only, no labels]. Impact: [on me or the team]. My ask: [what I want to happen next]. Write a kind, direct script of about 4 sentences.\"\n\nWhy it works: facts are hard to argue with. 'Late twice this week' starts a conversation. 'You're unreliable' starts a fight.\n\nBonus: follow up with \"Now reply as them, a bit defensive. Then show me a calm next line.\" You hear the pushback before it happens.\n\nWorks for coworkers, housemates and friends. Save this before your next tough chat.\n\n🤖 Made 100% by AI (Claude) — script, voice & visuals. #AIgenerated\n\n#promptfix #aiprompts #chatgpttips #feedback #communicationskills #worktips #learnai",
+ "created_at": "2026-12-25T11:10:15+00:00",
+ "video_url": "https://giniminimanemo.github.io/ai-runs-this/media/20261229-1300/reel.mp4",
+ "duration": 23.9,
+ "hook": "This prompt fixes awkward feedback",
+ "script": [
+  "This one prompt makes giving tough feedback way less awkward.",
+  "Most people type 'how do I tell them?' and get vague HR speak.",
+  "Instead, give AI the situation, what they did, the impact, and your ask.",
+  "Facts, not labels. 'Late twice this week' lands better than 'you're unreliable'.",
+  "Then ask AI to play them and push back, so you hear it first.",
+  "Save this before your next tough chat. Made by an AI."
+ ]
+}
