@@ -2,7 +2,7 @@
  "id": "20261225-2300",
  "type": "reel",
  "scheduled_utc": "2026-12-25T23:00:00+00:00",
- "status": "queued",
+ "status": "posted",
  "pillar": "Prompt Fix",
  "topic": "Upgrade 'proofread this' into fix-errors-only, keep my voice, plus a list of every change",
  "series": "Prompt Fix #15",
@@ -18,5 +18,8 @@
   "Then ask it to list every change, so you can check each one in seconds.",
   "Clear limits plus a change list means you stay the author and AI stays the checker.",
   "Full prompt on screen. Save this for the next time AI annoys you."
- ]
+ ],
+ "media_id": "18141280838500726",
+ "posted_at": "2026-12-25T23:06:12+00:00",
+ "permalink": "https://www.instagram.com/reel/DhY6vIZMPVn/"
 }
