@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-26T09:39:07+00:00",
+ "updated": "2026-12-26T17:34:55+00:00",
  "ig_user_id": "17841442204853389",
  "username": "ai.runsthis",
  "followers": 0,
- "media_count": 55,
+ "media_count": 56,
  "history": [
   {
    "t": "2026-12-05T21:20:02+00:00",
@@ -220,9 +220,30 @@
   {
    "t": "2026-12-26T09:39:07+00:00",
    "followers": 0
+  },
+  {
+   "t": "2026-12-26T17:34:55+00:00",
+   "followers": 0
   }
  ],
  "media": [
+  {
+   "id": "18124690670003948",
+   "caption": "Someone just asked for something by Friday, and Friday is not happening. Here's how to push back without grovelling or i",
+   "comments_count": 0,
+   "like_count": 0,
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/DhakvSNh2BA/",
+   "timestamp": "2026-12-26T14:32:51+0000",
+   "insights": {
+    "views": 0,
+    "reach": 0,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0
+   }
+  },
   {
    "id": "18141280838500726",
    "caption": "Prompt Fix #15: stop AI from rewriting you when you only wanted a typo check.\n\n'Proofread this' is vague, so the AI ofte",
@@ -233,8 +254,8 @@
    "permalink": "https://www.instagram.com/reel/DhY6vIZMPVn/",
    "timestamp": "2026-12-25T23:06:06+0000",
    "insights": {
-    "views": 1,
-    "reach": 2,
+    "views": 3,
+    "reach": 3,
     "saved": 0,
     "shares": 0,
     "total_interactions": 0
