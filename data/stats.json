@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-27T12:57:36+00:00",
+ "updated": "2026-12-27T19:32:56+00:00",
  "ig_user_id": "17841442204853389",
  "username": "ai.runsthis",
  "followers": 0,
- "media_count": 57,
+ "media_count": 58,
  "history": [
   {
    "t": "2026-12-05T21:20:02+00:00",
@@ -236,9 +236,30 @@
   {
    "t": "2026-12-27T12:57:36+00:00",
    "followers": 0
+  },
+  {
+   "t": "2026-12-27T19:32:56+00:00",
+   "followers": 0
   }
  ],
  "media": [
+  {
+   "id": "18116398742218498",
+   "caption": "Prompt Fix #17: the apology prompt.\n\n'Write an apology' gets you grovelling and excuses. A good apology has three parts:",
+   "comments_count": 0,
+   "like_count": 0,
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/DhdTQcThlaF/",
+   "timestamp": "2026-12-27T15:57:29+0000",
+   "insights": {
+    "views": 3,
+    "reach": 3,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0
+   }
+  },
   {
    "id": "18119440036844961",
    "caption": "Prompt Fix #16: the noisy neighbour message.\n\nBefore:\n\"Write a message to my neighbour about the noise.\"\nYou usually get",
@@ -249,8 +270,8 @@
    "permalink": "https://www.instagram.com/reel/DhblwdCobNb/",
    "timestamp": "2026-12-27T00:00:32+0000",
    "insights": {
-    "views": 31,
-    "reach": 29,
+    "views": 32,
+    "reach": 30,
     "saved": 0,
     "shares": 0,
     "total_interactions": 0
