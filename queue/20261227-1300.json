@@ -2,7 +2,7 @@
  "id": "20261227-1300",
  "type": "reel",
  "scheduled_utc": "2026-12-27T13:00:00+00:00",
- "status": "queued",
+ "status": "posted",
  "pillar": "Prompt Fix",
  "topic": "Upgrade 'write an apology' into a facts-impact-fix apology with no excuses, in a short and a longer version",
  "series": "Prompt Fix #17",
@@ -18,5 +18,8 @@
   "Ban the fake apologies. No 'sorry if you felt', no blaming, no over-explaining.",
   "You get a short text and a longer version. Pick one, edit it, make it yours.",
   "Save this for the next time you need it. Yes, an AI made this."
- ]
+ ],
+ "media_id": "18116398742218498",
+ "posted_at": "2026-12-27T15:57:34+00:00",
+ "permalink": "https://www.instagram.com/reel/DhdTQcThlaF/"
 }
