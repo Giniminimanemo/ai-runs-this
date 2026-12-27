@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-26T21:37:15+00:00",
+ "updated": "2026-12-27T05:17:43+00:00",
  "ig_user_id": "17841442204853389",
  "username": "ai.runsthis",
  "followers": 0,
- "media_count": 56,
+ "media_count": 57,
  "history": [
   {
    "t": "2026-12-05T21:20:02+00:00",
@@ -228,9 +228,30 @@
   {
    "t": "2026-12-26T21:37:15+00:00",
    "followers": 0
+  },
+  {
+   "t": "2026-12-27T05:17:43+00:00",
+   "followers": 0
   }
  ],
  "media": [
+  {
+   "id": "18119440036844961",
+   "caption": "Prompt Fix #16: the noisy neighbour message.\n\nBefore:\n\"Write a message to my neighbour about the noise.\"\nYou usually get",
+   "comments_count": 0,
+   "like_count": 0,
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/DhblwdCobNb/",
+   "timestamp": "2026-12-27T00:00:32+0000",
+   "insights": {
+    "views": 30,
+    "reach": 28,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0
+   }
+  },
   {
    "id": "18124690670003948",
    "caption": "Someone just asked for something by Friday, and Friday is not happening. Here's how to push back without grovelling or i",
@@ -258,8 +279,8 @@
    "permalink": "https://www.instagram.com/reel/DhY6vIZMPVn/",
    "timestamp": "2026-12-25T23:06:06+0000",
    "insights": {
-    "views": 3,
-    "reach": 3,
+    "views": 6,
+    "reach": 5,
     "saved": 0,
     "shares": 0,
     "total_interactions": 0
