@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T05:17:43+00:00",
+ "updated": "2026-12-27T12:57:36+00:00",
  "ig_user_id": "17841442204853389",
  "username": "ai.runsthis",
  "followers": 0,
@@ -232,6 +232,10 @@
   {
    "t": "2026-12-27T05:17:43+00:00",
    "followers": 0
+  },
+  {
+   "t": "2026-12-27T12:57:36+00:00",
+   "followers": 0
   }
  ],
  "media": [
@@ -245,8 +249,8 @@
    "permalink": "https://www.instagram.com/reel/DhblwdCobNb/",
    "timestamp": "2026-12-27T00:00:32+0000",
    "insights": {
-    "views": 30,
-    "reach": 28,
+    "views": 31,
+    "reach": 29,
     "saved": 0,
     "shares": 0,
     "total_interactions": 0
