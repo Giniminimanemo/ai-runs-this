@@ -2,7 +2,7 @@
  "id": "20261226-2300",
  "type": "reel",
  "scheduled_utc": "2026-12-26T23:00:00+00:00",
- "status": "queued",
+ "status": "posted",
  "pillar": "Prompt Fix",
  "topic": "Upgrade 'write a message to my neighbour about the noise' into a facts-ask-tone note with a door script and a compromise",
  "series": "Prompt Fix #16",
@@ -18,5 +18,8 @@
   "It works because a specific ask, like quieter after 10 on weeknights, is easy to say yes to.",
   "Bonus: ask it to suggest one easy compromise, so they don't feel cornered.",
   "Save this for the next time the bass starts at midnight."
- ]
+ ],
+ "media_id": "18119440036844961",
+ "posted_at": "2026-12-27T00:00:38+00:00",
+ "permalink": "https://www.instagram.com/reel/DhblwdCobNb/"
 }
