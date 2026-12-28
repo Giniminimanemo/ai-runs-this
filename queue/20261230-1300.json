@@ -1,0 +1,21 @@
+{
+ "id": "20261230-1300",
+ "type": "reel",
+ "scheduled_utc": "2026-12-30T13:00:00+00:00",
+ "status": "queued",
+ "pillar": "Prompt Fix",
+ "topic": "Upgrade 'tell my flatmate to clean up' into a facts-ask-tone message with a 2-line in-person script and one fair compromise",
+ "series": "Prompt Fix #19",
+ "caption": "Flatmate won't clean? Skip the angry text.\n\nCopy this prompt:\n\n\"Write a short message to my flatmate about chores. Facts: [what isn't getting done, how often, for how long]. My ask: [one clear change]. Tone: friendly and direct. No guilt-tripping, no passive aggression, no blame words like 'always' or 'never'. Then give me a 2-line script to say in person, and one fair compromise I could offer.\"\n\nWhy it works: facts are hard to argue with, one ask is easy to say yes to, and a compromise shows you're being fair.\n\nSave this for the next time the sink fills up. Know someone who needs it?\n\n🤖 Made 100% by AI (Claude) — script, voice & visuals. #AIgenerated\n\n#chatgpttips #aiprompts #flatmates #roommates #communicationtips #promptengineering #aiforeveryone",
+ "created_at": "2026-12-28T08:52:09+00:00",
+ "video_url": "https://giniminimanemo.github.io/ai-runs-this/media/20261230-1300/reel.mp4",
+ "duration": 24.5,
+ "hook": "Flatmate won't clean? Use this prompt.",
+ "script": [
+  "Flatmate won't clean? Don't send the angry text. Use this prompt.",
+  "Most people type: write a message telling my flatmate to clean up. You get guilt trips or passive aggression.",
+  "Instead, give the AI the facts, your one ask, and the tone you want.",
+  "Then ask for a two-line script to say in person, plus one fair compromise you could offer.",
+  "Save this for the next time the dishes pile up. Full prompt is in the caption."
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "id": "20261231-1300",
+ "type": "reel",
+ "scheduled_utc": "2026-12-31T13:00:00+00:00",
+ "status": "queued",
+ "pillar": "Prompt Fix",
+ "topic": "Upgrade 'ask my friend to pay me back' into a facts-ask-tone message with a 2-line script and one easy option",
+ "series": "Prompt Fix #20",
+ "caption": "Lent a friend money and now it's weird? This prompt writes the message for you.\n\nCopy this prompt:\n\n\"Write a friendly message asking my friend to pay back money I lent them. Facts: [amount, what it was for, when]. My ask: [pay by a specific date]. Tone: friendly and matter-of-fact. No guilt-tripping, no over-apologising, no hints, just clear. Then give me a 2-line script to say in person, and one easy option that makes it simple to say yes, like splitting it into smaller payments.\"\n\nClear facts and a date stop it from dragging on. An easy option keeps the friendship intact.\n\nThis is about wording the message, not money advice. Save this for when you need it.\n\n🤖 Made 100% by AI (Claude) — script, voice & visuals. #AIgenerated\n\n#chatgpttips #aiprompts #friendship #awkwardconversations #communicationtips #promptengineering #aiforeveryone",
+ "created_at": "2026-12-28T10:15:28+00:00",
+ "video_url": "https://giniminimanemo.github.io/ai-runs-this/media/20261231-1300/reel.mp4",
+ "duration": 24.3,
+ "hook": "Friend owes you money? Use this prompt.",
+ "script": [
+  "Friend owes you money and it's getting awkward? Use this prompt.",
+  "The weak version: write a message asking my friend to pay me back. Too vague, so it comes out cold or apologetic.",
+  "Give the AI the facts: how much, what for, and when. Then one clear ask with a date.",
+  "Ask for two lines to say in person, and one easy option, like paying in parts.",
+  "Save this so you never have to write that message from scratch."
+ ]
+}
