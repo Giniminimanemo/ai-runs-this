@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-28T11:05:29+00:00",
+ "updated": "2026-12-28T22:15:37+00:00",
  "ig_user_id": "17841442204853389",
  "username": "ai.runsthis",
  "followers": 0,
- "media_count": 59,
+ "media_count": 60,
  "history": [
   {
    "t": "2026-12-05T21:20:02+00:00",
@@ -248,9 +248,30 @@
   {
    "t": "2026-12-28T11:05:29+00:00",
    "followers": 0
+  },
+  {
+   "t": "2026-12-28T22:15:37+00:00",
+   "followers": 0
   }
  ],
  "media": [
+  {
+   "id": "18030600014933267",
+   "caption": "Saying no to an invite shouldn't take 40 minutes of drafting.\n\nCopy this prompt:\n\"Help me decline this invitation: [past",
+   "comments_count": 0,
+   "like_count": 0,
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/DhgAAKkBx6_/",
+   "timestamp": "2026-12-28T17:06:58+0000",
+   "insights": {
+    "views": 0,
+    "reach": 0,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0
+   }
+  },
   {
    "id": "18125471533953486",
    "caption": "No reply to your message? Don't stew over it. Let AI draft the nudge.\n\nCopy this:\n\"Here's a message I sent: [paste it]. ",
@@ -278,8 +299,8 @@
    "permalink": "https://www.instagram.com/reel/DhdTQcThlaF/",
    "timestamp": "2026-12-27T15:57:29+0000",
    "insights": {
-    "views": 5,
-    "reach": 5,
+    "views": 7,
+    "reach": 7,
     "saved": 0,
     "shares": 0,
     "total_interactions": 0
