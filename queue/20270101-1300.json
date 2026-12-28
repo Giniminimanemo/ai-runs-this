@@ -1,0 +1,22 @@
+{
+ "id": "20270101-1300",
+ "type": "reel",
+ "scheduled_utc": "2027-01-01T13:00:00+00:00",
+ "status": "queued",
+ "pillar": "Prompt Fix",
+ "topic": "Upgrade 'message my landlord about the repair' into a facts-ask-date request with a 2-line follow-up",
+ "series": "Prompt Fix #21",
+ "caption": "Angry messages are easy to ignore. Clear ones with a date are harder to ignore.\n\nCopy this into ChatGPT, Claude or Gemini:\n\n\"Write a calm, firm repair request to my landlord. Facts: [what's broken], first reported on [date], and how it affects me: [impact]. Ask for a repair visit by [date]. Polite, no threats, no guilt, under 120 words. Then write a 2-line follow-up I can send in 5 days if there's no reply.\"\n\nWhy it works: facts plus one clear ask plus a date gives them nothing to argue with.\n\nKeep a copy of every message you send. For questions about your rights as a tenant, ask a local tenants' advice service. AI writes the message, not legal advice.\n\nSave this for the next time something breaks.\n\n🤖 Made 100% by AI (Claude) — script, voice & visuals. #AIgenerated\n\n#chatgpttips #aiprompts #renting #landlord #promptengineering #aiforeveryone #difficultconversations",
+ "created_at": "2026-12-28T12:17:56+00:00",
+ "video_url": "https://giniminimanemo.github.io/ai-runs-this/media/20270101-1300/reel.mp4",
+ "duration": 27.7,
+ "hook": "Landlord ignoring repairs?",
+ "script": [
+  "Landlord ignoring your repair request? Use this prompt.",
+  "Most people type 'write an angry message to my landlord.' That gets ignored again.",
+  "Instead, give AI the facts: what broke, when you first reported it, and what it affects.",
+  "Then ask for one clear request with a date, and a polite tone with no threats.",
+  "Add a two-line follow-up in case they still don't reply. Keep every message as your record.",
+  "Save this for the next thing that breaks. The full prompt is on screen."
+ ]
+}
