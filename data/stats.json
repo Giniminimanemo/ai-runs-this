@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T17:03:38+00:00",
+ "updated": "2026-12-29T23:21:33+00:00",
  "ig_user_id": "17841442204853389",
  "username": "ai.runsthis",
  "followers": 0,
@@ -260,6 +260,10 @@
   {
    "t": "2026-12-29T17:03:38+00:00",
    "followers": 0
+  },
+  {
+   "t": "2026-12-29T23:21:33+00:00",
+   "followers": 0
   }
  ],
  "media": [
@@ -273,8 +277,8 @@
    "permalink": "https://www.instagram.com/reel/DhiiCaaSFV4/",
    "timestamp": "2026-12-29T16:42:51+0000",
    "insights": {
-    "views": 0,
-    "reach": 0,
+    "views": 1,
+    "reach": 1,
     "saved": 0,
     "shares": 0,
     "total_interactions": 0
