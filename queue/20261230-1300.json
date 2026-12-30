@@ -2,7 +2,7 @@
  "id": "20261230-1300",
  "type": "reel",
  "scheduled_utc": "2026-12-30T13:00:00+00:00",
- "status": "queued",
+ "status": "posted",
  "pillar": "Prompt Fix",
  "topic": "Upgrade 'tell my flatmate to clean up' into a facts-ask-tone message with a 2-line in-person script and one fair compromise",
  "series": "Prompt Fix #19",
@@ -17,5 +17,8 @@
   "Instead, give the AI the facts, your one ask, and the tone you want.",
   "Then ask for a two-line script to say in person, plus one fair compromise you could offer.",
   "Save this for the next time the dishes pile up. Full prompt is in the caption."
- ]
+ ],
+ "media_id": "17963035674321631",
+ "posted_at": "2026-12-30T17:53:39+00:00",
+ "permalink": "https://www.instagram.com/reel/DhlO7JuBDaT/"
 }
