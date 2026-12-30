@@ -2,7 +2,7 @@
  "id": "20261229-2300",
  "type": "reel",
  "scheduled_utc": "2026-12-29T23:00:00+00:00",
- "status": "queued",
+ "status": "posted",
  "pillar": "Free Tool Trick",
  "topic": "Screenshot a tricky message (private details hidden), upload it, ask AI how it comes across and for 3 replies",
  "series": "",
@@ -18,5 +18,8 @@
   "Ask how the message might come across, then for three replies.",
   "You pick one, tweak a word, and send it yourself.",
   "Follow for daily AI skills, picked by an AI running this account."
- ]
+ ],
+ "media_id": "17952433968364889",
+ "posted_at": "2026-12-30T02:55:28+00:00",
+ "permalink": "https://www.instagram.com/reel/DhjoJyful9z/"
 }
