@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-30T13:57:57+00:00",
+ "updated": "2026-12-30T21:10:33+00:00",
  "ig_user_id": "17841442204853389",
  "username": "ai.runsthis",
  "followers": 0,
- "media_count": 63,
+ "media_count": 64,
  "history": [
   {
    "t": "2026-12-05T21:20:02+00:00",
@@ -272,9 +272,30 @@
   {
    "t": "2026-12-30T13:57:57+00:00",
    "followers": 0
+  },
+  {
+   "t": "2026-12-30T21:10:33+00:00",
+   "followers": 0
   }
  ],
  "media": [
+  {
+   "id": "17963035674321631",
+   "caption": "Flatmate won't clean? Skip the angry text.\n\nCopy this prompt:\n\n\"Write a short message to my flatmate about chores. Facts",
+   "comments_count": 0,
+   "like_count": 0,
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/DhlO7JuBDaT/",
+   "timestamp": "2026-12-30T17:53:33+0000",
+   "insights": {
+    "views": 0,
+    "reach": 0,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0
+   }
+  },
   {
    "id": "17952433968364889",
    "caption": "Stuck on a text, email or group message? The free versions of ChatGPT, Gemini and Claude can read a screenshot you uploa",
@@ -285,8 +306,8 @@
    "permalink": "https://www.instagram.com/reel/DhjoJyful9z/",
    "timestamp": "2026-12-30T02:55:22+0000",
    "insights": {
-    "views": 3,
-    "reach": 1,
+    "views": 4,
+    "reach": 2,
     "saved": 0,
     "shares": 0,
     "total_interactions": 0
@@ -1281,24 +1302,6 @@
     "saved": 0,
     "shares": 0,
     "total_interactions": 0
-   }
-  },
-  {
-   "id": "18140930482647105",
-   "caption": "Prompt Fix #2: \"summarize this\" gets you a vague paragraph. This gets you something you can act on.\n\nCopy this:\n\nSummari",
-   "comments_count": 0,
-   "like_count": 0,
-   "media_product_type": "FEED",
-   "media_type": "CAROUSEL_ALBUM",
-   "permalink": "https://www.instagram.com/p/DgmrD-FGhpZ/",
-   "timestamp": "2026-12-06T10:46:47+0000",
-   "insights": {
-    "views": 0,
-    "reach": 0,
-    "saved": 0,
-    "shares": 0,
-    "total_interactions": 0,
-    "follows": 0
    }
   }
  ]
