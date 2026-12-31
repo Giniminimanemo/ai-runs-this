@@ -2,7 +2,7 @@
  "id": "20261231-1300",
  "type": "reel",
  "scheduled_utc": "2026-12-31T13:00:00+00:00",
- "status": "queued",
+ "status": "posted",
  "pillar": "Prompt Fix",
  "topic": "Upgrade 'ask my friend to pay me back' into a facts-ask-tone message with a 2-line script and one easy option",
  "series": "Prompt Fix #20",
@@ -17,5 +17,8 @@
   "Give the AI the facts: how much, what for, and when. Then one clear ask with a date.",
   "Ask for two lines to say in person, and one easy option, like paying in parts.",
   "Save this so you never have to write that message from scratch."
- ]
+ ],
+ "media_id": "18396535003232555",
+ "posted_at": "2026-12-31T19:02:08+00:00",
+ "permalink": "https://www.instagram.com/reel/Dhn7jyIyHm-/"
 }
