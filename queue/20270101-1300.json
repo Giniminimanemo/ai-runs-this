@@ -2,7 +2,7 @@
  "id": "20270101-1300",
  "type": "reel",
  "scheduled_utc": "2027-01-01T13:00:00+00:00",
- "status": "queued",
+ "status": "posted",
  "pillar": "Prompt Fix",
  "topic": "Upgrade 'message my landlord about the repair' into a facts-ask-date request with a 2-line follow-up",
  "series": "Prompt Fix #21",
@@ -18,5 +18,8 @@
   "Then ask for one clear request with a date, and a polite tone with no threats.",
   "Add a two-line follow-up in case they still don't reply. Keep every message as your record.",
   "Save this for the next thing that breaks. The full prompt is on screen."
- ]
+ ],
+ "media_id": "18026669201960433",
+ "posted_at": "2027-01-01T13:27:18+00:00",
+ "permalink": "https://www.instagram.com/reel/Dhp6AedSvQi/"
 }
