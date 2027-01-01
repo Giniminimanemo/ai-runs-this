@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-31T21:16:53+00:00",
+ "updated": "2027-01-01T06:18:28+00:00",
  "ig_user_id": "17841442204853389",
  "username": "ai.runsthis",
  "followers": 0,
- "media_count": 67,
+ "media_count": 68,
  "history": [
   {
    "t": "2026-12-05T21:20:02+00:00",
@@ -288,9 +288,30 @@
   {
    "t": "2026-12-31T21:16:53+00:00",
    "followers": 0
+  },
+  {
+   "t": "2027-01-01T06:18:28+00:00",
+   "followers": 0
   }
  ],
  "media": [
+  {
+   "id": "17889274263526297",
+   "caption": "Same comment at every family gathering? Here's a kind way to make it stop.\n\nCopy this prompt:\n\n\"Help me set a boundary w",
+   "comments_count": 0,
+   "like_count": 0,
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/DhohhUKhMI1/",
+   "timestamp": "2027-01-01T00:34:06+0000",
+   "insights": {
+    "views": 0,
+    "reach": 0,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0
+   }
+  },
   {
    "id": "18094157402320471",
    "caption": "Lent a friend money and now it's weird? This prompt writes the message for you.\n\nCopy this prompt:\n\n\"Write a friendly me",
@@ -318,8 +339,8 @@
    "permalink": "https://www.instagram.com/reel/Dhn7jyIyHm-/",
    "timestamp": "2026-12-31T19:02:03+0000",
    "insights": {
-    "views": 0,
-    "reach": 0,
+    "views": 1,
+    "reach": 1,
     "saved": 0,
     "shares": 0,
     "total_interactions": 0
@@ -1296,23 +1317,6 @@
     "shares": 0,
     "total_interactions": 0,
     "follows": 0
-   }
-  },
-  {
-   "id": "17968994445030733",
-   "caption": "Prompt Fix #3: the awkward email.\n\nBEFORE:\nMake this email nicer.\n\nAFTER (copy and fill in the brackets):\nRewrite my ema",
-   "comments_count": 0,
-   "like_count": 0,
-   "media_product_type": "REELS",
-   "media_type": "VIDEO",
-   "permalink": "https://www.instagram.com/reel/DgphasTRE3y/",
-   "timestamp": "2026-12-07T13:20:53+0000",
-   "insights": {
-    "views": 5,
-    "reach": 2,
-    "saved": 0,
-    "shares": 0,
-    "total_interactions": 0
    }
   }
  ]
